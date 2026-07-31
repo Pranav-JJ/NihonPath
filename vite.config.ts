@@ -1,12 +1,53 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
+import { VitePWA } from 'vite-plugin-pwa'
 import { fileURLToPath, URL } from 'node:url'
 
 // GitHub Pages project site: served from /japanese-learning-hub/.
 // `base` MUST match the repo name or asset URLs 404 in production.
+const BASE = '/japanese-learning-hub/'
+
 export default defineConfig({
-  base: '/japanese-learning-hub/',
-  plugins: [react()],
+  base: BASE,
+  plugins: [
+    react(),
+    VitePWA({
+      // Auto-update the service worker in the background; no user prompt in MVP.
+      registerType: 'autoUpdate',
+      injectRegister: 'auto',
+      includeAssets: ['icon.svg'],
+      manifest: {
+        id: BASE,
+        name: 'Japanese Learning Hub',
+        short_name: 'JP Hub',
+        description: 'Learn Japanese from Hiragana to JLPT N1 — free, offline-capable, no account.',
+        lang: 'en',
+        categories: ['education'],
+        theme_color: '#4f46e5',
+        background_color: '#ffffff',
+        display: 'standalone',
+        orientation: 'portrait',
+        // Relative to the manifest location (which sits at BASE) — keeps Pages scoping correct.
+        start_url: '.',
+        scope: '.',
+        icons: [
+          { src: 'icon.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'any' },
+          { src: 'icon.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'maskable' },
+        ],
+      },
+      workbox: {
+        // Precache the app shell + code-split chunks so the app boots fully offline.
+        globPatterns: ['**/*.{js,css,html,svg,woff2}'],
+        // Hash router serves everything from index.html; fall back there for any navigation.
+        navigateFallback: `${BASE}index.html`,
+        cleanupOutdatedCaches: true,
+      },
+      devOptions: {
+        // Keep the SW out of `npm run dev`; validate via `npm run build && npm run preview`.
+        enabled: false,
+      },
+    }),
+  ],
   resolve: {
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url)),
