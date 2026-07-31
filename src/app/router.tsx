@@ -1,20 +1,23 @@
+import type { ReactNode } from 'react'
 import { createHashRouter, Link, type RouteObject } from 'react-router-dom'
 import { AppLayout } from '@/app/layout/AppLayout'
 import { allNavItems } from '@/app/nav'
 import { PlaceholderPage } from '@/components/PlaceholderPage'
 import { Button } from '@/components/ui/button'
+import { KanaPage } from '@/features/kana'
 
-// Every navigable route currently renders a placeholder; feature milestones (M8+)
-// replace individual `element`s with the real pages. Hash mode keeps deep links
-// working on GitHub Pages without a server-side rewrite.
-const featureRoutes: RouteObject[] = allNavItems.map((item) =>
-  item.end
-    ? { index: true, element: <PlaceholderPage title={item.label} jp={item.jp} /> }
-    : {
-        path: item.to.replace(/^\//, ''),
-        element: <PlaceholderPage title={item.label} jp={item.jp} />,
-      },
-)
+// Implemented feature pages, keyed by route path. Each feature milestone adds its
+// entries here; every other nav route falls back to a placeholder. Hash mode keeps
+// deep links working on GitHub Pages without a server-side rewrite.
+const IMPLEMENTED: Record<string, ReactNode> = {
+  '/hiragana': <KanaPage type="hiragana" />,
+  '/katakana': <KanaPage type="katakana" />,
+}
+
+const featureRoutes: RouteObject[] = allNavItems.map((item) => {
+  const element = IMPLEMENTED[item.to] ?? <PlaceholderPage title={item.label} jp={item.jp} />
+  return item.end ? { index: true, element } : { path: item.to.replace(/^\//, ''), element }
+})
 
 function NotFound() {
   return (
