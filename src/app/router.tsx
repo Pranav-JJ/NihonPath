@@ -15,6 +15,7 @@ import { DashboardPage } from '@/features/dashboard'
 import { StatsPage } from '@/features/stats'
 import { ReviewPage } from '@/features/review'
 import { JlptHubPage, JlptLevelPage } from '@/features/jlpt'
+import { SettingsPage } from '@/features/settings'
 import { JLPT_LEVELS } from '@/schemas'
 
 // Implemented feature pages, keyed by route path. Each feature milestone adds its
@@ -33,6 +34,7 @@ const IMPLEMENTED: Record<string, ReactNode> = {
   '/jlpt': <JlptHubPage />,
   '/review': <ReviewPage />,
   '/stats': <StatsPage />,
+  '/settings': <SettingsPage />,
   // Per-level JLPT pages (paths match the nav entries /jlpt/n5 … /jlpt/n1).
   ...Object.fromEntries(
     JLPT_LEVELS.map((level) => [`/jlpt/${level.toLowerCase()}`, <JlptLevelPage level={level} />]),
