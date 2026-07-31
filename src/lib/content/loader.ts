@@ -25,7 +25,7 @@ import { manifestSchema, type ContentManifest } from './manifest'
  * HTTP/service-worker cache handles the network layer for offline use).
  *
  * All paths are resolved against Vite's BASE_URL so they work under the
- * GitHub Pages project-site sub-path (`/japanese-learning-hub/`).
+ * GitHub Pages project-site sub-path (`/NihonPath/`).
  */
 
 export class ContentLoadError extends Error {
@@ -36,7 +36,7 @@ export class ContentLoadError extends Error {
 }
 
 function dataUrl(file: string): string {
-  const base = import.meta.env.BASE_URL // e.g. "/japanese-learning-hub/"
+  const base = import.meta.env.BASE_URL // e.g. "/NihonPath/"
   return `${base}data/${file}`
 }
 

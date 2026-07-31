@@ -3,9 +3,9 @@ import react from '@vitejs/plugin-react'
 import { VitePWA } from 'vite-plugin-pwa'
 import { fileURLToPath, URL } from 'node:url'
 
-// GitHub Pages project site: served from /japanese-learning-hub/.
-// `base` MUST match the repo name or asset URLs 404 in production.
-const BASE = '/japanese-learning-hub/'
+// GitHub Pages project site: served from /NihonPath/ (must match the repo name,
+// case-sensitive) or asset URLs 404 in production and the page renders blank.
+const BASE = '/NihonPath/'
 
 export default defineConfig({
   base: BASE,
