@@ -6,10 +6,18 @@
     "katakana": { "file": "kana/katakana.json", "count": 104 }
   },
   "kanji": {
-    "N5": { "file": "kanji/n5.json", "count": 20 }
+    "N5": { "file": "kanji/n5.json", "count": 80 },
+    "N4": { "file": "kanji/n4.json", "count": 160 },
+    "N3": { "file": "kanji/n3.json", "count": 200 },
+    "N2": { "file": "kanji/n2.json", "count": 395 },
+    "N1": { "file": "kanji/n1.json", "count": 1301 }
   },
   "vocab": {
-    "N5": { "file": "vocab/n5.json", "count": 31 }
+    "N5": { "file": "vocab/n5.json", "count": 800 },
+    "N4": { "file": "vocab/n4.json", "count": 1500 },
+    "N3": { "file": "vocab/n3.json", "count": 2500 },
+    "N2": { "file": "vocab/n2.json", "count": 2200 },
+    "N1": { "file": "vocab/n1.json", "count": 1000 }
   },
   "grammar": {
     "N5": { "file": "grammar/n5.json", "count": 8 }

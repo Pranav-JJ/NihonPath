@@ -77,6 +77,14 @@ export type Kanji = z.infer<typeof kanjiSchema>
 
 /* ------------------------------------------------------------------- vocab */
 
+/** Lightweight usage example embedded on a vocab word (from the Tanaka Corpus). */
+export const usageExampleSchema = z.object({
+  jp: z.string(),
+  en: z.string(),
+  sourceId: z.string().optional(),
+})
+export type UsageExample = z.infer<typeof usageExampleSchema>
+
 export const vocabWordSchema = z.object({
   id: z.string(),
   term: z.string(), // surface form, may contain kanji: '食べる'
@@ -86,7 +94,7 @@ export const vocabWordSchema = z.object({
   partOfSpeech: z.array(z.string()).default([]), // JMdict POS tags (kept as strings)
   jlpt: jlptLevelSchema.optional(), // unofficial estimate
   frequency: z.number().int().optional(),
-  exampleSentenceIds: z.array(z.string()).default([]),
+  examples: z.array(usageExampleSchema).default([]),
   tags: z.array(z.string()).default([]),
   sources: z.array(sourceRefSchema).default([]),
 })

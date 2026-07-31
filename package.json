@@ -14,7 +14,10 @@
     "format": "prettier --write .",
     "test": "vitest run",
     "test:watch": "vitest",
-    "content:kana": "node scripts/content/build-kana.mjs"
+    "content:kana": "node scripts/content/build-kana.mjs",
+    "content:kanji": "node scripts/content/build-kanji.mjs",
+    "content:vocab": "node scripts/content/build-vocab.mjs",
+    "content:all": "npm run content:kana && npm run content:kanji && npm run content:vocab"
   },
   "dependencies": {
     "@radix-ui/react-dialog": "^1.1.4",
@@ -23,6 +26,7 @@
     "clsx": "^2.1.1",
     "dexie": "^4.0.10",
     "lucide-react": "^0.468.0",
+    "minisearch": "^7.1.1",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-router-dom": "^6.28.0",

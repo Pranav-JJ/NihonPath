@@ -17,19 +17,22 @@ export function AboutPage() {
         </CardHeader>
         <CardContent className="flex flex-col gap-3 text-sm text-muted-foreground">
           <p>
-            The application code is MIT-licensed. All learning content currently in the app —
-            kana, N5 kanji, vocabulary, grammar, reading, listening, and everyday lessons — is
-            self-authored by the project contributors.
+            The application code is MIT-licensed. Kana, grammar, reading, listening, and everyday
+            lessons are self-authored by the project contributors.
+          </p>
+          <p>
+            <strong>Kanji</strong> data is derived from <strong>KANJIDIC2</strong> and{' '}
+            <strong>vocabulary</strong> from <strong>JMdict</strong> — both © the Electronic
+            Dictionary Research and Development Group, used under{' '}
+            <strong>CC BY-SA 4.0</strong>. Example sentences come from the{' '}
+            <strong>Tanaka Corpus</strong> (via Tatoeba) under <strong>CC BY 2.0 FR</strong>. This
+            derived data remains under its CC BY-SA / CC BY licenses (not MIT). Full details are in
+            the project&apos;s ATTRIBUTION file.
           </p>
           <p className="rounded-md border border-amber-500/40 bg-amber-500/10 p-3 text-xs">
             <strong>JLPT levels are unofficial estimates.</strong> The JLPT organizers have not
-            published official vocabulary or kanji lists since 2010; any level grouping shown here
-            is an unofficial estimate.
-          </p>
-          <p>
-            Future reference datasets (JMdict, KANJIDIC2, KanjiVG, Tatoeba) are open-licensed under
-            CC BY / CC BY-SA and will be credited here with their required attribution and
-            share-alike terms when bundled.
+            published official vocabulary or kanji lists since 2010; kanji/vocab levels here are
+            estimated from Jōyō grade and corpus frequency.
           </p>
         </CardContent>
       </Card>

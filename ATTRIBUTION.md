@@ -6,32 +6,39 @@
 
 ## Learning content
 
-All learning content currently bundled in this app is **self-authored** by the project
-contributors and released under the MIT License along with the code:
+Self-authored by the project contributors and released under the MIT License with the code:
 
 - Hiragana & katakana datasets (factual syllabary data)
-- N5 kanji, vocabulary, and grammar seed sets
+- N5 grammar points
 - Reading passages, listening dialogues, and "Everyday Japanese" lessons
 
 > **JLPT levels are unofficial estimates.** The JLPT organizers (JF & JEES) have not published
-> official vocabulary or kanji lists since 2010. Any level grouping shown in this app is an
-> unofficial estimate and is labelled as such in the UI.
+> official vocabulary or kanji lists since 2010. Kanji and vocabulary levels shown here are
+> derived from Jōyō grade / corpus frequency and are labelled as unofficial estimates in the UI.
 
-## Open datasets (planned — not yet bundled)
+## Bundled open datasets
 
-When the larger reference datasets are imported via the content pipeline (`scripts/content/`),
-they must retain the following attributions and license obligations. They are **not shipped yet**:
+The kanji and vocabulary data are **derived from the following open datasets** and are therefore
+distributed under their licenses (NOT the MIT license that covers the app code). The generated
+shards live in `public/data/kanji/` and `public/data/vocab/`; raw sources are kept out of the
+repo under `content/vendor/*/raw/`.
 
-| Dataset | Content | License | Obligation |
+| Dataset | Used for | License | Obligation |
 | --- | --- | --- | --- |
-| JMdict / JMnedict (EDRDG) | JP–EN dictionary | CC BY-SA 4.0 | Attribution + ShareAlike; keep isolated, do not relicense |
-| KANJIDIC2 (EDRDG) | Kanji data | CC BY-SA 4.0 | Attribution + ShareAlike |
-| KanjiVG | Stroke-order SVGs | CC BY-SA 3.0 | Attribution + ShareAlike |
-| Tatoeba | Example sentences | CC BY 2.0 FR (some CC0) | Attribution; filter to CC-BY/CC0 during build |
+| **KANJIDIC2** (EDRDG) | Kanji meanings, readings, stroke counts, grades | **CC BY-SA 4.0** | Attribution + ShareAlike — derived kanji data stays CC BY-SA 4.0 |
+| **JMdict** (EDRDG) | Vocabulary terms, readings, meanings, POS | **CC BY-SA 4.0** | Attribution + ShareAlike — derived vocab data stays CC BY-SA 4.0 |
+| **Tanaka Corpus** (via Tatoeba / EDRDG) | Example sentences on vocab words | **CC BY 2.0 FR** | Attribution |
 
 EDRDG materials are used under the [EDRDG License](https://www.edrdg.org/edrdg/licence.html).
-These will be kept under `content/vendor/` with per-source license files and surfaced on the
-in-app **About** page.
+KANJIDIC2 and JMdict are the property of the [Electronic Dictionary Research and Development
+Group](https://www.edrdg.org/), used in conformance with their licence. Example sentences are
+from the Tanaka Corpus as distributed with the Tatoeba Project.
+
+> **ShareAlike note:** because the bundled kanji/vocab data is CC BY-SA 4.0, that *data* (not the
+> app code) must remain under CC BY-SA 4.0 in any redistribution. Keep it isolated from
+> MIT-licensed authored content.
+
+_Not bundled:_ JMnedict (names) and KanjiVG (stroke-order SVGs) are not currently included.
 
 ## Third-party libraries
 

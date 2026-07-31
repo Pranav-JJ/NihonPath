@@ -1,0 +1,4374 @@
+[
+  {
+    "id": "kanji-国",
+    "literal": "国",
+    "meanings": [
+      "country"
+    ],
+    "onyomi": [
+      "コク"
+    ],
+    "kunyomi": [
+      "くに"
+    ],
+    "strokeCount": 8,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 3,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "国",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-会",
+    "literal": "会",
+    "meanings": [
+      "meeting",
+      "meet",
+      "party",
+      "association",
+      "interview"
+    ],
+    "onyomi": [
+      "カイ",
+      "エ"
+    ],
+    "kunyomi": [
+      "あ.う",
+      "あ.わせる",
+      "あつ.まる"
+    ],
+    "strokeCount": 6,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 4,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "会",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-長",
+    "literal": "長",
+    "meanings": [
+      "long",
+      "leader",
+      "superior",
+      "senior"
+    ],
+    "onyomi": [
+      "チョウ"
+    ],
+    "kunyomi": [
+      "なが.い",
+      "おさ"
+    ],
+    "strokeCount": 8,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 12,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "長",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-同",
+    "literal": "同",
+    "meanings": [
+      "same",
+      "agree",
+      "equal"
+    ],
+    "onyomi": [
+      "ドウ"
+    ],
+    "kunyomi": [
+      "おな.じ"
+    ],
+    "strokeCount": 6,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 15,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "同",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-時",
+    "literal": "時",
+    "meanings": [
+      "time",
+      "hour"
+    ],
+    "onyomi": [
+      "ジ"
+    ],
+    "kunyomi": [
+      "とき",
+      "-どき"
+    ],
+    "strokeCount": 10,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 16,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "時",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-自",
+    "literal": "自",
+    "meanings": [
+      "oneself"
+    ],
+    "onyomi": [
+      "ジ",
+      "シ"
+    ],
+    "kunyomi": [
+      "みずか.ら",
+      "おの.ずから",
+      "おの.ずと"
+    ],
+    "strokeCount": 6,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 19,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "自",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-行",
+    "literal": "行",
+    "meanings": [
+      "going",
+      "journey",
+      "carry out",
+      "conduct",
+      "act"
+    ],
+    "onyomi": [
+      "コウ",
+      "ギョウ",
+      "アン"
+    ],
+    "kunyomi": [
+      "い.く",
+      "ゆ.く",
+      "-ゆ.き",
+      "-ゆき",
+      "-い.き",
+      "-いき"
+    ],
+    "strokeCount": 6,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 20,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "行",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-社",
+    "literal": "社",
+    "meanings": [
+      "company",
+      "firm",
+      "office",
+      "association",
+      "shrine"
+    ],
+    "onyomi": [
+      "シャ"
+    ],
+    "kunyomi": [
+      "やしろ"
+    ],
+    "strokeCount": 7,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 21,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "社",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-分",
+    "literal": "分",
+    "meanings": [
+      "part",
+      "minute of time",
+      "segment",
+      "share",
+      "degree"
+    ],
+    "onyomi": [
+      "ブン",
+      "フン",
+      "ブ"
+    ],
+    "kunyomi": [
+      "わ.ける",
+      "わ.け",
+      "わ.かれる",
+      "わ.かる",
+      "わ.かつ"
+    ],
+    "strokeCount": 4,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 24,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "分",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-後",
+    "literal": "後",
+    "meanings": [
+      "behind",
+      "back",
+      "later"
+    ],
+    "onyomi": [
+      "ゴ",
+      "コウ"
+    ],
+    "kunyomi": [
+      "のち",
+      "うし.ろ",
+      "うしろ",
+      "あと",
+      "おく.れる"
+    ],
+    "strokeCount": 9,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 26,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "後",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-前",
+    "literal": "前",
+    "meanings": [
+      "in front",
+      "before"
+    ],
+    "onyomi": [
+      "ゼン"
+    ],
+    "kunyomi": [
+      "まえ",
+      "-まえ"
+    ],
+    "strokeCount": 9,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 27,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "前",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-間",
+    "literal": "間",
+    "meanings": [
+      "interval",
+      "space"
+    ],
+    "onyomi": [
+      "カン",
+      "ケン"
+    ],
+    "kunyomi": [
+      "あいだ",
+      "ま",
+      "あい"
+    ],
+    "strokeCount": 12,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 33,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "間",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-東",
+    "literal": "東",
+    "meanings": [
+      "east"
+    ],
+    "onyomi": [
+      "トウ"
+    ],
+    "kunyomi": [
+      "ひがし"
+    ],
+    "strokeCount": 8,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 37,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "東",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-地",
+    "literal": "地",
+    "meanings": [
+      "ground",
+      "earth"
+    ],
+    "onyomi": [
+      "チ",
+      "ジ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 6,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 40,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "地",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-合",
+    "literal": "合",
+    "meanings": [
+      "fit",
+      "suit",
+      "join",
+      "0.1"
+    ],
+    "onyomi": [
+      "ゴウ",
+      "ガッ",
+      "カッ"
+    ],
+    "kunyomi": [
+      "あ.う",
+      "-あ.う",
+      "あ.い",
+      "あい-",
+      "-あ.い",
+      "-あい"
+    ],
+    "strokeCount": 6,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 41,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "合",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-市",
+    "literal": "市",
+    "meanings": [
+      "market",
+      "city",
+      "town"
+    ],
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "いち"
+    ],
+    "strokeCount": 5,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 42,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "市",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-内",
+    "literal": "内",
+    "meanings": [
+      "inside",
+      "within",
+      "between",
+      "among",
+      "house"
+    ],
+    "onyomi": [
+      "ナイ",
+      "ダイ"
+    ],
+    "kunyomi": [
+      "うち"
+    ],
+    "strokeCount": 4,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 44,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "内",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-方",
+    "literal": "方",
+    "meanings": [
+      "direction",
+      "person",
+      "alternative"
+    ],
+    "onyomi": [
+      "ホウ"
+    ],
+    "kunyomi": [
+      "かた",
+      "-かた",
+      "-がた"
+    ],
+    "strokeCount": 4,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 46,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "方",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-今",
+    "literal": "今",
+    "meanings": [
+      "now"
+    ],
+    "onyomi": [
+      "コン",
+      "キン"
+    ],
+    "kunyomi": [
+      "いま"
+    ],
+    "strokeCount": 4,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 49,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "今",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-回",
+    "literal": "回",
+    "meanings": [
+      "-times",
+      "round",
+      "game",
+      "revolve",
+      "counter for occurrences"
+    ],
+    "onyomi": [
+      "カイ",
+      "エ"
+    ],
+    "kunyomi": [
+      "まわ.る",
+      "-まわ.る",
+      "-まわ.り",
+      "まわ.す",
+      "-まわ.す",
+      "まわ.し-"
+    ],
+    "strokeCount": 6,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 50,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "回",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-新",
+    "literal": "新",
+    "meanings": [
+      "new"
+    ],
+    "onyomi": [
+      "シン"
+    ],
+    "kunyomi": [
+      "あたら.しい",
+      "あら.た",
+      "あら-",
+      "にい-"
+    ],
+    "strokeCount": 13,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 51,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "新",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-場",
+    "literal": "場",
+    "meanings": [
+      "location",
+      "place"
+    ],
+    "onyomi": [
+      "ジョウ",
+      "チョウ"
+    ],
+    "kunyomi": [
+      "ば"
+    ],
+    "strokeCount": 12,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 52,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "場",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-米",
+    "literal": "米",
+    "meanings": [
+      "rice",
+      "USA",
+      "metre"
+    ],
+    "onyomi": [
+      "ベイ",
+      "マイ",
+      "メエトル"
+    ],
+    "kunyomi": [
+      "こめ",
+      "よね"
+    ],
+    "strokeCount": 6,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 61,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "米",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-高",
+    "literal": "高",
+    "meanings": [
+      "tall",
+      "high",
+      "expensive"
+    ],
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [
+      "たか.い",
+      "たか",
+      "-だか",
+      "たか.まる",
+      "たか.める"
+    ],
+    "strokeCount": 10,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 65,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "高",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-明",
+    "literal": "明",
+    "meanings": [
+      "bright",
+      "light"
+    ],
+    "onyomi": [
+      "メイ",
+      "ミョウ",
+      "ミン"
+    ],
+    "kunyomi": [
+      "あ.かり",
+      "あか.るい",
+      "あか.るむ",
+      "あか.らむ",
+      "あき.らか",
+      "あ.ける"
+    ],
+    "strokeCount": 8,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 67,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "明",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-京",
+    "literal": "京",
+    "meanings": [
+      "capital",
+      "10**16"
+    ],
+    "onyomi": [
+      "キョウ",
+      "ケイ",
+      "キン"
+    ],
+    "kunyomi": [
+      "みやこ"
+    ],
+    "strokeCount": 8,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 74,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "京",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-通",
+    "literal": "通",
+    "meanings": [
+      "traffic",
+      "pass through",
+      "avenue",
+      "commute",
+      "counter for letters, notes, documents, etc."
+    ],
+    "onyomi": [
+      "ツウ",
+      "ツ"
+    ],
+    "kunyomi": [
+      "とお.る",
+      "とお.り",
+      "-とお.り",
+      "-どお.り",
+      "とお.す",
+      "とお.し"
+    ],
+    "strokeCount": 10,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 80,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "通",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-外",
+    "literal": "外",
+    "meanings": [
+      "outside"
+    ],
+    "onyomi": [
+      "ガイ",
+      "ゲ"
+    ],
+    "kunyomi": [
+      "そと",
+      "ほか",
+      "はず.す",
+      "はず.れる",
+      "と-"
+    ],
+    "strokeCount": 5,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 81,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "外",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-言",
+    "literal": "言",
+    "meanings": [
+      "say",
+      "word"
+    ],
+    "onyomi": [
+      "ゲン",
+      "ゴン"
+    ],
+    "kunyomi": [
+      "い.う",
+      "こと"
+    ],
+    "strokeCount": 7,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 83,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "言",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-理",
+    "literal": "理",
+    "meanings": [
+      "logic",
+      "arrangement",
+      "reason",
+      "justice",
+      "truth"
+    ],
+    "onyomi": [
+      "リ"
+    ],
+    "kunyomi": [
+      "ことわり"
+    ],
+    "strokeCount": 11,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 86,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "理",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-体",
+    "literal": "体",
+    "meanings": [
+      "body",
+      "substance",
+      "object",
+      "reality",
+      "counter for images"
+    ],
+    "onyomi": [
+      "タイ",
+      "テイ"
+    ],
+    "kunyomi": [
+      "からだ",
+      "かたち"
+    ],
+    "strokeCount": 7,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 88,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "体",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-当",
+    "literal": "当",
+    "meanings": [
+      "hit",
+      "right",
+      "appropriate",
+      "himself"
+    ],
+    "onyomi": [
+      "トウ"
+    ],
+    "kunyomi": [
+      "あ.たる",
+      "あ.たり",
+      "あ.てる",
+      "あ.て",
+      "まさ.に",
+      "まさ.にべし"
+    ],
+    "strokeCount": 6,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 91,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "当",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-首",
+    "literal": "首",
+    "meanings": [
+      "neck",
+      "counter for songs and poems"
+    ],
+    "onyomi": [
+      "シュ"
+    ],
+    "kunyomi": [
+      "くび"
+    ],
+    "strokeCount": 9,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 98,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "首",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-来",
+    "literal": "来",
+    "meanings": [
+      "come",
+      "due",
+      "next",
+      "cause",
+      "become"
+    ],
+    "onyomi": [
+      "ライ",
+      "タイ"
+    ],
+    "kunyomi": [
+      "く.る",
+      "きた.る",
+      "きた.す",
+      "き.たす",
+      "き.たる",
+      "き"
+    ],
+    "strokeCount": 7,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 102,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "来",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-作",
+    "literal": "作",
+    "meanings": [
+      "make",
+      "production",
+      "prepare",
+      "build"
+    ],
+    "onyomi": [
+      "サク",
+      "サ"
+    ],
+    "kunyomi": [
+      "つく.る",
+      "つく.り",
+      "-づく.り"
+    ],
+    "strokeCount": 7,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 103,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "作",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-用",
+    "literal": "用",
+    "meanings": [
+      "utilize",
+      "business",
+      "service",
+      "use",
+      "employ"
+    ],
+    "onyomi": [
+      "ヨウ"
+    ],
+    "kunyomi": [
+      "もち.いる"
+    ],
+    "strokeCount": 5,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 107,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "用",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-強",
+    "literal": "強",
+    "meanings": [
+      "strong"
+    ],
+    "onyomi": [
+      "キョウ",
+      "ゴウ"
+    ],
+    "kunyomi": [
+      "つよ.い",
+      "つよ.まる",
+      "つよ.める",
+      "し.いる",
+      "こわ.い"
+    ],
+    "strokeCount": 11,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 112,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "強",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-公",
+    "literal": "公",
+    "meanings": [
+      "public",
+      "prince",
+      "official",
+      "governmental"
+    ],
+    "onyomi": [
+      "コウ",
+      "ク"
+    ],
+    "kunyomi": [
+      "おおやけ"
+    ],
+    "strokeCount": 4,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 118,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "公",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-野",
+    "literal": "野",
+    "meanings": [
+      "plains",
+      "field",
+      "rustic",
+      "civilian life"
+    ],
+    "onyomi": [
+      "ヤ",
+      "ショ"
+    ],
+    "kunyomi": [
+      "の",
+      "の-"
+    ],
+    "strokeCount": 11,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 120,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "野",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-思",
+    "literal": "思",
+    "meanings": [
+      "think"
+    ],
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "おも.う",
+      "おもえら.く",
+      "おぼ.す"
+    ],
+    "strokeCount": 9,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 132,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "思",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-家",
+    "literal": "家",
+    "meanings": [
+      "house",
+      "home",
+      "family",
+      "professional",
+      "expert"
+    ],
+    "onyomi": [
+      "カ",
+      "ケ"
+    ],
+    "kunyomi": [
+      "いえ",
+      "や",
+      "うち"
+    ],
+    "strokeCount": 10,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 133,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "家",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-話",
+    "literal": "話",
+    "meanings": [
+      "tale",
+      "talk"
+    ],
+    "onyomi": [
+      "ワ"
+    ],
+    "kunyomi": [
+      "はな.す",
+      "はなし"
+    ],
+    "strokeCount": 13,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 134,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "話",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-多",
+    "literal": "多",
+    "meanings": [
+      "many",
+      "frequent",
+      "much"
+    ],
+    "onyomi": [
+      "タ"
+    ],
+    "kunyomi": [
+      "おお.い",
+      "まさ.に",
+      "まさ.る"
+    ],
+    "strokeCount": 6,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 139,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "多",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-数",
+    "literal": "数",
+    "meanings": [
+      "number",
+      "strength",
+      "fate",
+      "law",
+      "figures"
+    ],
+    "onyomi": [
+      "スウ",
+      "ス",
+      "サク",
+      "ソク",
+      "シュ"
+    ],
+    "kunyomi": [
+      "かず",
+      "かぞ.える",
+      "しばしば",
+      "せ.める",
+      "わずらわ.しい"
+    ],
+    "strokeCount": 13,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 148,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "数",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-記",
+    "literal": "記",
+    "meanings": [
+      "scribe",
+      "account",
+      "narrative"
+    ],
+    "onyomi": [
+      "キ"
+    ],
+    "kunyomi": [
+      "しる.す"
+    ],
+    "strokeCount": 10,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 149,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "記",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-北",
+    "literal": "北",
+    "meanings": [
+      "north"
+    ],
+    "onyomi": [
+      "ホク"
+    ],
+    "kunyomi": [
+      "きた"
+    ],
+    "strokeCount": 5,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 153,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "北",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-午",
+    "literal": "午",
+    "meanings": [
+      "noon",
+      "sign of the horse",
+      "11AM-1PM",
+      "seventh sign of Chinese zodiac"
+    ],
+    "onyomi": [
+      "ゴ"
+    ],
+    "kunyomi": [
+      "うま"
+    ],
+    "strokeCount": 4,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 154,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "午",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-心",
+    "literal": "心",
+    "meanings": [
+      "heart",
+      "mind",
+      "spirit",
+      "heart radical (no. 61)"
+    ],
+    "onyomi": [
+      "シン"
+    ],
+    "kunyomi": [
+      "こころ",
+      "-ごころ"
+    ],
+    "strokeCount": 4,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 157,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "心",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-点",
+    "literal": "点",
+    "meanings": [
+      "spot",
+      "point",
+      "mark",
+      "speck",
+      "decimal point"
+    ],
+    "onyomi": [
+      "テン"
+    ],
+    "kunyomi": [
+      "つ.ける",
+      "つ.く",
+      "た.てる",
+      "さ.す",
+      "とぼ.す",
+      "とも.す"
+    ],
+    "strokeCount": 9,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 165,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "点",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-教",
+    "literal": "教",
+    "meanings": [
+      "teach",
+      "faith",
+      "doctrine"
+    ],
+    "onyomi": [
+      "キョウ"
+    ],
+    "kunyomi": [
+      "おし.える",
+      "おそ.わる"
+    ],
+    "strokeCount": 11,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 166,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "教",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-書",
+    "literal": "書",
+    "meanings": [
+      "write"
+    ],
+    "onyomi": [
+      "ショ"
+    ],
+    "kunyomi": [
+      "か.く",
+      "-が.き",
+      "-がき"
+    ],
+    "strokeCount": 10,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 169,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "書",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-活",
+    "literal": "活",
+    "meanings": [
+      "lively",
+      "resuscitation",
+      "being helped",
+      "living"
+    ],
+    "onyomi": [
+      "カツ"
+    ],
+    "kunyomi": [
+      "い.きる",
+      "い.かす",
+      "い.ける"
+    ],
+    "strokeCount": 9,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 171,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "活",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-原",
+    "literal": "原",
+    "meanings": [
+      "meadow",
+      "original",
+      "primitive",
+      "field",
+      "plain"
+    ],
+    "onyomi": [
+      "ゲン"
+    ],
+    "kunyomi": [
+      "はら"
+    ],
+    "strokeCount": 10,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 172,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "原",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-交",
+    "literal": "交",
+    "meanings": [
+      "mingle",
+      "mixing",
+      "association",
+      "coming &amp; going"
+    ],
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [
+      "まじ.わる",
+      "まじ.える",
+      "ま.じる",
+      "まじ.る",
+      "ま.ざる",
+      "ま.ぜる"
+    ],
+    "strokeCount": 6,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 178,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "交",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-元",
+    "literal": "元",
+    "meanings": [
+      "beginning",
+      "former time",
+      "origin"
+    ],
+    "onyomi": [
+      "ゲン",
+      "ガン"
+    ],
+    "kunyomi": [
+      "もと"
+    ],
+    "strokeCount": 4,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 192,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "元",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-近",
+    "literal": "近",
+    "meanings": [
+      "near",
+      "early",
+      "akin",
+      "tantamount"
+    ],
+    "onyomi": [
+      "キン",
+      "コン"
+    ],
+    "kunyomi": [
+      "ちか.い"
+    ],
+    "strokeCount": 7,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 194,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "近",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-考",
+    "literal": "考",
+    "meanings": [
+      "consider",
+      "think over"
+    ],
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [
+      "かんが.える",
+      "かんが.え"
+    ],
+    "strokeCount": 6,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 196,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "考",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-画",
+    "literal": "画",
+    "meanings": [
+      "brush-stroke",
+      "picture"
+    ],
+    "onyomi": [
+      "ガ",
+      "カク",
+      "エ",
+      "カイ"
+    ],
+    "kunyomi": [
+      "えが.く",
+      "かく.する",
+      "かぎ.る",
+      "はかりごと",
+      "はか.る"
+    ],
+    "strokeCount": 8,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 199,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "画",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-海",
+    "literal": "海",
+    "meanings": [
+      "sea",
+      "ocean"
+    ],
+    "onyomi": [
+      "カイ"
+    ],
+    "kunyomi": [
+      "うみ"
+    ],
+    "strokeCount": 9,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 200,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "海",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-売",
+    "literal": "売",
+    "meanings": [
+      "sell"
+    ],
+    "onyomi": [
+      "バイ"
+    ],
+    "kunyomi": [
+      "う.る",
+      "う.れる"
+    ],
+    "strokeCount": 7,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 202,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "売",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-組",
+    "literal": "組",
+    "meanings": [
+      "association",
+      "braid",
+      "plait",
+      "construct",
+      "assemble"
+    ],
+    "onyomi": [
+      "ソ"
+    ],
+    "kunyomi": [
+      "く.む",
+      "くみ",
+      "-ぐみ"
+    ],
+    "strokeCount": 11,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 204,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "組",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-知",
+    "literal": "知",
+    "meanings": [
+      "know",
+      "wisdom"
+    ],
+    "onyomi": [
+      "チ"
+    ],
+    "kunyomi": [
+      "し.る",
+      "し.らせる"
+    ],
+    "strokeCount": 8,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 205,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "知",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-道",
+    "literal": "道",
+    "meanings": [
+      "road-way",
+      "street",
+      "district",
+      "journey",
+      "course"
+    ],
+    "onyomi": [
+      "ドウ",
+      "トウ"
+    ],
+    "kunyomi": [
+      "みち",
+      "いう"
+    ],
+    "strokeCount": 12,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 207,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "道",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-引",
+    "literal": "引",
+    "meanings": [
+      "pull",
+      "tug",
+      "jerk",
+      "admit",
+      "install"
+    ],
+    "onyomi": [
+      "イン"
+    ],
+    "kunyomi": [
+      "ひ.く",
+      "ひ.ける"
+    ],
+    "strokeCount": 4,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 218,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "引",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-半",
+    "literal": "半",
+    "meanings": [
+      "half",
+      "middle",
+      "odd number",
+      "semi-",
+      "part-"
+    ],
+    "onyomi": [
+      "ハン"
+    ],
+    "kunyomi": [
+      "なか.ば"
+    ],
+    "strokeCount": 5,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 224,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "半",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-計",
+    "literal": "計",
+    "meanings": [
+      "plot",
+      "plan",
+      "scheme",
+      "measure"
+    ],
+    "onyomi": [
+      "ケイ"
+    ],
+    "kunyomi": [
+      "はか.る",
+      "はか.らう"
+    ],
+    "strokeCount": 9,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 228,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "計",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-直",
+    "literal": "直",
+    "meanings": [
+      "straightaway",
+      "honesty",
+      "frankness",
+      "fix",
+      "repair"
+    ],
+    "onyomi": [
+      "チョク",
+      "ジキ",
+      "ジカ"
+    ],
+    "kunyomi": [
+      "ただ.ちに",
+      "なお.す",
+      "-なお.す",
+      "なお.る",
+      "なお.き",
+      "す.ぐ"
+    ],
+    "strokeCount": 8,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 246,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "直",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-朝",
+    "literal": "朝",
+    "meanings": [
+      "morning",
+      "dynasty",
+      "regime",
+      "epoch",
+      "period"
+    ],
+    "onyomi": [
+      "チョウ"
+    ],
+    "kunyomi": [
+      "あさ"
+    ],
+    "strokeCount": 12,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 248,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "朝",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-西",
+    "literal": "西",
+    "meanings": [
+      "west",
+      "Spain"
+    ],
+    "onyomi": [
+      "セイ",
+      "サイ",
+      "ス"
+    ],
+    "kunyomi": [
+      "にし"
+    ],
+    "strokeCount": 6,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 259,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "西",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-台",
+    "literal": "台",
+    "meanings": [
+      "pedestal",
+      "a stand",
+      "counter for machines and vehicles"
+    ],
+    "onyomi": [
+      "ダイ",
+      "タイ"
+    ],
+    "kunyomi": [
+      "うてな",
+      "われ",
+      "つかさ"
+    ],
+    "strokeCount": 5,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 262,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "台",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-広",
+    "literal": "広",
+    "meanings": [
+      "wide",
+      "broad",
+      "spacious"
+    ],
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [
+      "ひろ.い",
+      "ひろ.まる",
+      "ひろ.める",
+      "ひろ.がる",
+      "ひろ.げる"
+    ],
+    "strokeCount": 5,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 263,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "広",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-電",
+    "literal": "電",
+    "meanings": [
+      "electricity"
+    ],
+    "onyomi": [
+      "デン"
+    ],
+    "kunyomi": [],
+    "strokeCount": 13,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 268,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "電",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-少",
+    "literal": "少",
+    "meanings": [
+      "few",
+      "little"
+    ],
+    "onyomi": [
+      "ショウ"
+    ],
+    "kunyomi": [
+      "すく.ない",
+      "すこ.し"
+    ],
+    "strokeCount": 4,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 287,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "少",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-工",
+    "literal": "工",
+    "meanings": [
+      "craft",
+      "construction",
+      "katakana e radical (no. 48)"
+    ],
+    "onyomi": [
+      "コウ",
+      "ク",
+      "グ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 3,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 299,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "工",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-語",
+    "literal": "語",
+    "meanings": [
+      "word",
+      "speech",
+      "language"
+    ],
+    "onyomi": [
+      "ゴ"
+    ],
+    "kunyomi": [
+      "かた.る",
+      "かた.らう"
+    ],
+    "strokeCount": 14,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 301,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "語",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-止",
+    "literal": "止",
+    "meanings": [
+      "stop",
+      "halt"
+    ],
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "と.まる",
+      "-ど.まり",
+      "と.める",
+      "-と.める",
+      "-ど.め",
+      "とど.める"
+    ],
+    "strokeCount": 4,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 310,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "止",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-聞",
+    "literal": "聞",
+    "meanings": [
+      "hear",
+      "ask",
+      "listen"
+    ],
+    "onyomi": [
+      "ブン",
+      "モン"
+    ],
+    "kunyomi": [
+      "き.く",
+      "き.こえる"
+    ],
+    "strokeCount": 14,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 319,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "聞",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-切",
+    "literal": "切",
+    "meanings": [
+      "cut",
+      "cutoff",
+      "be sharp"
+    ],
+    "onyomi": [
+      "セツ",
+      "サイ"
+    ],
+    "kunyomi": [
+      "き.る",
+      "-き.る",
+      "き.り",
+      "-き.り",
+      "-ぎ.り",
+      "き.れる"
+    ],
+    "strokeCount": 4,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 324,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "切",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-食",
+    "literal": "食",
+    "meanings": [
+      "eat",
+      "food"
+    ],
+    "onyomi": [
+      "ショク",
+      "ジキ"
+    ],
+    "kunyomi": [
+      "く.う",
+      "く.らう",
+      "た.べる",
+      "は.む"
+    ],
+    "strokeCount": 9,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 328,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "食",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-何",
+    "literal": "何",
+    "meanings": [
+      "what"
+    ],
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [
+      "なに",
+      "なん",
+      "なに-",
+      "なん-"
+    ],
+    "strokeCount": 7,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 340,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "何",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-南",
+    "literal": "南",
+    "meanings": [
+      "south"
+    ],
+    "onyomi": [
+      "ナン",
+      "ナ"
+    ],
+    "kunyomi": [
+      "みなみ"
+    ],
+    "strokeCount": 9,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 341,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "南",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-番",
+    "literal": "番",
+    "meanings": [
+      "turn",
+      "number in a series"
+    ],
+    "onyomi": [
+      "バン"
+    ],
+    "kunyomi": [
+      "つが.い"
+    ],
+    "strokeCount": 12,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 348,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "番",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-算",
+    "literal": "算",
+    "meanings": [
+      "calculate",
+      "divining",
+      "number",
+      "abacus",
+      "probability"
+    ],
+    "onyomi": [
+      "サン"
+    ],
+    "kunyomi": [
+      "そろ"
+    ],
+    "strokeCount": 14,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 361,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "算",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-楽",
+    "literal": "楽",
+    "meanings": [
+      "music",
+      "comfort",
+      "ease"
+    ],
+    "onyomi": [
+      "ガク",
+      "ラク",
+      "ゴウ"
+    ],
+    "kunyomi": [
+      "たの.しい",
+      "たの.しむ",
+      "この.む"
+    ],
+    "strokeCount": 13,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 373,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "楽",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-万",
+    "literal": "万",
+    "meanings": [
+      "ten thousand",
+      "10,000"
+    ],
+    "onyomi": [
+      "マン",
+      "バン"
+    ],
+    "kunyomi": [
+      "よろず"
+    ],
+    "strokeCount": 3,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 375,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "万",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-店",
+    "literal": "店",
+    "meanings": [
+      "store",
+      "shop"
+    ],
+    "onyomi": [
+      "テン"
+    ],
+    "kunyomi": [
+      "みせ",
+      "たな"
+    ],
+    "strokeCount": 8,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 378,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "店",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-線",
+    "literal": "線",
+    "meanings": [
+      "line",
+      "track"
+    ],
+    "onyomi": [
+      "セン"
+    ],
+    "kunyomi": [
+      "すじ"
+    ],
+    "strokeCount": 15,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 382,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "線",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-声",
+    "literal": "声",
+    "meanings": [
+      "voice"
+    ],
+    "onyomi": [
+      "セイ",
+      "ショウ"
+    ],
+    "kunyomi": [
+      "こえ",
+      "こわ-"
+    ],
+    "strokeCount": 7,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 388,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "声",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-親",
+    "literal": "親",
+    "meanings": [
+      "parent",
+      "intimacy",
+      "relative",
+      "familiarity",
+      "dealer (cards)"
+    ],
+    "onyomi": [
+      "シン"
+    ],
+    "kunyomi": [
+      "おや",
+      "おや-",
+      "した.しい",
+      "した.しむ"
+    ],
+    "strokeCount": 16,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 406,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "親",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-形",
+    "literal": "形",
+    "meanings": [
+      "shape",
+      "form",
+      "style"
+    ],
+    "onyomi": [
+      "ケイ",
+      "ギョウ"
+    ],
+    "kunyomi": [
+      "かた",
+      "-がた",
+      "かたち",
+      "なり"
+    ],
+    "strokeCount": 7,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 418,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "形",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-頭",
+    "literal": "頭",
+    "meanings": [
+      "head",
+      "counter for large animals"
+    ],
+    "onyomi": [
+      "トウ",
+      "ズ",
+      "ト"
+    ],
+    "kunyomi": [
+      "あたま",
+      "かしら",
+      "-がしら",
+      "かぶり"
+    ],
+    "strokeCount": 16,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 433,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "頭",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-毎",
+    "literal": "毎",
+    "meanings": [
+      "every"
+    ],
+    "onyomi": [
+      "マイ"
+    ],
+    "kunyomi": [
+      "ごと",
+      "-ごと.に"
+    ],
+    "strokeCount": 6,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 436,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "毎",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-門",
+    "literal": "門",
+    "meanings": [
+      "gate",
+      "counter for cannons"
+    ],
+    "onyomi": [
+      "モン"
+    ],
+    "kunyomi": [
+      "かど",
+      "と"
+    ],
+    "strokeCount": 8,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 452,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "門",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-答",
+    "literal": "答",
+    "meanings": [
+      "solution",
+      "answer"
+    ],
+    "onyomi": [
+      "トウ"
+    ],
+    "kunyomi": [
+      "こた.える",
+      "こた.え"
+    ],
+    "strokeCount": 12,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 486,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "答",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-夜",
+    "literal": "夜",
+    "meanings": [
+      "night",
+      "evening"
+    ],
+    "onyomi": [
+      "ヤ"
+    ],
+    "kunyomi": [
+      "よ",
+      "よる"
+    ],
+    "strokeCount": 8,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 487,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "夜",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-帰",
+    "literal": "帰",
+    "meanings": [
+      "homecoming",
+      "arrive at",
+      "lead to",
+      "result in"
+    ],
+    "onyomi": [
+      "キ"
+    ],
+    "kunyomi": [
+      "かえ.る",
+      "かえ.す",
+      "おく.る",
+      "とつ.ぐ"
+    ],
+    "strokeCount": 10,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 504,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "帰",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-谷",
+    "literal": "谷",
+    "meanings": [
+      "valley"
+    ],
+    "onyomi": [
+      "コク"
+    ],
+    "kunyomi": [
+      "たに",
+      "きわ.まる"
+    ],
+    "strokeCount": 7,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 508,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "谷",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-古",
+    "literal": "古",
+    "meanings": [
+      "old"
+    ],
+    "onyomi": [
+      "コ"
+    ],
+    "kunyomi": [
+      "ふる.い",
+      "ふる-",
+      "-ふる.す"
+    ],
+    "strokeCount": 5,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 509,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "古",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-歌",
+    "literal": "歌",
+    "meanings": [
+      "song",
+      "sing"
+    ],
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [
+      "うた",
+      "うた.う"
+    ],
+    "strokeCount": 14,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 519,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "歌",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-買",
+    "literal": "買",
+    "meanings": [
+      "buy"
+    ],
+    "onyomi": [
+      "バイ"
+    ],
+    "kunyomi": [
+      "か.う"
+    ],
+    "strokeCount": 12,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 520,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "買",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-光",
+    "literal": "光",
+    "meanings": [
+      "ray",
+      "light"
+    ],
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [
+      "ひか.る",
+      "ひかり"
+    ],
+    "strokeCount": 6,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 527,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "光",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-科",
+    "literal": "科",
+    "meanings": [
+      "department",
+      "course",
+      "section"
+    ],
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 9,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 531,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "科",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-細",
+    "literal": "細",
+    "meanings": [
+      "dainty",
+      "get thin",
+      "taper",
+      "slender",
+      "narrow"
+    ],
+    "onyomi": [
+      "サイ"
+    ],
+    "kunyomi": [
+      "ほそ.い",
+      "ほそ.る",
+      "こま.か",
+      "こま.かい"
+    ],
+    "strokeCount": 11,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 537,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "細",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-図",
+    "literal": "図",
+    "meanings": [
+      "map",
+      "drawing",
+      "plan",
+      "extraordinary",
+      "audacious"
+    ],
+    "onyomi": [
+      "ズ",
+      "ト"
+    ],
+    "kunyomi": [
+      "え",
+      "はか.る"
+    ],
+    "strokeCount": 7,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 539,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "図",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-週",
+    "literal": "週",
+    "meanings": [
+      "week"
+    ],
+    "onyomi": [
+      "シュウ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 11,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 540,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "週",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-丸",
+    "literal": "丸",
+    "meanings": [
+      "round",
+      "full (month)",
+      "perfection",
+      "-ship",
+      "pills"
+    ],
+    "onyomi": [
+      "ガン"
+    ],
+    "kunyomi": [
+      "まる",
+      "まる.める",
+      "まる.い"
+    ],
+    "strokeCount": 3,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 542,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "丸",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-室",
+    "literal": "室",
+    "meanings": [
+      "room",
+      "apartment",
+      "chamber",
+      "greenhouse",
+      "cellar"
+    ],
+    "onyomi": [
+      "シツ"
+    ],
+    "kunyomi": [
+      "むろ"
+    ],
+    "strokeCount": 9,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 550,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "室",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-太",
+    "literal": "太",
+    "meanings": [
+      "plump",
+      "thick",
+      "big around"
+    ],
+    "onyomi": [
+      "タイ",
+      "タ"
+    ],
+    "kunyomi": [
+      "ふと.い",
+      "ふと.る"
+    ],
+    "strokeCount": 4,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 552,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "太",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-歩",
+    "literal": "歩",
+    "meanings": [
+      "walk",
+      "counter for steps"
+    ],
+    "onyomi": [
+      "ホ",
+      "ブ",
+      "フ"
+    ],
+    "kunyomi": [
+      "ある.く",
+      "あゆ.む"
+    ],
+    "strokeCount": 8,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 554,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "歩",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-風",
+    "literal": "風",
+    "meanings": [
+      "wind",
+      "air",
+      "style",
+      "manner"
+    ],
+    "onyomi": [
+      "フウ",
+      "フ"
+    ],
+    "kunyomi": [
+      "かぜ",
+      "かざ-"
+    ],
+    "strokeCount": 9,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 558,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "風",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-紙",
+    "literal": "紙",
+    "meanings": [
+      "paper"
+    ],
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "かみ"
+    ],
+    "strokeCount": 10,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 559,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "紙",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-母",
+    "literal": "母",
+    "meanings": [
+      "mother"
+    ],
+    "onyomi": [
+      "ボ"
+    ],
+    "kunyomi": [
+      "はは",
+      "も"
+    ],
+    "strokeCount": 5,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 570,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "母",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-黒",
+    "literal": "黒",
+    "meanings": [
+      "black"
+    ],
+    "onyomi": [
+      "コク"
+    ],
+    "kunyomi": [
+      "くろ",
+      "くろ.ずむ",
+      "くろ.い"
+    ],
+    "strokeCount": 11,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 573,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "黒",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-戸",
+    "literal": "戸",
+    "meanings": [
+      "door",
+      "counter for houses",
+      "door radical (no. 63)"
+    ],
+    "onyomi": [
+      "コ"
+    ],
+    "kunyomi": [
+      "と"
+    ],
+    "strokeCount": 4,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 575,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "戸",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-春",
+    "literal": "春",
+    "meanings": [
+      "springtime",
+      "spring (season)"
+    ],
+    "onyomi": [
+      "シュン"
+    ],
+    "kunyomi": [
+      "はる"
+    ],
+    "strokeCount": 9,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 579,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "春",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-読",
+    "literal": "読",
+    "meanings": [
+      "read"
+    ],
+    "onyomi": [
+      "ドク",
+      "トク",
+      "トウ"
+    ],
+    "kunyomi": [
+      "よ.む",
+      "-よ.み"
+    ],
+    "strokeCount": 14,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 618,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "読",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-色",
+    "literal": "色",
+    "meanings": [
+      "color"
+    ],
+    "onyomi": [
+      "ショク",
+      "シキ"
+    ],
+    "kunyomi": [
+      "いろ"
+    ],
+    "strokeCount": 6,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 621,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "色",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-友",
+    "literal": "友",
+    "meanings": [
+      "friend"
+    ],
+    "onyomi": [
+      "ユウ"
+    ],
+    "kunyomi": [
+      "とも"
+    ],
+    "strokeCount": 4,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 622,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "友",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-走",
+    "literal": "走",
+    "meanings": [
+      "run"
+    ],
+    "onyomi": [
+      "ソウ"
+    ],
+    "kunyomi": [
+      "はし.る"
+    ],
+    "strokeCount": 7,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 626,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "走",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-園",
+    "literal": "園",
+    "meanings": [
+      "park",
+      "garden",
+      "yard",
+      "farm"
+    ],
+    "onyomi": [
+      "エン"
+    ],
+    "kunyomi": [
+      "その"
+    ],
+    "strokeCount": 13,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 628,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "園",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-秋",
+    "literal": "秋",
+    "meanings": [
+      "autumn"
+    ],
+    "onyomi": [
+      "シュウ"
+    ],
+    "kunyomi": [
+      "あき",
+      "とき"
+    ],
+    "strokeCount": 9,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 635,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "秋",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-馬",
+    "literal": "馬",
+    "meanings": [
+      "horse"
+    ],
+    "onyomi": [
+      "バ",
+      "メ",
+      "マ",
+      "ボ",
+      "モ"
+    ],
+    "kunyomi": [
+      "うま",
+      "ま"
+    ],
+    "strokeCount": 10,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 639,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "馬",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-父",
+    "literal": "父",
+    "meanings": [
+      "father"
+    ],
+    "onyomi": [
+      "フ"
+    ],
+    "kunyomi": [
+      "ちち"
+    ],
+    "strokeCount": 4,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 646,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "父",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-夏",
+    "literal": "夏",
+    "meanings": [
+      "summer"
+    ],
+    "onyomi": [
+      "カ",
+      "ガ",
+      "ゲ"
+    ],
+    "kunyomi": [
+      "なつ"
+    ],
+    "strokeCount": 10,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 659,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "夏",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-顔",
+    "literal": "顔",
+    "meanings": [
+      "face",
+      "expression"
+    ],
+    "onyomi": [
+      "ガン"
+    ],
+    "kunyomi": [
+      "かお"
+    ],
+    "strokeCount": 18,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 676,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "顔",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-船",
+    "literal": "船",
+    "meanings": [
+      "ship",
+      "boat"
+    ],
+    "onyomi": [
+      "セン"
+    ],
+    "kunyomi": [
+      "ふね",
+      "ふな-"
+    ],
+    "strokeCount": 11,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 713,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "船",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-羽",
+    "literal": "羽",
+    "meanings": [
+      "feathers",
+      "counter for birds, rabbits"
+    ],
+    "onyomi": [
+      "ウ"
+    ],
+    "kunyomi": [
+      "は",
+      "わ",
+      "はね"
+    ],
+    "strokeCount": 6,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 748,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "羽",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-岩",
+    "literal": "岩",
+    "meanings": [
+      "boulder",
+      "rock",
+      "cliff"
+    ],
+    "onyomi": [
+      "ガン"
+    ],
+    "kunyomi": [
+      "いわ"
+    ],
+    "strokeCount": 8,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 787,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "岩",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-角",
+    "literal": "角",
+    "meanings": [
+      "angle",
+      "corner",
+      "square",
+      "horn",
+      "antlers"
+    ],
+    "onyomi": [
+      "カク"
+    ],
+    "kunyomi": [
+      "かど",
+      "つの"
+    ],
+    "strokeCount": 7,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 805,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "角",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-池",
+    "literal": "池",
+    "meanings": [
+      "pond",
+      "cistern",
+      "pool",
+      "reservoir"
+    ],
+    "onyomi": [
+      "チ"
+    ],
+    "kunyomi": [
+      "いけ"
+    ],
+    "strokeCount": 6,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 827,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "池",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-星",
+    "literal": "星",
+    "meanings": [
+      "star",
+      "spot",
+      "dot",
+      "mark"
+    ],
+    "onyomi": [
+      "セイ",
+      "ショウ"
+    ],
+    "kunyomi": [
+      "ほし",
+      "-ぼし"
+    ],
+    "strokeCount": 9,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 844,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "星",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-寺",
+    "literal": "寺",
+    "meanings": [
+      "Buddhist temple"
+    ],
+    "onyomi": [
+      "ジ"
+    ],
+    "kunyomi": [
+      "てら"
+    ],
+    "strokeCount": 6,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 879,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "寺",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-遠",
+    "literal": "遠",
+    "meanings": [
+      "distant",
+      "far"
+    ],
+    "onyomi": [
+      "エン",
+      "オン"
+    ],
+    "kunyomi": [
+      "とお.い"
+    ],
+    "strokeCount": 13,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 887,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "遠",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-絵",
+    "literal": "絵",
+    "meanings": [
+      "picture",
+      "drawing",
+      "painting",
+      "sketch"
+    ],
+    "onyomi": [
+      "カイ",
+      "エ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 12,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 895,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "絵",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-曜",
+    "literal": "曜",
+    "meanings": [
+      "weekday"
+    ],
+    "onyomi": [
+      "ヨウ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 18,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 940,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "曜",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-弱",
+    "literal": "弱",
+    "meanings": [
+      "weak",
+      "frail"
+    ],
+    "onyomi": [
+      "ジャク"
+    ],
+    "kunyomi": [
+      "よわ.い",
+      "よわ.る",
+      "よわ.まる",
+      "よわ.める"
+    ],
+    "strokeCount": 10,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 958,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "弱",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-肉",
+    "literal": "肉",
+    "meanings": [
+      "meat"
+    ],
+    "onyomi": [
+      "ニク"
+    ],
+    "kunyomi": [
+      "しし"
+    ],
+    "strokeCount": 6,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 986,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "肉",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-晴",
+    "literal": "晴",
+    "meanings": [
+      "clear up"
+    ],
+    "onyomi": [
+      "セイ"
+    ],
+    "kunyomi": [
+      "は.れる",
+      "は.れ",
+      "は.れ-",
+      "-ば.れ",
+      "は.らす"
+    ],
+    "strokeCount": 12,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 1022,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "晴",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-鳥",
+    "literal": "鳥",
+    "meanings": [
+      "bird",
+      "chicken"
+    ],
+    "onyomi": [
+      "チョウ"
+    ],
+    "kunyomi": [
+      "とり"
+    ],
+    "strokeCount": 11,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 1043,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "鳥",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-冬",
+    "literal": "冬",
+    "meanings": [
+      "winter"
+    ],
+    "onyomi": [
+      "トウ"
+    ],
+    "kunyomi": [
+      "ふゆ"
+    ],
+    "strokeCount": 5,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 1090,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "冬",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-里",
+    "literal": "里",
+    "meanings": [
+      "ri",
+      "village",
+      "parent's home",
+      "league"
+    ],
+    "onyomi": [
+      "リ"
+    ],
+    "kunyomi": [
+      "さと"
+    ],
+    "strokeCount": 7,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 1096,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "里",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-昼",
+    "literal": "昼",
+    "meanings": [
+      "daytime",
+      "noon"
+    ],
+    "onyomi": [
+      "チュウ"
+    ],
+    "kunyomi": [
+      "ひる"
+    ],
+    "strokeCount": 9,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 1115,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "昼",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-茶",
+    "literal": "茶",
+    "meanings": [
+      "tea"
+    ],
+    "onyomi": [
+      "チャ",
+      "サ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 9,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 1116,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "茶",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-雪",
+    "literal": "雪",
+    "meanings": [
+      "snow"
+    ],
+    "onyomi": [
+      "セツ"
+    ],
+    "kunyomi": [
+      "ゆき"
+    ],
+    "strokeCount": 11,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 1131,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "雪",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-弟",
+    "literal": "弟",
+    "meanings": [
+      "younger brother",
+      "faithful service to elders"
+    ],
+    "onyomi": [
+      "テイ",
+      "ダイ",
+      "デ"
+    ],
+    "kunyomi": [
+      "おとうと"
+    ],
+    "strokeCount": 7,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 1161,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "弟",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-毛",
+    "literal": "毛",
+    "meanings": [
+      "fur",
+      "hair",
+      "feather",
+      "down"
+    ],
+    "onyomi": [
+      "モウ"
+    ],
+    "kunyomi": [
+      "け"
+    ],
+    "strokeCount": 4,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 1179,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "毛",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-牛",
+    "literal": "牛",
+    "meanings": [
+      "cow"
+    ],
+    "onyomi": [
+      "ギュウ"
+    ],
+    "kunyomi": [
+      "うし"
+    ],
+    "strokeCount": 4,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 1202,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "牛",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-魚",
+    "literal": "魚",
+    "meanings": [
+      "fish"
+    ],
+    "onyomi": [
+      "ギョ"
+    ],
+    "kunyomi": [
+      "うお",
+      "さかな",
+      "-ざかな"
+    ],
+    "strokeCount": 11,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 1208,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "魚",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-兄",
+    "literal": "兄",
+    "meanings": [
+      "elder brother",
+      "big brother"
+    ],
+    "onyomi": [
+      "ケイ",
+      "キョウ"
+    ],
+    "kunyomi": [
+      "あに"
+    ],
+    "strokeCount": 5,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 1219,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "兄",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-黄",
+    "literal": "黄",
+    "meanings": [
+      "yellow"
+    ],
+    "onyomi": [
+      "コウ",
+      "オウ"
+    ],
+    "kunyomi": [
+      "き",
+      "こ-"
+    ],
+    "strokeCount": 11,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 1240,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "黄",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-雲",
+    "literal": "雲",
+    "meanings": [
+      "cloud"
+    ],
+    "onyomi": [
+      "ウン"
+    ],
+    "kunyomi": [
+      "くも",
+      "-ぐも"
+    ],
+    "strokeCount": 12,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 1256,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "雲",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-鳴",
+    "literal": "鳴",
+    "meanings": [
+      "chirp",
+      "cry",
+      "bark",
+      "sound",
+      "ring"
+    ],
+    "onyomi": [
+      "メイ"
+    ],
+    "kunyomi": [
+      "な.く",
+      "な.る",
+      "な.らす"
+    ],
+    "strokeCount": 14,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 1279,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "鳴",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-矢",
+    "literal": "矢",
+    "meanings": [
+      "dart",
+      "arrow"
+    ],
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "や"
+    ],
+    "strokeCount": 5,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 1294,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "矢",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-妹",
+    "literal": "妹",
+    "meanings": [
+      "younger sister"
+    ],
+    "onyomi": [
+      "マイ"
+    ],
+    "kunyomi": [
+      "いもうと"
+    ],
+    "strokeCount": 8,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 1446,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "妹",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-姉",
+    "literal": "姉",
+    "meanings": [
+      "elder sister"
+    ],
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "あね",
+      "はは"
+    ],
+    "strokeCount": 8,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 1473,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "姉",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-才",
+    "literal": "才",
+    "meanings": [
+      "genius",
+      "years old",
+      "cubic shaku"
+    ],
+    "onyomi": [
+      "サイ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 3,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 1497,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "才",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-麦",
+    "literal": "麦",
+    "meanings": [
+      "barley",
+      "wheat"
+    ],
+    "onyomi": [
+      "バク"
+    ],
+    "kunyomi": [
+      "むぎ"
+    ],
+    "strokeCount": 7,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 1615,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "麦",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-刀",
+    "literal": "刀",
+    "meanings": [
+      "sword",
+      "saber",
+      "knife"
+    ],
+    "onyomi": [
+      "トウ"
+    ],
+    "kunyomi": [
+      "かたな",
+      "そり"
+    ],
+    "strokeCount": 2,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 1794,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "刀",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-弓",
+    "literal": "弓",
+    "meanings": [
+      "bow",
+      "bow (archery, violin)"
+    ],
+    "onyomi": [
+      "キュウ"
+    ],
+    "kunyomi": [
+      "ゆみ"
+    ],
+    "strokeCount": 3,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 1802,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "弓",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "kanji-汽",
+    "literal": "汽",
+    "meanings": [
+      "vapor",
+      "steam"
+    ],
+    "onyomi": [
+      "キ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 7,
+    "grade": 2,
+    "jlpt": "N4",
+    "frequency": 2020,
+    "sources": [
+      {
+        "source": "kanjidic2",
+        "sourceId": "汽",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  }
+]

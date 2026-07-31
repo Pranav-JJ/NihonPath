@@ -1,6 +1,7 @@
-import { useState } from 'react'
-import { Check } from 'lucide-react'
-import type { JlptLevel, StudyStatus, VocabWord } from '@/schemas'
+import { useMemo, useRef, useState } from 'react'
+import { Check, Search } from 'lucide-react'
+import MiniSearch from 'minisearch'
+import { JLPT_LEVELS, type JlptLevel, type StudyStatus, type VocabWord } from '@/schemas'
 import { loadVocab, useContent } from '@/lib/content'
 import { progressRepo } from '@/lib/db'
 import { useProgressStatus } from '@/features/review/use-progress-status'
@@ -36,7 +37,7 @@ function VocabDetail({
 }) {
   return (
     <Dialog open={word !== null} onOpenChange={onOpenChange}>
-      <DialogContent className="max-w-sm">
+      <DialogContent className="max-h-[85vh] max-w-sm overflow-y-auto">
         {word && (
           <>
             <DialogHeader>
@@ -56,6 +57,26 @@ function VocabDetail({
                 </p>
               )}
             </div>
+
+            {word.examples.length > 0 && (
+              <div className="mb-2">
+                <h3 className="mb-2 text-xs font-semibold uppercase tracking-wide text-muted-foreground">
+                  Examples
+                </h3>
+                <ul className="flex flex-col gap-2">
+                  {word.examples.map((ex, i) => (
+                    <li key={i} className="rounded-md border p-2 text-sm">
+                      <div className="flex items-start justify-between gap-2">
+                        <span className="font-jp">{ex.jp}</span>
+                        <SpeakButton text={ex.jp} size="icon" variant="ghost" />
+                      </div>
+                      <p className="text-muted-foreground">{ex.en}</p>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+
             <Button
               variant={status === 'known' ? 'secondary' : 'default'}
               className="w-full"
@@ -70,12 +91,70 @@ function VocabDetail({
   )
 }
 
+function VocabRow({
+  word,
+  status,
+  onSelect,
+}: {
+  word: VocabWord
+  status: StudyStatus
+  onSelect: (w: VocabWord) => void
+}) {
+  return (
+    <button
+      type="button"
+      onClick={() => onSelect(word)}
+      className="flex w-full items-center gap-3 px-4 py-3 text-left transition-colors hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+    >
+      <span className={cn('h-2 w-2 shrink-0 rounded-full', DOT[status])} />
+      <span className="font-jp text-xl">{word.term}</span>
+      <span className="font-jp text-sm text-muted-foreground">{word.reading}</span>
+      <span className="ml-auto line-clamp-1 text-sm text-muted-foreground">
+        {word.meanings.join('; ')}
+      </span>
+    </button>
+  )
+}
+
 export function VocabPage() {
   const [level, setLevel] = useState<JlptLevel>('N5')
   const [view, setView] = useState<'browse' | 'practice'>('browse')
   const [selected, setSelected] = useState<VocabWord | null>(null)
+  const [query, setQuery] = useState('')
   const { data: vocab, loading } = useContent(() => loadVocab(level), [level])
   const { statusById, learned, refresh } = useProgressStatus('vocab')
+
+  // Cross-level dictionary index, built lazily on first search.
+  const [allWords, setAllWords] = useState<Map<string, VocabWord> | null>(null)
+  const [indexing, setIndexing] = useState(false)
+  const miniRef = useRef<MiniSearch | null>(null)
+
+  const ensureIndex = async () => {
+    if (allWords || indexing) return
+    setIndexing(true)
+    const lists = await Promise.all(JLPT_LEVELS.map((l) => loadVocab(l)))
+    const map = new Map<string, VocabWord>()
+    lists.flat().forEach((w) => map.set(w.id, w))
+    const ms = new MiniSearch({
+      fields: ['term', 'reading', 'meanings'],
+      storeFields: ['id'],
+      searchOptions: { prefix: true, fuzzy: 0.2, combineWith: 'AND' },
+    })
+    ms.addAll([...map.values()].map((w) => ({ ...w, meanings: w.meanings.join(' ') })))
+    miniRef.current = ms
+    setAllWords(map)
+    setIndexing(false)
+  }
+
+  const results = useMemo(() => {
+    const q = query.trim()
+    if (!q || !miniRef.current || !allWords) return []
+    return miniRef.current
+      .search(q)
+      .slice(0, 60)
+      .map((r) => allWords.get(r.id as string))
+      .filter((w): w is VocabWord => Boolean(w))
+  }, [query, allWords])
 
   const markKnown = async (w: VocabWord) => {
     await progressRepo.setStatus('vocab', w.id, 'known')
@@ -84,6 +163,7 @@ export function VocabPage() {
   }
 
   const items = vocab ?? []
+  const searching = query.trim().length > 0
 
   return (
     <div className="flex flex-col gap-6">
@@ -109,43 +189,55 @@ export function VocabPage() {
         </div>
       </header>
 
-      {loading && <p className="text-sm text-muted-foreground">Loading…</p>}
-      {!loading && items.length === 0 && (
-        <p className="text-sm text-muted-foreground">
-          No vocabulary for {level} yet — this level will fill in as content is added.
-        </p>
+      {view === 'browse' && (
+        <div className="relative">
+          <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
+          <input
+            type="search"
+            placeholder="Search all vocabulary (English, kana, or kanji)…"
+            className="w-full rounded-md border bg-background py-2 pl-9 pr-3 text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+            value={query}
+            onChange={(e) => {
+              setQuery(e.target.value)
+              void ensureIndex()
+            }}
+          />
+        </div>
       )}
 
-      {items.length > 0 && view === 'browse' && (
+      {loading && !searching && <p className="text-sm text-muted-foreground">Loading…</p>}
+
+      {/* Search results (across all levels) */}
+      {view === 'browse' && searching && (
         <>
-          <ul className="divide-y rounded-md border">
-            {items.map((w) => (
-              <li key={w.id}>
-                <button
-                  type="button"
-                  onClick={() => setSelected(w)}
-                  className="flex w-full items-center gap-3 px-4 py-3 text-left transition-colors hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-                >
-                  <span className={cn('h-2 w-2 shrink-0 rounded-full', DOT[statusById.get(w.id) ?? 'new'])} />
-                  <span className="font-jp text-xl">{w.term}</span>
-                  <span className="font-jp text-sm text-muted-foreground">{w.reading}</span>
-                  <span className="ml-auto line-clamp-1 text-sm text-muted-foreground">
-                    {w.meanings.join('; ')}
-                  </span>
-                </button>
-              </li>
-            ))}
-          </ul>
-          <VocabDetail
-            word={selected}
-            status={selected ? (statusById.get(selected.id) ?? 'new') : 'new'}
-            onOpenChange={(open) => !open && setSelected(null)}
-            onMarkKnown={markKnown}
-          />
+          {indexing && !allWords ? (
+            <p className="text-sm text-muted-foreground">Building dictionary index…</p>
+          ) : results.length === 0 ? (
+            <p className="text-sm text-muted-foreground">No matches for “{query}”.</p>
+          ) : (
+            <ul className="divide-y rounded-md border">
+              {results.map((w) => (
+                <li key={w.id}>
+                  <VocabRow word={w} status={statusById.get(w.id) ?? 'new'} onSelect={setSelected} />
+                </li>
+              ))}
+            </ul>
+          )}
         </>
       )}
 
-      {items.length > 0 && view === 'practice' && (
+      {/* Level browse */}
+      {view === 'browse' && !searching && items.length > 0 && (
+        <ul className="divide-y rounded-md border">
+          {items.map((w) => (
+            <li key={w.id}>
+              <VocabRow word={w} status={statusById.get(w.id) ?? 'new'} onSelect={setSelected} />
+            </li>
+          ))}
+        </ul>
+      )}
+
+      {view === 'practice' && items.length > 0 && (
         <FlashcardSession
           items={items}
           type="vocab"
@@ -168,6 +260,13 @@ export function VocabPage() {
           )}
         />
       )}
+
+      <VocabDetail
+        word={selected}
+        status={selected ? (statusById.get(selected.id) ?? 'new') : 'new'}
+        onOpenChange={(open) => !open && setSelected(null)}
+        onMarkKnown={markKnown}
+      />
     </div>
   )
 }
