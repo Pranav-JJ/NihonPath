@@ -7,8 +7,8 @@ import { useSettingsStore } from '@/stores/settings-store'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent } from '@/components/ui/card'
 import { SpeakButton } from '@/components/japanese/SpeakButton'
-import { cn } from '@/lib/utils'
-import { buildRomajiChoices, shuffle } from './kana-utils'
+import { cn, shuffle } from '@/lib/utils'
+import { buildRomajiChoices } from './kana-utils'
 
 const SESSION_SIZES = [10, 20, 40] as const
 

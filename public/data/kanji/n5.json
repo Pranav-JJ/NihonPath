@@ -1,0 +1,22 @@
+[
+  { "id": "kanji-一", "literal": "一", "meanings": ["one"], "onyomi": ["イチ", "イツ"], "kunyomi": ["ひと"], "strokeCount": 1, "grade": 1, "jlpt": "N5" },
+  { "id": "kanji-二", "literal": "二", "meanings": ["two"], "onyomi": ["ニ"], "kunyomi": ["ふた"], "strokeCount": 2, "grade": 1, "jlpt": "N5" },
+  { "id": "kanji-三", "literal": "三", "meanings": ["three"], "onyomi": ["サン"], "kunyomi": ["み"], "strokeCount": 3, "grade": 1, "jlpt": "N5" },
+  { "id": "kanji-四", "literal": "四", "meanings": ["four"], "onyomi": ["シ"], "kunyomi": ["よん", "よ"], "strokeCount": 5, "grade": 1, "jlpt": "N5" },
+  { "id": "kanji-五", "literal": "五", "meanings": ["five"], "onyomi": ["ゴ"], "kunyomi": ["いつ"], "strokeCount": 4, "grade": 1, "jlpt": "N5" },
+  { "id": "kanji-日", "literal": "日", "meanings": ["day", "sun"], "onyomi": ["ニチ", "ジツ"], "kunyomi": ["ひ", "か"], "strokeCount": 4, "grade": 1, "jlpt": "N5" },
+  { "id": "kanji-月", "literal": "月", "meanings": ["month", "moon"], "onyomi": ["ゲツ", "ガツ"], "kunyomi": ["つき"], "strokeCount": 4, "grade": 1, "jlpt": "N5" },
+  { "id": "kanji-火", "literal": "火", "meanings": ["fire"], "onyomi": ["カ"], "kunyomi": ["ひ"], "strokeCount": 4, "grade": 1, "jlpt": "N5" },
+  { "id": "kanji-水", "literal": "水", "meanings": ["water"], "onyomi": ["スイ"], "kunyomi": ["みず"], "strokeCount": 4, "grade": 1, "jlpt": "N5" },
+  { "id": "kanji-木", "literal": "木", "meanings": ["tree", "wood"], "onyomi": ["モク", "ボク"], "kunyomi": ["き"], "strokeCount": 4, "grade": 1, "jlpt": "N5" },
+  { "id": "kanji-金", "literal": "金", "meanings": ["gold", "money"], "onyomi": ["キン", "コン"], "kunyomi": ["かね"], "strokeCount": 8, "grade": 1, "jlpt": "N5" },
+  { "id": "kanji-土", "literal": "土", "meanings": ["earth", "soil"], "onyomi": ["ド", "ト"], "kunyomi": ["つち"], "strokeCount": 3, "grade": 1, "jlpt": "N5" },
+  { "id": "kanji-人", "literal": "人", "meanings": ["person"], "onyomi": ["ジン", "ニン"], "kunyomi": ["ひと"], "strokeCount": 2, "grade": 1, "jlpt": "N5" },
+  { "id": "kanji-大", "literal": "大", "meanings": ["big", "large"], "onyomi": ["ダイ", "タイ"], "kunyomi": ["おお"], "strokeCount": 3, "grade": 1, "jlpt": "N5" },
+  { "id": "kanji-小", "literal": "小", "meanings": ["small", "little"], "onyomi": ["ショウ"], "kunyomi": ["ちい", "こ"], "strokeCount": 3, "grade": 1, "jlpt": "N5" },
+  { "id": "kanji-中", "literal": "中", "meanings": ["middle", "inside"], "onyomi": ["チュウ"], "kunyomi": ["なか"], "strokeCount": 4, "grade": 1, "jlpt": "N5" },
+  { "id": "kanji-山", "literal": "山", "meanings": ["mountain"], "onyomi": ["サン"], "kunyomi": ["やま"], "strokeCount": 3, "grade": 1, "jlpt": "N5" },
+  { "id": "kanji-川", "literal": "川", "meanings": ["river"], "onyomi": ["セン"], "kunyomi": ["かわ"], "strokeCount": 3, "grade": 1, "jlpt": "N5" },
+  { "id": "kanji-口", "literal": "口", "meanings": ["mouth"], "onyomi": ["コウ", "ク"], "kunyomi": ["くち"], "strokeCount": 3, "grade": 1, "jlpt": "N5" },
+  { "id": "kanji-手", "literal": "手", "meanings": ["hand"], "onyomi": ["シュ"], "kunyomi": ["て"], "strokeCount": 4, "grade": 1, "jlpt": "N5" }
+]

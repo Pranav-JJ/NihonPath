@@ -4,5 +4,11 @@
   "kana": {
     "hiragana": { "file": "kana/hiragana.json", "count": 104 },
     "katakana": { "file": "kana/katakana.json", "count": 104 }
+  },
+  "kanji": {
+    "N5": { "file": "kanji/n5.json", "count": 20 }
+  },
+  "vocab": {
+    "N5": { "file": "vocab/n5.json", "count": 31 }
   }
 }

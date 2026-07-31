@@ -1,4 +1,5 @@
 import type { Kana, KanaVariant } from '@/schemas'
+import { shuffle } from '@/lib/utils'
 
 /** Ordered gojūon rows for chart layout (base syllabary). */
 const BASE_ROW_ORDER = ['a', 'ka', 'sa', 'ta', 'na', 'ha', 'ma', 'ya', 'ra', 'wa', 'n']
@@ -60,14 +61,4 @@ export function buildRomajiChoices(all: Kana[], correct: Kana, count = 4): strin
     distractors.push(pool.splice(i, 1)[0]!)
   }
   return shuffle([correct.romaji, ...distractors])
-}
-
-/** Fisher–Yates shuffle (returns a new array). */
-export function shuffle<T>(input: readonly T[]): T[] {
-  const arr = [...input]
-  for (let i = arr.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1))
-    ;[arr[i], arr[j]] = [arr[j]!, arr[i]!]
-  }
-  return arr
 }

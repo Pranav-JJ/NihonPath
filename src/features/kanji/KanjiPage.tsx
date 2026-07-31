@@ -1,0 +1,185 @@
+import { useState } from 'react'
+import { Check } from 'lucide-react'
+import type { JlptLevel, Kanji, StudyStatus } from '@/schemas'
+import { loadKanji, useContent } from '@/lib/content'
+import { progressRepo } from '@/lib/db'
+import { useProgressStatus } from '@/features/review/use-progress-status'
+import { FlashcardSession } from '@/features/review/FlashcardSession'
+import { LevelTabs } from '@/components/LevelTabs'
+import { Button } from '@/components/ui/button'
+import {
+  Dialog,
+  DialogContent,
+  DialogDescription,
+  DialogHeader,
+  DialogTitle,
+} from '@/components/ui/dialog'
+import { SpeakButton } from '@/components/japanese/SpeakButton'
+import { cn } from '@/lib/utils'
+
+const RING: Record<StudyStatus, string> = {
+  new: 'border-border',
+  learning: 'border-amber-400 dark:border-amber-500',
+  known: 'border-emerald-500',
+}
+
+function KanjiDetail({
+  kanji,
+  status,
+  onOpenChange,
+  onMarkKnown,
+}: {
+  kanji: Kanji | null
+  status: StudyStatus
+  onOpenChange: (open: boolean) => void
+  onMarkKnown: (k: Kanji) => void
+}) {
+  return (
+    <Dialog open={kanji !== null} onOpenChange={onOpenChange}>
+      <DialogContent className="max-w-sm">
+        {kanji && (
+          <>
+            <DialogHeader>
+              <DialogTitle className="sr-only">{kanji.literal}</DialogTitle>
+              <DialogDescription className="sr-only">Kanji detail</DialogDescription>
+            </DialogHeader>
+            <div className="flex flex-col items-center gap-3 py-2">
+              <span className="font-jp text-8xl leading-none">{kanji.literal}</span>
+              <SpeakButton text={kanji.literal} size="icon" variant="outline" />
+              <p className="text-center text-lg font-medium">{kanji.meanings.join(', ')}</p>
+              <dl className="grid w-full grid-cols-[auto_1fr] gap-x-4 gap-y-1 text-sm">
+                {kanji.onyomi.length > 0 && (
+                  <>
+                    <dt className="text-muted-foreground">On</dt>
+                    <dd className="font-jp">{kanji.onyomi.join('、')}</dd>
+                  </>
+                )}
+                {kanji.kunyomi.length > 0 && (
+                  <>
+                    <dt className="text-muted-foreground">Kun</dt>
+                    <dd className="font-jp">{kanji.kunyomi.join('、')}</dd>
+                  </>
+                )}
+                {kanji.strokeCount && (
+                  <>
+                    <dt className="text-muted-foreground">Strokes</dt>
+                    <dd>{kanji.strokeCount}</dd>
+                  </>
+                )}
+              </dl>
+            </div>
+            <Button
+              variant={status === 'known' ? 'secondary' : 'default'}
+              className="w-full"
+              onClick={() => onMarkKnown(kanji)}
+            >
+              <Check /> {status === 'known' ? 'Marked as known' : 'Mark as known'}
+            </Button>
+          </>
+        )}
+      </DialogContent>
+    </Dialog>
+  )
+}
+
+export function KanjiPage() {
+  const [level, setLevel] = useState<JlptLevel>('N5')
+  const [view, setView] = useState<'browse' | 'practice'>('browse')
+  const [selected, setSelected] = useState<Kanji | null>(null)
+  const { data: kanji, loading } = useContent(() => loadKanji(level), [level])
+  const { statusById, learned, refresh } = useProgressStatus('kanji')
+
+  const markKnown = async (k: Kanji) => {
+    await progressRepo.setStatus('kanji', k.id, 'known')
+    setSelected(null)
+    void refresh()
+  }
+
+  const items = kanji ?? []
+
+  return (
+    <div className="flex flex-col gap-6">
+      <header className="flex flex-wrap items-end justify-between gap-3">
+        <div>
+          <h1 className="text-2xl font-bold tracking-tight">
+            Kanji <span className="font-jp text-muted-foreground">漢字</span>
+          </h1>
+          <p className="text-sm text-muted-foreground">{learned} learned</p>
+        </div>
+        <div className="flex flex-wrap items-center gap-2">
+          <LevelTabs value={level} onChange={setLevel} />
+          <div className="inline-flex rounded-md border p-0.5">
+            <Button size="sm" variant={view === 'browse' ? 'secondary' : 'ghost'} onClick={() => setView('browse')}>
+              Browse
+            </Button>
+            <Button size="sm" variant={view === 'practice' ? 'secondary' : 'ghost'} onClick={() => setView('practice')}>
+              Practice
+            </Button>
+          </div>
+        </div>
+      </header>
+
+      {loading && <p className="text-sm text-muted-foreground">Loading…</p>}
+      {!loading && items.length === 0 && (
+        <p className="text-sm text-muted-foreground">
+          No kanji for {level} yet — this level will fill in as content is added.
+        </p>
+      )}
+
+      {items.length > 0 && view === 'browse' && (
+        <>
+          <div className="grid grid-cols-3 gap-2 sm:grid-cols-4 md:grid-cols-6">
+            {items.map((k) => (
+              <button
+                key={k.id}
+                type="button"
+                onClick={() => setSelected(k)}
+                className={cn(
+                  'flex flex-col items-center justify-center rounded-md border-2 bg-card p-2 transition-colors hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
+                  RING[statusById.get(k.id) ?? 'new'],
+                )}
+              >
+                <span className="font-jp text-3xl leading-none">{k.literal}</span>
+                <span className="mt-1 line-clamp-1 text-[11px] text-muted-foreground">
+                  {k.meanings[0]}
+                </span>
+              </button>
+            ))}
+          </div>
+          <KanjiDetail
+            kanji={selected}
+            status={selected ? (statusById.get(selected.id) ?? 'new') : 'new'}
+            onOpenChange={(open) => !open && setSelected(null)}
+            onMarkKnown={markKnown}
+          />
+        </>
+      )}
+
+      {items.length > 0 && view === 'practice' && (
+        <FlashcardSession
+          items={items}
+          type="kanji"
+          getId={(k) => k.id}
+          onExit={() => {
+            setView('browse')
+            void refresh()
+          }}
+          front={(k) => (
+            <div className="flex flex-col items-center gap-3">
+              <span className="font-jp text-7xl leading-none">{k.literal}</span>
+              <SpeakButton text={k.literal} size="icon" variant="outline" />
+            </div>
+          )}
+          back={(k) => (
+            <div className="flex flex-col items-center gap-1">
+              <p className="text-lg font-medium">{k.meanings.join(', ')}</p>
+              <p className="font-jp text-sm text-muted-foreground">
+                {[...k.onyomi, ...k.kunyomi].join('、')}
+              </p>
+            </div>
+          )}
+        />
+      )}
+    </div>
+  )
+}

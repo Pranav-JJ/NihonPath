@@ -5,6 +5,8 @@ import { allNavItems } from '@/app/nav'
 import { PlaceholderPage } from '@/components/PlaceholderPage'
 import { Button } from '@/components/ui/button'
 import { KanaPage } from '@/features/kana'
+import { KanjiPage } from '@/features/kanji'
+import { VocabPage } from '@/features/vocab'
 
 // Implemented feature pages, keyed by route path. Each feature milestone adds its
 // entries here; every other nav route falls back to a placeholder. Hash mode keeps
@@ -12,6 +14,8 @@ import { KanaPage } from '@/features/kana'
 const IMPLEMENTED: Record<string, ReactNode> = {
   '/hiragana': <KanaPage type="hiragana" />,
   '/katakana': <KanaPage type="katakana" />,
+  '/kanji': <KanjiPage />,
+  '/vocab': <VocabPage />,
 }
 
 const featureRoutes: RouteObject[] = allNavItems.map((item) => {
