@@ -15,5 +15,6 @@
     "N5": { "file": "grammar/n5.json", "count": 8 }
   },
   "reading": { "file": "reading/index.json", "count": 2 },
-  "listening": { "file": "listening/index.json", "count": 2 }
+  "listening": { "file": "listening/index.json", "count": 2 },
+  "everyday": { "file": "everyday/index.json", "count": 2 }
 }

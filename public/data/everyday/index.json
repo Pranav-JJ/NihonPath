@@ -1,0 +1,70 @@
+[
+  {
+    "id": "everyday-greetings",
+    "title": "Everyday Greetings",
+    "jp": "あいさつ",
+    "summary": "The greetings you'll use every single day, from morning to night.",
+    "order": 1,
+    "blocks": [
+      {
+        "kind": "prose",
+        "markdown": "Japanese greetings change with the time of day and the situation. Learning a handful of set phrases will carry you through most everyday encounters. Try saying each one aloud."
+      },
+      {
+        "kind": "vocab",
+        "title": "Core greetings",
+        "items": [
+          { "jp": "おはようございます", "reading": "おはようございます", "romaji": "ohayō gozaimasu", "en": "Good morning (polite)" },
+          { "jp": "こんにちは", "reading": "こんにちは", "romaji": "konnichiwa", "en": "Hello / Good afternoon" },
+          { "jp": "こんばんは", "reading": "こんばんは", "romaji": "konbanwa", "en": "Good evening" },
+          { "jp": "ありがとうございます", "reading": "ありがとうございます", "romaji": "arigatō gozaimasu", "en": "Thank you (polite)" },
+          { "jp": "すみません", "reading": "すみません", "romaji": "sumimasen", "en": "Excuse me / Sorry" },
+          { "jp": "さようなら", "reading": "さようなら", "romaji": "sayōnara", "en": "Goodbye" }
+        ]
+      },
+      {
+        "kind": "dialogue",
+        "title": "In the morning",
+        "lines": [
+          { "speaker": "A", "jp": "おはようございます。", "reading": "おはようございます。", "en": "Good morning." },
+          { "speaker": "B", "jp": "おはようございます。おげんきですか。", "reading": "おはようございます。おげんきですか。", "en": "Good morning. How are you?" },
+          { "speaker": "A", "jp": "はい、げんきです。", "reading": "はい、げんきです。", "en": "Yes, I'm well." }
+        ]
+      },
+      {
+        "kind": "note",
+        "text": "は in こんにちは and こんばんは is pronounced 'wa' — a leftover from their origins as longer sentences."
+      }
+    ]
+  },
+  {
+    "id": "everyday-self-intro",
+    "title": "Introducing Yourself",
+    "jp": "じこしょうかい",
+    "summary": "A simple, polite self-introduction you can adapt anywhere.",
+    "order": 2,
+    "blocks": [
+      {
+        "kind": "prose",
+        "markdown": "A basic self-introduction (じこしょうかい) follows a reliable pattern: greet, give your name, and close politely."
+      },
+      {
+        "kind": "vocab",
+        "title": "Useful words",
+        "items": [
+          { "jp": "はじめまして", "reading": "はじめまして", "romaji": "hajimemashite", "en": "Nice to meet you" },
+          { "jp": "名前", "reading": "なまえ", "romaji": "namae", "en": "name" },
+          { "jp": "どうぞ よろしく おねがいします", "reading": "どうぞ よろしく おねがいします", "romaji": "dōzo yoroshiku onegaishimasu", "en": "Pleased to meet you (set phrase)" }
+        ]
+      },
+      {
+        "kind": "dialogue",
+        "title": "Meeting a classmate",
+        "lines": [
+          { "speaker": "A", "jp": "はじめまして。田中です。", "reading": "はじめまして。たなかです。", "en": "Nice to meet you. I'm Tanaka." },
+          { "speaker": "B", "jp": "はじめまして。スミスです。どうぞ よろしく おねがいします。", "reading": "はじめまして。スミスです。どうぞ よろしく おねがいします。", "en": "Nice to meet you. I'm Smith. Pleased to meet you." }
+        ]
+      }
+    ]
+  }
+]

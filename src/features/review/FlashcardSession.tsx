@@ -1,20 +1,14 @@
 import { useEffect, useState, type ReactNode } from 'react'
-import type { Rating, StudyItemType } from '@/schemas'
+import type { StudyItemType } from '@/schemas'
 import { reviewService } from '@/lib/srs'
 import { useSettingsStore } from '@/stores/settings-store'
 import { shuffle } from '@/lib/utils'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent } from '@/components/ui/card'
 import { useSession } from './use-session'
+import { GradeButtons } from './GradeButtons'
 
 const SESSION_SIZES = [10, 20, 40] as const
-
-const RATING_BUTTONS: { rating: Rating; label: string; className: string }[] = [
-  { rating: 'again', label: 'Again', className: 'border-destructive text-destructive' },
-  { rating: 'hard', label: 'Hard', className: 'border-amber-500 text-amber-600 dark:text-amber-400' },
-  { rating: 'good', label: 'Good', className: 'border-emerald-500 text-emerald-600 dark:text-emerald-400' },
-  { rating: 'easy', label: 'Easy', className: 'border-sky-500 text-sky-600 dark:text-sky-400' },
-]
 
 interface FlashcardSessionProps<T> {
   items: readonly T[]
@@ -134,18 +128,7 @@ function FlashcardRunner<T>({
           Show answer
         </Button>
       ) : (
-        <div className="grid grid-cols-4 gap-2">
-          {RATING_BUTTONS.map((b) => (
-            <Button
-              key={b.rating}
-              variant="outline"
-              className={b.className}
-              onClick={() => submit(b.rating)}
-            >
-              {b.label}
-            </Button>
-          ))}
-        </div>
+        <GradeButtons onGrade={(rating) => submit(rating)} />
       )}
     </div>
   )

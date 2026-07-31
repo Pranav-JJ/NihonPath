@@ -3,6 +3,7 @@ import { join } from 'node:path'
 import { z } from 'zod'
 import { describe, expect, it } from 'vitest'
 import {
+  everydayLessonSchema,
   grammarPointSchema,
   kanaSchema,
   kanjiSchema,
@@ -48,5 +49,9 @@ describe('shipped content validates against schemas', () => {
   it('reading & listening shards', () => {
     if (manifest.reading) expectShard(manifest.reading, readingPassageSchema)
     if (manifest.listening) expectShard(manifest.listening, listeningLessonSchema)
+  })
+
+  it('everyday shards', () => {
+    if (manifest.everyday) expectShard(manifest.everyday, everydayLessonSchema)
   })
 })

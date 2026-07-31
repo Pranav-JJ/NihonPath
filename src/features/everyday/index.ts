@@ -1,0 +1,1 @@
+export { EverydayPage } from './EverydayPage'

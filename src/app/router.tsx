@@ -10,11 +10,18 @@ import { VocabPage } from '@/features/vocab'
 import { GrammarPage } from '@/features/grammar'
 import { ReadingPage } from '@/features/reading'
 import { ListeningPage } from '@/features/listening'
+import { EverydayPage } from '@/features/everyday'
+import { DashboardPage } from '@/features/dashboard'
+import { StatsPage } from '@/features/stats'
+import { ReviewPage } from '@/features/review'
+import { JlptHubPage, JlptLevelPage } from '@/features/jlpt'
+import { JLPT_LEVELS } from '@/schemas'
 
 // Implemented feature pages, keyed by route path. Each feature milestone adds its
 // entries here; every other nav route falls back to a placeholder. Hash mode keeps
 // deep links working on GitHub Pages without a server-side rewrite.
 const IMPLEMENTED: Record<string, ReactNode> = {
+  '/': <DashboardPage />,
   '/hiragana': <KanaPage type="hiragana" />,
   '/katakana': <KanaPage type="katakana" />,
   '/kanji': <KanjiPage />,
@@ -22,6 +29,14 @@ const IMPLEMENTED: Record<string, ReactNode> = {
   '/grammar': <GrammarPage />,
   '/reading': <ReadingPage />,
   '/listening': <ListeningPage />,
+  '/everyday': <EverydayPage />,
+  '/jlpt': <JlptHubPage />,
+  '/review': <ReviewPage />,
+  '/stats': <StatsPage />,
+  // Per-level JLPT pages (paths match the nav entries /jlpt/n5 … /jlpt/n1).
+  ...Object.fromEntries(
+    JLPT_LEVELS.map((level) => [`/jlpt/${level.toLowerCase()}`, <JlptLevelPage level={level} />]),
+  ),
 }
 
 const featureRoutes: RouteObject[] = allNavItems.map((item) => {
