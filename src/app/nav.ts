@@ -1,4 +1,5 @@
 import type { LucideIcon } from 'lucide-react'
+import { JLPT_LEVELS } from '@/schemas/common'
 import {
   BarChart3,
   BookOpenText,
@@ -30,8 +31,7 @@ export interface NavGroup {
   items: NavItem[]
 }
 
-export const JLPT_LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1'] as const
-export type JlptLevel = (typeof JLPT_LEVELS)[number]
+// JLPT_LEVELS is imported from @/schemas/common (single source of truth).
 
 // Single source of truth for the app's navigation AND its route table (see router.tsx).
 export const navGroups: NavGroup[] = [
