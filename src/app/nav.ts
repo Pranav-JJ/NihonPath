@@ -10,6 +10,7 @@ import {
   Library,
   MessagesSquare,
   PenLine,
+  Info,
   Repeat,
   Settings,
   SpellCheck2,
@@ -79,7 +80,10 @@ export const navGroups: NavGroup[] = [
   },
   {
     label: 'App',
-    items: [{ to: '/settings', label: 'Settings', jp: '設定', icon: Settings }],
+    items: [
+      { to: '/settings', label: 'Settings', jp: '設定', icon: Settings },
+      { to: '/about', label: 'About', icon: Info },
+    ],
   },
 ]
 

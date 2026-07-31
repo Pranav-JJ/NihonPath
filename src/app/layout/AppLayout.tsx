@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { Suspense, useEffect, useState } from 'react'
 import { Link, Outlet, useLocation } from 'react-router-dom'
 import { Menu } from 'lucide-react'
 import { Button } from '@/components/ui/button'
@@ -84,7 +84,13 @@ export function AppLayout() {
           className="h-[calc(100vh-3rem)] flex-1 overflow-y-auto md:h-screen"
         >
           <div className="container py-6">
-            <Outlet />
+            <Suspense
+              fallback={
+                <div className="py-16 text-center text-sm text-muted-foreground">Loading…</div>
+              }
+            >
+              <Outlet />
+            </Suspense>
           </div>
         </main>
       </div>
