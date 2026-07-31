@@ -1,9 +1,12 @@
 import { createContext, useContext, useEffect, useMemo, useState } from 'react'
+import { useSettingsStore } from '@/stores/settings-store'
+import type { Theme } from '@/schemas'
 
-export type Theme = 'light' | 'dark' | 'system'
-
-// Lightweight settings persist in localStorage per locked decision (Dexie is for progress).
-const STORAGE_KEY = 'jlh-theme'
+/**
+ * Applies the user's theme to <html>. The chosen theme lives in the settings
+ * store (persisted to localStorage); this provider resolves 'system' against the
+ * OS preference and keeps the `dark` class in sync.
+ */
 
 interface ThemeContextValue {
   theme: Theme
@@ -14,20 +17,13 @@ interface ThemeContextValue {
 
 const ThemeContext = createContext<ThemeContextValue | null>(null)
 
-function readStoredTheme(): Theme {
-  if (typeof localStorage === 'undefined') return 'system'
-  const stored = localStorage.getItem(STORAGE_KEY)
-  return stored === 'light' || stored === 'dark' || stored === 'system' ? stored : 'system'
-}
-
 function systemPrefersDark(): boolean {
-  return (
-    typeof window !== 'undefined' && window.matchMedia('(prefers-color-scheme: dark)').matches
-  )
+  return typeof window !== 'undefined' && window.matchMedia('(prefers-color-scheme: dark)').matches
 }
 
 export function ThemeProvider({ children }: { children: React.ReactNode }) {
-  const [theme, setThemeState] = useState<Theme>(readStoredTheme)
+  const theme = useSettingsStore((s) => s.theme)
+  const setTheme = useSettingsStore((s) => s.setTheme)
   const [systemDark, setSystemDark] = useState<boolean>(systemPrefersDark)
 
   // Track OS preference so 'system' stays live.
@@ -43,18 +39,12 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
 
   // Apply the resolved theme to <html> for Tailwind's class-based dark mode.
   useEffect(() => {
-    const root = document.documentElement
-    root.classList.toggle('dark', resolvedTheme === 'dark')
+    document.documentElement.classList.toggle('dark', resolvedTheme === 'dark')
   }, [resolvedTheme])
-
-  const setTheme = (next: Theme) => {
-    localStorage.setItem(STORAGE_KEY, next)
-    setThemeState(next)
-  }
 
   const value = useMemo<ThemeContextValue>(
     () => ({ theme, resolvedTheme, setTheme }),
-    [theme, resolvedTheme],
+    [theme, resolvedTheme, setTheme],
   )
 
   return <ThemeContext.Provider value={value}>{children}</ThemeContext.Provider>
