@@ -1,0 +1,109 @@
+[
+  {
+    "id": "grammar-desu",
+    "title": "〜です",
+    "jlpt": "N5",
+    "pattern": "[Noun] + です",
+    "meaning": "to be; is/am/are (polite copula)",
+    "formation": "Noun/na-adjective + です",
+    "notes": "です is the polite copula used to state that something is the case. It attaches to nouns and na-adjectives and makes the sentence polite. Its past tense is でした, and its negative is ではありません (casual じゃない).",
+    "examples": [
+      { "jp": "わたしは 学生です。", "reading": "わたしは がくせいです。", "en": "I am a student." },
+      { "jp": "これは 水です。", "reading": "これは みずです。", "en": "This is water." }
+    ],
+    "tags": ["copula", "polite"]
+  },
+  {
+    "id": "grammar-wa",
+    "title": "〜は (topic)",
+    "jlpt": "N5",
+    "pattern": "[Topic] + は + [comment]",
+    "meaning": "marks the topic of the sentence",
+    "formation": "Noun + は (pronounced 'wa')",
+    "notes": "The particle は marks what the sentence is about. Although written with the hiragana は, it is pronounced 'wa' when used as the topic particle.",
+    "examples": [
+      { "jp": "田中さんは 先生です。", "reading": "たなかさんは せんせいです。", "en": "Mr. Tanaka is a teacher." }
+    ],
+    "tags": ["particle"]
+  },
+  {
+    "id": "grammar-wo",
+    "title": "〜を (object)",
+    "jlpt": "N5",
+    "pattern": "[Object] + を + [verb]",
+    "meaning": "marks the direct object of a verb",
+    "formation": "Noun + を + verb",
+    "notes": "を marks the direct object — the thing the action is done to. It is pronounced 'o'.",
+    "examples": [
+      { "jp": "水を 飲みます。", "reading": "みずを のみます。", "en": "I drink water." },
+      { "jp": "本を 読みます。", "reading": "ほんを よみます。", "en": "I read a book." }
+    ],
+    "tags": ["particle"]
+  },
+  {
+    "id": "grammar-ka",
+    "title": "〜か (question)",
+    "jlpt": "N5",
+    "pattern": "[Sentence] + か",
+    "meaning": "turns a statement into a question",
+    "formation": "Sentence + か",
+    "notes": "Adding か to the end of a sentence makes it a question. No question mark is required in Japanese, though it is often used casually.",
+    "examples": [
+      { "jp": "学生ですか。", "reading": "がくせいですか。", "en": "Are you a student?" }
+    ],
+    "tags": ["particle", "question"]
+  },
+  {
+    "id": "grammar-masu",
+    "title": "〜ます",
+    "jlpt": "N5",
+    "pattern": "[Verb stem] + ます",
+    "meaning": "polite non-past verb ending",
+    "formation": "Verb ます-stem + ます",
+    "notes": "The ます form makes a verb polite. It expresses present or future actions. The negative is 〜ません and the past is 〜ました.",
+    "examples": [
+      { "jp": "毎日 食べます。", "reading": "まいにち たべます。", "en": "I eat every day." }
+    ],
+    "tags": ["verb", "polite"]
+  },
+  {
+    "id": "grammar-masen",
+    "title": "〜ません",
+    "jlpt": "N5",
+    "pattern": "[Verb stem] + ません",
+    "meaning": "polite negative verb ending",
+    "formation": "Verb ます-stem + ません",
+    "notes": "〜ません is the polite negative form of a verb, meaning 'do not / will not do' something.",
+    "examples": [
+      { "jp": "お酒を 飲みません。", "reading": "おさけを のみません。", "en": "I don't drink alcohol." }
+    ],
+    "tags": ["verb", "polite", "negative"]
+  },
+  {
+    "id": "grammar-no",
+    "title": "〜の (possessive)",
+    "jlpt": "N5",
+    "pattern": "[A] + の + [B]",
+    "meaning": "'s; of (connects two nouns)",
+    "formation": "Noun + の + Noun",
+    "notes": "の links two nouns, most often to show possession ('A's B') or a relationship ('B of A').",
+    "examples": [
+      { "jp": "わたしの 本", "reading": "わたしの ほん", "en": "my book" },
+      { "jp": "日本語の 先生", "reading": "にほんごの せんせい", "en": "Japanese(-language) teacher" }
+    ],
+    "tags": ["particle", "possessive"]
+  },
+  {
+    "id": "grammar-mo",
+    "title": "〜も (also)",
+    "jlpt": "N5",
+    "pattern": "[Noun] + も",
+    "meaning": "also; too; as well",
+    "formation": "Noun + も (replaces は or を)",
+    "notes": "も means 'also' or 'too'. It replaces the particles は or を rather than being added alongside them.",
+    "examples": [
+      { "jp": "わたしも 行きます。", "reading": "わたしも いきます。", "en": "I will go too." }
+    ],
+    "tags": ["particle"]
+  }
+]

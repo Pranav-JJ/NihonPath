@@ -10,5 +10,8 @@
   },
   "vocab": {
     "N5": { "file": "vocab/n5.json", "count": 31 }
+  },
+  "grammar": {
+    "N5": { "file": "grammar/n5.json", "count": 8 }
   }
 }
