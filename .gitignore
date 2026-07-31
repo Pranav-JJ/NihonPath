@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# Env
+*.local
+.env
+.env.*
+!.env.example
+
+# Raw content datasets (transformed shards live in public/data and ARE committed).
+# Large upstream sources are fetched by scripts/content and must not bloat the repo.
+content/vendor/**/raw/
