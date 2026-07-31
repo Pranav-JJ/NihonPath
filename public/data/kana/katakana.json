@@ -1,0 +1,937 @@
+[
+  {
+    "id": "katakana-a",
+    "kana": "ア",
+    "romaji": "a",
+    "type": "katakana",
+    "row": "a",
+    "variant": "base",
+    "column": "a"
+  },
+  {
+    "id": "katakana-i",
+    "kana": "イ",
+    "romaji": "i",
+    "type": "katakana",
+    "row": "a",
+    "variant": "base",
+    "column": "i"
+  },
+  {
+    "id": "katakana-u",
+    "kana": "ウ",
+    "romaji": "u",
+    "type": "katakana",
+    "row": "a",
+    "variant": "base",
+    "column": "u"
+  },
+  {
+    "id": "katakana-e",
+    "kana": "エ",
+    "romaji": "e",
+    "type": "katakana",
+    "row": "a",
+    "variant": "base",
+    "column": "e"
+  },
+  {
+    "id": "katakana-o",
+    "kana": "オ",
+    "romaji": "o",
+    "type": "katakana",
+    "row": "a",
+    "variant": "base",
+    "column": "o"
+  },
+  {
+    "id": "katakana-ka",
+    "kana": "カ",
+    "romaji": "ka",
+    "type": "katakana",
+    "row": "ka",
+    "variant": "base",
+    "column": "a"
+  },
+  {
+    "id": "katakana-ki",
+    "kana": "キ",
+    "romaji": "ki",
+    "type": "katakana",
+    "row": "ka",
+    "variant": "base",
+    "column": "i"
+  },
+  {
+    "id": "katakana-ku",
+    "kana": "ク",
+    "romaji": "ku",
+    "type": "katakana",
+    "row": "ka",
+    "variant": "base",
+    "column": "u"
+  },
+  {
+    "id": "katakana-ke",
+    "kana": "ケ",
+    "romaji": "ke",
+    "type": "katakana",
+    "row": "ka",
+    "variant": "base",
+    "column": "e"
+  },
+  {
+    "id": "katakana-ko",
+    "kana": "コ",
+    "romaji": "ko",
+    "type": "katakana",
+    "row": "ka",
+    "variant": "base",
+    "column": "o"
+  },
+  {
+    "id": "katakana-sa",
+    "kana": "サ",
+    "romaji": "sa",
+    "type": "katakana",
+    "row": "sa",
+    "variant": "base",
+    "column": "a"
+  },
+  {
+    "id": "katakana-si",
+    "kana": "シ",
+    "romaji": "shi",
+    "type": "katakana",
+    "row": "sa",
+    "variant": "base",
+    "column": "i"
+  },
+  {
+    "id": "katakana-su",
+    "kana": "ス",
+    "romaji": "su",
+    "type": "katakana",
+    "row": "sa",
+    "variant": "base",
+    "column": "u"
+  },
+  {
+    "id": "katakana-se",
+    "kana": "セ",
+    "romaji": "se",
+    "type": "katakana",
+    "row": "sa",
+    "variant": "base",
+    "column": "e"
+  },
+  {
+    "id": "katakana-so",
+    "kana": "ソ",
+    "romaji": "so",
+    "type": "katakana",
+    "row": "sa",
+    "variant": "base",
+    "column": "o"
+  },
+  {
+    "id": "katakana-ta",
+    "kana": "タ",
+    "romaji": "ta",
+    "type": "katakana",
+    "row": "ta",
+    "variant": "base",
+    "column": "a"
+  },
+  {
+    "id": "katakana-ti",
+    "kana": "チ",
+    "romaji": "chi",
+    "type": "katakana",
+    "row": "ta",
+    "variant": "base",
+    "column": "i"
+  },
+  {
+    "id": "katakana-tu",
+    "kana": "ツ",
+    "romaji": "tsu",
+    "type": "katakana",
+    "row": "ta",
+    "variant": "base",
+    "column": "u"
+  },
+  {
+    "id": "katakana-te",
+    "kana": "テ",
+    "romaji": "te",
+    "type": "katakana",
+    "row": "ta",
+    "variant": "base",
+    "column": "e"
+  },
+  {
+    "id": "katakana-to",
+    "kana": "ト",
+    "romaji": "to",
+    "type": "katakana",
+    "row": "ta",
+    "variant": "base",
+    "column": "o"
+  },
+  {
+    "id": "katakana-na",
+    "kana": "ナ",
+    "romaji": "na",
+    "type": "katakana",
+    "row": "na",
+    "variant": "base",
+    "column": "a"
+  },
+  {
+    "id": "katakana-ni",
+    "kana": "ニ",
+    "romaji": "ni",
+    "type": "katakana",
+    "row": "na",
+    "variant": "base",
+    "column": "i"
+  },
+  {
+    "id": "katakana-nu",
+    "kana": "ヌ",
+    "romaji": "nu",
+    "type": "katakana",
+    "row": "na",
+    "variant": "base",
+    "column": "u"
+  },
+  {
+    "id": "katakana-ne",
+    "kana": "ネ",
+    "romaji": "ne",
+    "type": "katakana",
+    "row": "na",
+    "variant": "base",
+    "column": "e"
+  },
+  {
+    "id": "katakana-no",
+    "kana": "ノ",
+    "romaji": "no",
+    "type": "katakana",
+    "row": "na",
+    "variant": "base",
+    "column": "o"
+  },
+  {
+    "id": "katakana-ha",
+    "kana": "ハ",
+    "romaji": "ha",
+    "type": "katakana",
+    "row": "ha",
+    "variant": "base",
+    "column": "a"
+  },
+  {
+    "id": "katakana-hi",
+    "kana": "ヒ",
+    "romaji": "hi",
+    "type": "katakana",
+    "row": "ha",
+    "variant": "base",
+    "column": "i"
+  },
+  {
+    "id": "katakana-hu",
+    "kana": "フ",
+    "romaji": "fu",
+    "type": "katakana",
+    "row": "ha",
+    "variant": "base",
+    "column": "u"
+  },
+  {
+    "id": "katakana-he",
+    "kana": "ヘ",
+    "romaji": "he",
+    "type": "katakana",
+    "row": "ha",
+    "variant": "base",
+    "column": "e"
+  },
+  {
+    "id": "katakana-ho",
+    "kana": "ホ",
+    "romaji": "ho",
+    "type": "katakana",
+    "row": "ha",
+    "variant": "base",
+    "column": "o"
+  },
+  {
+    "id": "katakana-ma",
+    "kana": "マ",
+    "romaji": "ma",
+    "type": "katakana",
+    "row": "ma",
+    "variant": "base",
+    "column": "a"
+  },
+  {
+    "id": "katakana-mi",
+    "kana": "ミ",
+    "romaji": "mi",
+    "type": "katakana",
+    "row": "ma",
+    "variant": "base",
+    "column": "i"
+  },
+  {
+    "id": "katakana-mu",
+    "kana": "ム",
+    "romaji": "mu",
+    "type": "katakana",
+    "row": "ma",
+    "variant": "base",
+    "column": "u"
+  },
+  {
+    "id": "katakana-me",
+    "kana": "メ",
+    "romaji": "me",
+    "type": "katakana",
+    "row": "ma",
+    "variant": "base",
+    "column": "e"
+  },
+  {
+    "id": "katakana-mo",
+    "kana": "モ",
+    "romaji": "mo",
+    "type": "katakana",
+    "row": "ma",
+    "variant": "base",
+    "column": "o"
+  },
+  {
+    "id": "katakana-ya",
+    "kana": "ヤ",
+    "romaji": "ya",
+    "type": "katakana",
+    "row": "ya",
+    "variant": "base",
+    "column": "a"
+  },
+  {
+    "id": "katakana-yu",
+    "kana": "ユ",
+    "romaji": "yu",
+    "type": "katakana",
+    "row": "ya",
+    "variant": "base",
+    "column": "u"
+  },
+  {
+    "id": "katakana-yo",
+    "kana": "ヨ",
+    "romaji": "yo",
+    "type": "katakana",
+    "row": "ya",
+    "variant": "base",
+    "column": "o"
+  },
+  {
+    "id": "katakana-ra",
+    "kana": "ラ",
+    "romaji": "ra",
+    "type": "katakana",
+    "row": "ra",
+    "variant": "base",
+    "column": "a"
+  },
+  {
+    "id": "katakana-ri",
+    "kana": "リ",
+    "romaji": "ri",
+    "type": "katakana",
+    "row": "ra",
+    "variant": "base",
+    "column": "i"
+  },
+  {
+    "id": "katakana-ru",
+    "kana": "ル",
+    "romaji": "ru",
+    "type": "katakana",
+    "row": "ra",
+    "variant": "base",
+    "column": "u"
+  },
+  {
+    "id": "katakana-re",
+    "kana": "レ",
+    "romaji": "re",
+    "type": "katakana",
+    "row": "ra",
+    "variant": "base",
+    "column": "e"
+  },
+  {
+    "id": "katakana-ro",
+    "kana": "ロ",
+    "romaji": "ro",
+    "type": "katakana",
+    "row": "ra",
+    "variant": "base",
+    "column": "o"
+  },
+  {
+    "id": "katakana-wa",
+    "kana": "ワ",
+    "romaji": "wa",
+    "type": "katakana",
+    "row": "wa",
+    "variant": "base",
+    "column": "a"
+  },
+  {
+    "id": "katakana-wo",
+    "kana": "ヲ",
+    "romaji": "wo",
+    "type": "katakana",
+    "row": "wa",
+    "variant": "base",
+    "column": "o"
+  },
+  {
+    "id": "katakana-n",
+    "kana": "ン",
+    "romaji": "n",
+    "type": "katakana",
+    "row": "n",
+    "variant": "base"
+  },
+  {
+    "id": "katakana-ga",
+    "kana": "ガ",
+    "romaji": "ga",
+    "type": "katakana",
+    "row": "ga",
+    "variant": "dakuten",
+    "column": "a"
+  },
+  {
+    "id": "katakana-gi",
+    "kana": "ギ",
+    "romaji": "gi",
+    "type": "katakana",
+    "row": "ga",
+    "variant": "dakuten",
+    "column": "i"
+  },
+  {
+    "id": "katakana-gu",
+    "kana": "グ",
+    "romaji": "gu",
+    "type": "katakana",
+    "row": "ga",
+    "variant": "dakuten",
+    "column": "u"
+  },
+  {
+    "id": "katakana-ge",
+    "kana": "ゲ",
+    "romaji": "ge",
+    "type": "katakana",
+    "row": "ga",
+    "variant": "dakuten",
+    "column": "e"
+  },
+  {
+    "id": "katakana-go",
+    "kana": "ゴ",
+    "romaji": "go",
+    "type": "katakana",
+    "row": "ga",
+    "variant": "dakuten",
+    "column": "o"
+  },
+  {
+    "id": "katakana-za",
+    "kana": "ザ",
+    "romaji": "za",
+    "type": "katakana",
+    "row": "za",
+    "variant": "dakuten",
+    "column": "a"
+  },
+  {
+    "id": "katakana-zi",
+    "kana": "ジ",
+    "romaji": "ji",
+    "type": "katakana",
+    "row": "za",
+    "variant": "dakuten",
+    "column": "i"
+  },
+  {
+    "id": "katakana-zu",
+    "kana": "ズ",
+    "romaji": "zu",
+    "type": "katakana",
+    "row": "za",
+    "variant": "dakuten",
+    "column": "u"
+  },
+  {
+    "id": "katakana-ze",
+    "kana": "ゼ",
+    "romaji": "ze",
+    "type": "katakana",
+    "row": "za",
+    "variant": "dakuten",
+    "column": "e"
+  },
+  {
+    "id": "katakana-zo",
+    "kana": "ゾ",
+    "romaji": "zo",
+    "type": "katakana",
+    "row": "za",
+    "variant": "dakuten",
+    "column": "o"
+  },
+  {
+    "id": "katakana-da",
+    "kana": "ダ",
+    "romaji": "da",
+    "type": "katakana",
+    "row": "da",
+    "variant": "dakuten",
+    "column": "a"
+  },
+  {
+    "id": "katakana-di",
+    "kana": "ヂ",
+    "romaji": "ji",
+    "type": "katakana",
+    "row": "da",
+    "variant": "dakuten",
+    "column": "i"
+  },
+  {
+    "id": "katakana-du",
+    "kana": "ヅ",
+    "romaji": "zu",
+    "type": "katakana",
+    "row": "da",
+    "variant": "dakuten",
+    "column": "u"
+  },
+  {
+    "id": "katakana-de",
+    "kana": "デ",
+    "romaji": "de",
+    "type": "katakana",
+    "row": "da",
+    "variant": "dakuten",
+    "column": "e"
+  },
+  {
+    "id": "katakana-do",
+    "kana": "ド",
+    "romaji": "do",
+    "type": "katakana",
+    "row": "da",
+    "variant": "dakuten",
+    "column": "o"
+  },
+  {
+    "id": "katakana-ba",
+    "kana": "バ",
+    "romaji": "ba",
+    "type": "katakana",
+    "row": "ba",
+    "variant": "dakuten",
+    "column": "a"
+  },
+  {
+    "id": "katakana-bi",
+    "kana": "ビ",
+    "romaji": "bi",
+    "type": "katakana",
+    "row": "ba",
+    "variant": "dakuten",
+    "column": "i"
+  },
+  {
+    "id": "katakana-bu",
+    "kana": "ブ",
+    "romaji": "bu",
+    "type": "katakana",
+    "row": "ba",
+    "variant": "dakuten",
+    "column": "u"
+  },
+  {
+    "id": "katakana-be",
+    "kana": "ベ",
+    "romaji": "be",
+    "type": "katakana",
+    "row": "ba",
+    "variant": "dakuten",
+    "column": "e"
+  },
+  {
+    "id": "katakana-bo",
+    "kana": "ボ",
+    "romaji": "bo",
+    "type": "katakana",
+    "row": "ba",
+    "variant": "dakuten",
+    "column": "o"
+  },
+  {
+    "id": "katakana-pa",
+    "kana": "パ",
+    "romaji": "pa",
+    "type": "katakana",
+    "row": "pa",
+    "variant": "handakuten",
+    "column": "a"
+  },
+  {
+    "id": "katakana-pi",
+    "kana": "ピ",
+    "romaji": "pi",
+    "type": "katakana",
+    "row": "pa",
+    "variant": "handakuten",
+    "column": "i"
+  },
+  {
+    "id": "katakana-pu",
+    "kana": "プ",
+    "romaji": "pu",
+    "type": "katakana",
+    "row": "pa",
+    "variant": "handakuten",
+    "column": "u"
+  },
+  {
+    "id": "katakana-pe",
+    "kana": "ペ",
+    "romaji": "pe",
+    "type": "katakana",
+    "row": "pa",
+    "variant": "handakuten",
+    "column": "e"
+  },
+  {
+    "id": "katakana-po",
+    "kana": "ポ",
+    "romaji": "po",
+    "type": "katakana",
+    "row": "pa",
+    "variant": "handakuten",
+    "column": "o"
+  },
+  {
+    "id": "katakana-kya",
+    "kana": "キャ",
+    "romaji": "kya",
+    "type": "katakana",
+    "row": "ky",
+    "column": "a",
+    "variant": "yoon"
+  },
+  {
+    "id": "katakana-kyu",
+    "kana": "キュ",
+    "romaji": "kyu",
+    "type": "katakana",
+    "row": "ky",
+    "column": "u",
+    "variant": "yoon"
+  },
+  {
+    "id": "katakana-kyo",
+    "kana": "キョ",
+    "romaji": "kyo",
+    "type": "katakana",
+    "row": "ky",
+    "column": "o",
+    "variant": "yoon"
+  },
+  {
+    "id": "katakana-sya",
+    "kana": "シャ",
+    "romaji": "sha",
+    "type": "katakana",
+    "row": "sy",
+    "column": "a",
+    "variant": "yoon"
+  },
+  {
+    "id": "katakana-syu",
+    "kana": "シュ",
+    "romaji": "shu",
+    "type": "katakana",
+    "row": "sy",
+    "column": "u",
+    "variant": "yoon"
+  },
+  {
+    "id": "katakana-syo",
+    "kana": "ショ",
+    "romaji": "sho",
+    "type": "katakana",
+    "row": "sy",
+    "column": "o",
+    "variant": "yoon"
+  },
+  {
+    "id": "katakana-tya",
+    "kana": "チャ",
+    "romaji": "cha",
+    "type": "katakana",
+    "row": "ty",
+    "column": "a",
+    "variant": "yoon"
+  },
+  {
+    "id": "katakana-tyu",
+    "kana": "チュ",
+    "romaji": "chu",
+    "type": "katakana",
+    "row": "ty",
+    "column": "u",
+    "variant": "yoon"
+  },
+  {
+    "id": "katakana-tyo",
+    "kana": "チョ",
+    "romaji": "cho",
+    "type": "katakana",
+    "row": "ty",
+    "column": "o",
+    "variant": "yoon"
+  },
+  {
+    "id": "katakana-nya",
+    "kana": "ニャ",
+    "romaji": "nya",
+    "type": "katakana",
+    "row": "ny",
+    "column": "a",
+    "variant": "yoon"
+  },
+  {
+    "id": "katakana-nyu",
+    "kana": "ニュ",
+    "romaji": "nyu",
+    "type": "katakana",
+    "row": "ny",
+    "column": "u",
+    "variant": "yoon"
+  },
+  {
+    "id": "katakana-nyo",
+    "kana": "ニョ",
+    "romaji": "nyo",
+    "type": "katakana",
+    "row": "ny",
+    "column": "o",
+    "variant": "yoon"
+  },
+  {
+    "id": "katakana-hya",
+    "kana": "ヒャ",
+    "romaji": "hya",
+    "type": "katakana",
+    "row": "hy",
+    "column": "a",
+    "variant": "yoon"
+  },
+  {
+    "id": "katakana-hyu",
+    "kana": "ヒュ",
+    "romaji": "hyu",
+    "type": "katakana",
+    "row": "hy",
+    "column": "u",
+    "variant": "yoon"
+  },
+  {
+    "id": "katakana-hyo",
+    "kana": "ヒョ",
+    "romaji": "hyo",
+    "type": "katakana",
+    "row": "hy",
+    "column": "o",
+    "variant": "yoon"
+  },
+  {
+    "id": "katakana-mya",
+    "kana": "ミャ",
+    "romaji": "mya",
+    "type": "katakana",
+    "row": "my",
+    "column": "a",
+    "variant": "yoon"
+  },
+  {
+    "id": "katakana-myu",
+    "kana": "ミュ",
+    "romaji": "myu",
+    "type": "katakana",
+    "row": "my",
+    "column": "u",
+    "variant": "yoon"
+  },
+  {
+    "id": "katakana-myo",
+    "kana": "ミョ",
+    "romaji": "myo",
+    "type": "katakana",
+    "row": "my",
+    "column": "o",
+    "variant": "yoon"
+  },
+  {
+    "id": "katakana-rya",
+    "kana": "リャ",
+    "romaji": "rya",
+    "type": "katakana",
+    "row": "ry",
+    "column": "a",
+    "variant": "yoon"
+  },
+  {
+    "id": "katakana-ryu",
+    "kana": "リュ",
+    "romaji": "ryu",
+    "type": "katakana",
+    "row": "ry",
+    "column": "u",
+    "variant": "yoon"
+  },
+  {
+    "id": "katakana-ryo",
+    "kana": "リョ",
+    "romaji": "ryo",
+    "type": "katakana",
+    "row": "ry",
+    "column": "o",
+    "variant": "yoon"
+  },
+  {
+    "id": "katakana-gya",
+    "kana": "ギャ",
+    "romaji": "gya",
+    "type": "katakana",
+    "row": "gy",
+    "column": "a",
+    "variant": "yoon"
+  },
+  {
+    "id": "katakana-gyu",
+    "kana": "ギュ",
+    "romaji": "gyu",
+    "type": "katakana",
+    "row": "gy",
+    "column": "u",
+    "variant": "yoon"
+  },
+  {
+    "id": "katakana-gyo",
+    "kana": "ギョ",
+    "romaji": "gyo",
+    "type": "katakana",
+    "row": "gy",
+    "column": "o",
+    "variant": "yoon"
+  },
+  {
+    "id": "katakana-zya",
+    "kana": "ジャ",
+    "romaji": "ja",
+    "type": "katakana",
+    "row": "zy",
+    "column": "a",
+    "variant": "yoon"
+  },
+  {
+    "id": "katakana-zyu",
+    "kana": "ジュ",
+    "romaji": "ju",
+    "type": "katakana",
+    "row": "zy",
+    "column": "u",
+    "variant": "yoon"
+  },
+  {
+    "id": "katakana-zyo",
+    "kana": "ジョ",
+    "romaji": "jo",
+    "type": "katakana",
+    "row": "zy",
+    "column": "o",
+    "variant": "yoon"
+  },
+  {
+    "id": "katakana-bya",
+    "kana": "ビャ",
+    "romaji": "bya",
+    "type": "katakana",
+    "row": "by",
+    "column": "a",
+    "variant": "yoon"
+  },
+  {
+    "id": "katakana-byu",
+    "kana": "ビュ",
+    "romaji": "byu",
+    "type": "katakana",
+    "row": "by",
+    "column": "u",
+    "variant": "yoon"
+  },
+  {
+    "id": "katakana-byo",
+    "kana": "ビョ",
+    "romaji": "byo",
+    "type": "katakana",
+    "row": "by",
+    "column": "o",
+    "variant": "yoon"
+  },
+  {
+    "id": "katakana-pya",
+    "kana": "ピャ",
+    "romaji": "pya",
+    "type": "katakana",
+    "row": "py",
+    "column": "a",
+    "variant": "yoon"
+  },
+  {
+    "id": "katakana-pyu",
+    "kana": "ピュ",
+    "romaji": "pyu",
+    "type": "katakana",
+    "row": "py",
+    "column": "u",
+    "variant": "yoon"
+  },
+  {
+    "id": "katakana-pyo",
+    "kana": "ピョ",
+    "romaji": "pyo",
+    "type": "katakana",
+    "row": "py",
+    "column": "o",
+    "variant": "yoon"
+  }
+]

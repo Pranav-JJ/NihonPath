@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "generatedAt": "2026-07-31T00:00:00.000Z",
+  "kana": {
+    "hiragana": { "file": "kana/hiragana.json", "count": 104 },
+    "katakana": { "file": "kana/katakana.json", "count": 104 }
+  }
+}

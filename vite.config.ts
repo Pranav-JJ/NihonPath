@@ -41,6 +41,18 @@ export default defineConfig({
         // Hash router serves everything from index.html; fall back there for any navigation.
         navigateFallback: `${BASE}index.html`,
         cleanupOutdatedCaches: true,
+        // Content shards are cached on first fetch (not precached) so they work
+        // offline without bloating the precache as kanji/vocab datasets grow.
+        runtimeCaching: [
+          {
+            urlPattern: ({ url }) => url.pathname.includes('/data/'),
+            handler: 'StaleWhileRevalidate',
+            options: {
+              cacheName: 'jlh-content',
+              expiration: { maxEntries: 200, maxAgeSeconds: 60 * 60 * 24 * 30 },
+            },
+          },
+        ],
       },
       devOptions: {
         // Keep the SW out of `npm run dev`; validate via `npm run build && npm run preview`.

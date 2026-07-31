@@ -1,0 +1,937 @@
+[
+  {
+    "id": "hiragana-a",
+    "kana": "あ",
+    "romaji": "a",
+    "type": "hiragana",
+    "row": "a",
+    "variant": "base",
+    "column": "a"
+  },
+  {
+    "id": "hiragana-i",
+    "kana": "い",
+    "romaji": "i",
+    "type": "hiragana",
+    "row": "a",
+    "variant": "base",
+    "column": "i"
+  },
+  {
+    "id": "hiragana-u",
+    "kana": "う",
+    "romaji": "u",
+    "type": "hiragana",
+    "row": "a",
+    "variant": "base",
+    "column": "u"
+  },
+  {
+    "id": "hiragana-e",
+    "kana": "え",
+    "romaji": "e",
+    "type": "hiragana",
+    "row": "a",
+    "variant": "base",
+    "column": "e"
+  },
+  {
+    "id": "hiragana-o",
+    "kana": "お",
+    "romaji": "o",
+    "type": "hiragana",
+    "row": "a",
+    "variant": "base",
+    "column": "o"
+  },
+  {
+    "id": "hiragana-ka",
+    "kana": "か",
+    "romaji": "ka",
+    "type": "hiragana",
+    "row": "ka",
+    "variant": "base",
+    "column": "a"
+  },
+  {
+    "id": "hiragana-ki",
+    "kana": "き",
+    "romaji": "ki",
+    "type": "hiragana",
+    "row": "ka",
+    "variant": "base",
+    "column": "i"
+  },
+  {
+    "id": "hiragana-ku",
+    "kana": "く",
+    "romaji": "ku",
+    "type": "hiragana",
+    "row": "ka",
+    "variant": "base",
+    "column": "u"
+  },
+  {
+    "id": "hiragana-ke",
+    "kana": "け",
+    "romaji": "ke",
+    "type": "hiragana",
+    "row": "ka",
+    "variant": "base",
+    "column": "e"
+  },
+  {
+    "id": "hiragana-ko",
+    "kana": "こ",
+    "romaji": "ko",
+    "type": "hiragana",
+    "row": "ka",
+    "variant": "base",
+    "column": "o"
+  },
+  {
+    "id": "hiragana-sa",
+    "kana": "さ",
+    "romaji": "sa",
+    "type": "hiragana",
+    "row": "sa",
+    "variant": "base",
+    "column": "a"
+  },
+  {
+    "id": "hiragana-si",
+    "kana": "し",
+    "romaji": "shi",
+    "type": "hiragana",
+    "row": "sa",
+    "variant": "base",
+    "column": "i"
+  },
+  {
+    "id": "hiragana-su",
+    "kana": "す",
+    "romaji": "su",
+    "type": "hiragana",
+    "row": "sa",
+    "variant": "base",
+    "column": "u"
+  },
+  {
+    "id": "hiragana-se",
+    "kana": "せ",
+    "romaji": "se",
+    "type": "hiragana",
+    "row": "sa",
+    "variant": "base",
+    "column": "e"
+  },
+  {
+    "id": "hiragana-so",
+    "kana": "そ",
+    "romaji": "so",
+    "type": "hiragana",
+    "row": "sa",
+    "variant": "base",
+    "column": "o"
+  },
+  {
+    "id": "hiragana-ta",
+    "kana": "た",
+    "romaji": "ta",
+    "type": "hiragana",
+    "row": "ta",
+    "variant": "base",
+    "column": "a"
+  },
+  {
+    "id": "hiragana-ti",
+    "kana": "ち",
+    "romaji": "chi",
+    "type": "hiragana",
+    "row": "ta",
+    "variant": "base",
+    "column": "i"
+  },
+  {
+    "id": "hiragana-tu",
+    "kana": "つ",
+    "romaji": "tsu",
+    "type": "hiragana",
+    "row": "ta",
+    "variant": "base",
+    "column": "u"
+  },
+  {
+    "id": "hiragana-te",
+    "kana": "て",
+    "romaji": "te",
+    "type": "hiragana",
+    "row": "ta",
+    "variant": "base",
+    "column": "e"
+  },
+  {
+    "id": "hiragana-to",
+    "kana": "と",
+    "romaji": "to",
+    "type": "hiragana",
+    "row": "ta",
+    "variant": "base",
+    "column": "o"
+  },
+  {
+    "id": "hiragana-na",
+    "kana": "な",
+    "romaji": "na",
+    "type": "hiragana",
+    "row": "na",
+    "variant": "base",
+    "column": "a"
+  },
+  {
+    "id": "hiragana-ni",
+    "kana": "に",
+    "romaji": "ni",
+    "type": "hiragana",
+    "row": "na",
+    "variant": "base",
+    "column": "i"
+  },
+  {
+    "id": "hiragana-nu",
+    "kana": "ぬ",
+    "romaji": "nu",
+    "type": "hiragana",
+    "row": "na",
+    "variant": "base",
+    "column": "u"
+  },
+  {
+    "id": "hiragana-ne",
+    "kana": "ね",
+    "romaji": "ne",
+    "type": "hiragana",
+    "row": "na",
+    "variant": "base",
+    "column": "e"
+  },
+  {
+    "id": "hiragana-no",
+    "kana": "の",
+    "romaji": "no",
+    "type": "hiragana",
+    "row": "na",
+    "variant": "base",
+    "column": "o"
+  },
+  {
+    "id": "hiragana-ha",
+    "kana": "は",
+    "romaji": "ha",
+    "type": "hiragana",
+    "row": "ha",
+    "variant": "base",
+    "column": "a"
+  },
+  {
+    "id": "hiragana-hi",
+    "kana": "ひ",
+    "romaji": "hi",
+    "type": "hiragana",
+    "row": "ha",
+    "variant": "base",
+    "column": "i"
+  },
+  {
+    "id": "hiragana-hu",
+    "kana": "ふ",
+    "romaji": "fu",
+    "type": "hiragana",
+    "row": "ha",
+    "variant": "base",
+    "column": "u"
+  },
+  {
+    "id": "hiragana-he",
+    "kana": "へ",
+    "romaji": "he",
+    "type": "hiragana",
+    "row": "ha",
+    "variant": "base",
+    "column": "e"
+  },
+  {
+    "id": "hiragana-ho",
+    "kana": "ほ",
+    "romaji": "ho",
+    "type": "hiragana",
+    "row": "ha",
+    "variant": "base",
+    "column": "o"
+  },
+  {
+    "id": "hiragana-ma",
+    "kana": "ま",
+    "romaji": "ma",
+    "type": "hiragana",
+    "row": "ma",
+    "variant": "base",
+    "column": "a"
+  },
+  {
+    "id": "hiragana-mi",
+    "kana": "み",
+    "romaji": "mi",
+    "type": "hiragana",
+    "row": "ma",
+    "variant": "base",
+    "column": "i"
+  },
+  {
+    "id": "hiragana-mu",
+    "kana": "む",
+    "romaji": "mu",
+    "type": "hiragana",
+    "row": "ma",
+    "variant": "base",
+    "column": "u"
+  },
+  {
+    "id": "hiragana-me",
+    "kana": "め",
+    "romaji": "me",
+    "type": "hiragana",
+    "row": "ma",
+    "variant": "base",
+    "column": "e"
+  },
+  {
+    "id": "hiragana-mo",
+    "kana": "も",
+    "romaji": "mo",
+    "type": "hiragana",
+    "row": "ma",
+    "variant": "base",
+    "column": "o"
+  },
+  {
+    "id": "hiragana-ya",
+    "kana": "や",
+    "romaji": "ya",
+    "type": "hiragana",
+    "row": "ya",
+    "variant": "base",
+    "column": "a"
+  },
+  {
+    "id": "hiragana-yu",
+    "kana": "ゆ",
+    "romaji": "yu",
+    "type": "hiragana",
+    "row": "ya",
+    "variant": "base",
+    "column": "u"
+  },
+  {
+    "id": "hiragana-yo",
+    "kana": "よ",
+    "romaji": "yo",
+    "type": "hiragana",
+    "row": "ya",
+    "variant": "base",
+    "column": "o"
+  },
+  {
+    "id": "hiragana-ra",
+    "kana": "ら",
+    "romaji": "ra",
+    "type": "hiragana",
+    "row": "ra",
+    "variant": "base",
+    "column": "a"
+  },
+  {
+    "id": "hiragana-ri",
+    "kana": "り",
+    "romaji": "ri",
+    "type": "hiragana",
+    "row": "ra",
+    "variant": "base",
+    "column": "i"
+  },
+  {
+    "id": "hiragana-ru",
+    "kana": "る",
+    "romaji": "ru",
+    "type": "hiragana",
+    "row": "ra",
+    "variant": "base",
+    "column": "u"
+  },
+  {
+    "id": "hiragana-re",
+    "kana": "れ",
+    "romaji": "re",
+    "type": "hiragana",
+    "row": "ra",
+    "variant": "base",
+    "column": "e"
+  },
+  {
+    "id": "hiragana-ro",
+    "kana": "ろ",
+    "romaji": "ro",
+    "type": "hiragana",
+    "row": "ra",
+    "variant": "base",
+    "column": "o"
+  },
+  {
+    "id": "hiragana-wa",
+    "kana": "わ",
+    "romaji": "wa",
+    "type": "hiragana",
+    "row": "wa",
+    "variant": "base",
+    "column": "a"
+  },
+  {
+    "id": "hiragana-wo",
+    "kana": "を",
+    "romaji": "wo",
+    "type": "hiragana",
+    "row": "wa",
+    "variant": "base",
+    "column": "o"
+  },
+  {
+    "id": "hiragana-n",
+    "kana": "ん",
+    "romaji": "n",
+    "type": "hiragana",
+    "row": "n",
+    "variant": "base"
+  },
+  {
+    "id": "hiragana-ga",
+    "kana": "が",
+    "romaji": "ga",
+    "type": "hiragana",
+    "row": "ga",
+    "variant": "dakuten",
+    "column": "a"
+  },
+  {
+    "id": "hiragana-gi",
+    "kana": "ぎ",
+    "romaji": "gi",
+    "type": "hiragana",
+    "row": "ga",
+    "variant": "dakuten",
+    "column": "i"
+  },
+  {
+    "id": "hiragana-gu",
+    "kana": "ぐ",
+    "romaji": "gu",
+    "type": "hiragana",
+    "row": "ga",
+    "variant": "dakuten",
+    "column": "u"
+  },
+  {
+    "id": "hiragana-ge",
+    "kana": "げ",
+    "romaji": "ge",
+    "type": "hiragana",
+    "row": "ga",
+    "variant": "dakuten",
+    "column": "e"
+  },
+  {
+    "id": "hiragana-go",
+    "kana": "ご",
+    "romaji": "go",
+    "type": "hiragana",
+    "row": "ga",
+    "variant": "dakuten",
+    "column": "o"
+  },
+  {
+    "id": "hiragana-za",
+    "kana": "ざ",
+    "romaji": "za",
+    "type": "hiragana",
+    "row": "za",
+    "variant": "dakuten",
+    "column": "a"
+  },
+  {
+    "id": "hiragana-zi",
+    "kana": "じ",
+    "romaji": "ji",
+    "type": "hiragana",
+    "row": "za",
+    "variant": "dakuten",
+    "column": "i"
+  },
+  {
+    "id": "hiragana-zu",
+    "kana": "ず",
+    "romaji": "zu",
+    "type": "hiragana",
+    "row": "za",
+    "variant": "dakuten",
+    "column": "u"
+  },
+  {
+    "id": "hiragana-ze",
+    "kana": "ぜ",
+    "romaji": "ze",
+    "type": "hiragana",
+    "row": "za",
+    "variant": "dakuten",
+    "column": "e"
+  },
+  {
+    "id": "hiragana-zo",
+    "kana": "ぞ",
+    "romaji": "zo",
+    "type": "hiragana",
+    "row": "za",
+    "variant": "dakuten",
+    "column": "o"
+  },
+  {
+    "id": "hiragana-da",
+    "kana": "だ",
+    "romaji": "da",
+    "type": "hiragana",
+    "row": "da",
+    "variant": "dakuten",
+    "column": "a"
+  },
+  {
+    "id": "hiragana-di",
+    "kana": "ぢ",
+    "romaji": "ji",
+    "type": "hiragana",
+    "row": "da",
+    "variant": "dakuten",
+    "column": "i"
+  },
+  {
+    "id": "hiragana-du",
+    "kana": "づ",
+    "romaji": "zu",
+    "type": "hiragana",
+    "row": "da",
+    "variant": "dakuten",
+    "column": "u"
+  },
+  {
+    "id": "hiragana-de",
+    "kana": "で",
+    "romaji": "de",
+    "type": "hiragana",
+    "row": "da",
+    "variant": "dakuten",
+    "column": "e"
+  },
+  {
+    "id": "hiragana-do",
+    "kana": "ど",
+    "romaji": "do",
+    "type": "hiragana",
+    "row": "da",
+    "variant": "dakuten",
+    "column": "o"
+  },
+  {
+    "id": "hiragana-ba",
+    "kana": "ば",
+    "romaji": "ba",
+    "type": "hiragana",
+    "row": "ba",
+    "variant": "dakuten",
+    "column": "a"
+  },
+  {
+    "id": "hiragana-bi",
+    "kana": "び",
+    "romaji": "bi",
+    "type": "hiragana",
+    "row": "ba",
+    "variant": "dakuten",
+    "column": "i"
+  },
+  {
+    "id": "hiragana-bu",
+    "kana": "ぶ",
+    "romaji": "bu",
+    "type": "hiragana",
+    "row": "ba",
+    "variant": "dakuten",
+    "column": "u"
+  },
+  {
+    "id": "hiragana-be",
+    "kana": "べ",
+    "romaji": "be",
+    "type": "hiragana",
+    "row": "ba",
+    "variant": "dakuten",
+    "column": "e"
+  },
+  {
+    "id": "hiragana-bo",
+    "kana": "ぼ",
+    "romaji": "bo",
+    "type": "hiragana",
+    "row": "ba",
+    "variant": "dakuten",
+    "column": "o"
+  },
+  {
+    "id": "hiragana-pa",
+    "kana": "ぱ",
+    "romaji": "pa",
+    "type": "hiragana",
+    "row": "pa",
+    "variant": "handakuten",
+    "column": "a"
+  },
+  {
+    "id": "hiragana-pi",
+    "kana": "ぴ",
+    "romaji": "pi",
+    "type": "hiragana",
+    "row": "pa",
+    "variant": "handakuten",
+    "column": "i"
+  },
+  {
+    "id": "hiragana-pu",
+    "kana": "ぷ",
+    "romaji": "pu",
+    "type": "hiragana",
+    "row": "pa",
+    "variant": "handakuten",
+    "column": "u"
+  },
+  {
+    "id": "hiragana-pe",
+    "kana": "ぺ",
+    "romaji": "pe",
+    "type": "hiragana",
+    "row": "pa",
+    "variant": "handakuten",
+    "column": "e"
+  },
+  {
+    "id": "hiragana-po",
+    "kana": "ぽ",
+    "romaji": "po",
+    "type": "hiragana",
+    "row": "pa",
+    "variant": "handakuten",
+    "column": "o"
+  },
+  {
+    "id": "hiragana-kya",
+    "kana": "きゃ",
+    "romaji": "kya",
+    "type": "hiragana",
+    "row": "ky",
+    "column": "a",
+    "variant": "yoon"
+  },
+  {
+    "id": "hiragana-kyu",
+    "kana": "きゅ",
+    "romaji": "kyu",
+    "type": "hiragana",
+    "row": "ky",
+    "column": "u",
+    "variant": "yoon"
+  },
+  {
+    "id": "hiragana-kyo",
+    "kana": "きょ",
+    "romaji": "kyo",
+    "type": "hiragana",
+    "row": "ky",
+    "column": "o",
+    "variant": "yoon"
+  },
+  {
+    "id": "hiragana-sya",
+    "kana": "しゃ",
+    "romaji": "sha",
+    "type": "hiragana",
+    "row": "sy",
+    "column": "a",
+    "variant": "yoon"
+  },
+  {
+    "id": "hiragana-syu",
+    "kana": "しゅ",
+    "romaji": "shu",
+    "type": "hiragana",
+    "row": "sy",
+    "column": "u",
+    "variant": "yoon"
+  },
+  {
+    "id": "hiragana-syo",
+    "kana": "しょ",
+    "romaji": "sho",
+    "type": "hiragana",
+    "row": "sy",
+    "column": "o",
+    "variant": "yoon"
+  },
+  {
+    "id": "hiragana-tya",
+    "kana": "ちゃ",
+    "romaji": "cha",
+    "type": "hiragana",
+    "row": "ty",
+    "column": "a",
+    "variant": "yoon"
+  },
+  {
+    "id": "hiragana-tyu",
+    "kana": "ちゅ",
+    "romaji": "chu",
+    "type": "hiragana",
+    "row": "ty",
+    "column": "u",
+    "variant": "yoon"
+  },
+  {
+    "id": "hiragana-tyo",
+    "kana": "ちょ",
+    "romaji": "cho",
+    "type": "hiragana",
+    "row": "ty",
+    "column": "o",
+    "variant": "yoon"
+  },
+  {
+    "id": "hiragana-nya",
+    "kana": "にゃ",
+    "romaji": "nya",
+    "type": "hiragana",
+    "row": "ny",
+    "column": "a",
+    "variant": "yoon"
+  },
+  {
+    "id": "hiragana-nyu",
+    "kana": "にゅ",
+    "romaji": "nyu",
+    "type": "hiragana",
+    "row": "ny",
+    "column": "u",
+    "variant": "yoon"
+  },
+  {
+    "id": "hiragana-nyo",
+    "kana": "にょ",
+    "romaji": "nyo",
+    "type": "hiragana",
+    "row": "ny",
+    "column": "o",
+    "variant": "yoon"
+  },
+  {
+    "id": "hiragana-hya",
+    "kana": "ひゃ",
+    "romaji": "hya",
+    "type": "hiragana",
+    "row": "hy",
+    "column": "a",
+    "variant": "yoon"
+  },
+  {
+    "id": "hiragana-hyu",
+    "kana": "ひゅ",
+    "romaji": "hyu",
+    "type": "hiragana",
+    "row": "hy",
+    "column": "u",
+    "variant": "yoon"
+  },
+  {
+    "id": "hiragana-hyo",
+    "kana": "ひょ",
+    "romaji": "hyo",
+    "type": "hiragana",
+    "row": "hy",
+    "column": "o",
+    "variant": "yoon"
+  },
+  {
+    "id": "hiragana-mya",
+    "kana": "みゃ",
+    "romaji": "mya",
+    "type": "hiragana",
+    "row": "my",
+    "column": "a",
+    "variant": "yoon"
+  },
+  {
+    "id": "hiragana-myu",
+    "kana": "みゅ",
+    "romaji": "myu",
+    "type": "hiragana",
+    "row": "my",
+    "column": "u",
+    "variant": "yoon"
+  },
+  {
+    "id": "hiragana-myo",
+    "kana": "みょ",
+    "romaji": "myo",
+    "type": "hiragana",
+    "row": "my",
+    "column": "o",
+    "variant": "yoon"
+  },
+  {
+    "id": "hiragana-rya",
+    "kana": "りゃ",
+    "romaji": "rya",
+    "type": "hiragana",
+    "row": "ry",
+    "column": "a",
+    "variant": "yoon"
+  },
+  {
+    "id": "hiragana-ryu",
+    "kana": "りゅ",
+    "romaji": "ryu",
+    "type": "hiragana",
+    "row": "ry",
+    "column": "u",
+    "variant": "yoon"
+  },
+  {
+    "id": "hiragana-ryo",
+    "kana": "りょ",
+    "romaji": "ryo",
+    "type": "hiragana",
+    "row": "ry",
+    "column": "o",
+    "variant": "yoon"
+  },
+  {
+    "id": "hiragana-gya",
+    "kana": "ぎゃ",
+    "romaji": "gya",
+    "type": "hiragana",
+    "row": "gy",
+    "column": "a",
+    "variant": "yoon"
+  },
+  {
+    "id": "hiragana-gyu",
+    "kana": "ぎゅ",
+    "romaji": "gyu",
+    "type": "hiragana",
+    "row": "gy",
+    "column": "u",
+    "variant": "yoon"
+  },
+  {
+    "id": "hiragana-gyo",
+    "kana": "ぎょ",
+    "romaji": "gyo",
+    "type": "hiragana",
+    "row": "gy",
+    "column": "o",
+    "variant": "yoon"
+  },
+  {
+    "id": "hiragana-zya",
+    "kana": "じゃ",
+    "romaji": "ja",
+    "type": "hiragana",
+    "row": "zy",
+    "column": "a",
+    "variant": "yoon"
+  },
+  {
+    "id": "hiragana-zyu",
+    "kana": "じゅ",
+    "romaji": "ju",
+    "type": "hiragana",
+    "row": "zy",
+    "column": "u",
+    "variant": "yoon"
+  },
+  {
+    "id": "hiragana-zyo",
+    "kana": "じょ",
+    "romaji": "jo",
+    "type": "hiragana",
+    "row": "zy",
+    "column": "o",
+    "variant": "yoon"
+  },
+  {
+    "id": "hiragana-bya",
+    "kana": "びゃ",
+    "romaji": "bya",
+    "type": "hiragana",
+    "row": "by",
+    "column": "a",
+    "variant": "yoon"
+  },
+  {
+    "id": "hiragana-byu",
+    "kana": "びゅ",
+    "romaji": "byu",
+    "type": "hiragana",
+    "row": "by",
+    "column": "u",
+    "variant": "yoon"
+  },
+  {
+    "id": "hiragana-byo",
+    "kana": "びょ",
+    "romaji": "byo",
+    "type": "hiragana",
+    "row": "by",
+    "column": "o",
+    "variant": "yoon"
+  },
+  {
+    "id": "hiragana-pya",
+    "kana": "ぴゃ",
+    "romaji": "pya",
+    "type": "hiragana",
+    "row": "py",
+    "column": "a",
+    "variant": "yoon"
+  },
+  {
+    "id": "hiragana-pyu",
+    "kana": "ぴゅ",
+    "romaji": "pyu",
+    "type": "hiragana",
+    "row": "py",
+    "column": "u",
+    "variant": "yoon"
+  },
+  {
+    "id": "hiragana-pyo",
+    "kana": "ぴょ",
+    "romaji": "pyo",
+    "type": "hiragana",
+    "row": "py",
+    "column": "o",
+    "variant": "yoon"
+  }
+]

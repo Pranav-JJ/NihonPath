@@ -11,7 +11,8 @@
     "preview": "vite preview",
     "typecheck": "tsc -b --noEmit",
     "lint": "eslint .",
-    "format": "prettier --write ."
+    "format": "prettier --write .",
+    "content:kana": "node scripts/content/build-kana.mjs"
   },
   "dependencies": {
     "@radix-ui/react-dialog": "^1.1.4",
