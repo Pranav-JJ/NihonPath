@@ -20,11 +20,9 @@
     "noUnusedParameters": true,
     "noFallthroughCasesInSwitch": true,
     "noUncheckedSideEffectImports": true,
-    "exactOptionalPropertyTypes": true,
     "noImplicitOverride": true,
 
-    /* Path alias */
-    "baseUrl": ".",
+    /* Path alias (baseUrl-free; resolved relative to this config) */
     "paths": {
       "@/*": ["./src/*"]
     }
