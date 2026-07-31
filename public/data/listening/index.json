@@ -1,0 +1,51 @@
+[
+  {
+    "id": "listening-greeting",
+    "title": "Meeting Someone / はじめまして",
+    "level": "N5",
+    "lines": [
+      { "speaker": "A", "jp": "はじめまして。田中です。", "reading": "はじめまして。たなかです。", "en": "Nice to meet you. I'm Tanaka." },
+      { "speaker": "B", "jp": "はじめまして。スミスです。どうぞ よろしく。", "reading": "はじめまして。スミスです。どうぞ よろしく。", "en": "Nice to meet you. I'm Smith. Pleased to meet you." },
+      { "speaker": "A", "jp": "どこから 来ましたか。", "reading": "どこから きましたか。", "en": "Where are you from?" },
+      { "speaker": "B", "jp": "アメリカから 来ました。", "reading": "アメリカから きました。", "en": "I'm from America." }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "What is B's name?",
+        "choices": ["Tanaka", "Smith", "Suzuki", "Sato"],
+        "answerIndex": 1
+      },
+      {
+        "id": "q2",
+        "prompt": "Where is B from?",
+        "choices": ["Japan", "China", "America", "England"],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": "listening-cafe",
+    "title": "At the Café / カフェで",
+    "level": "N5",
+    "lines": [
+      { "speaker": "店員", "jp": "いらっしゃいませ。何に なさいますか。", "reading": "いらっしゃいませ。なにに なさいますか。", "en": "Welcome. What would you like?" },
+      { "speaker": "客", "jp": "コーヒーを 一つ ください。", "reading": "コーヒーを ひとつ ください。", "en": "One coffee, please." },
+      { "speaker": "店員", "jp": "はい。三百円です。", "reading": "はい。さんびゃくえんです。", "en": "Sure. That's 300 yen." }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "What did the customer order?",
+        "choices": ["Tea", "Coffee", "Water", "Juice"],
+        "answerIndex": 1
+      },
+      {
+        "id": "q2",
+        "prompt": "How much was it?",
+        "choices": ["100 yen", "200 yen", "300 yen", "400 yen"],
+        "answerIndex": 2
+      }
+    ]
+  }
+]

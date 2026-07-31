@@ -8,6 +8,8 @@ import { KanaPage } from '@/features/kana'
 import { KanjiPage } from '@/features/kanji'
 import { VocabPage } from '@/features/vocab'
 import { GrammarPage } from '@/features/grammar'
+import { ReadingPage } from '@/features/reading'
+import { ListeningPage } from '@/features/listening'
 
 // Implemented feature pages, keyed by route path. Each feature milestone adds its
 // entries here; every other nav route falls back to a placeholder. Hash mode keeps
@@ -18,6 +20,8 @@ const IMPLEMENTED: Record<string, ReactNode> = {
   '/kanji': <KanjiPage />,
   '/vocab': <VocabPage />,
   '/grammar': <GrammarPage />,
+  '/reading': <ReadingPage />,
+  '/listening': <ListeningPage />,
 }
 
 const featureRoutes: RouteObject[] = allNavItems.map((item) => {

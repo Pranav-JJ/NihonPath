@@ -2,7 +2,14 @@ import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { z } from 'zod'
 import { describe, expect, it } from 'vitest'
-import { grammarPointSchema, kanaSchema, kanjiSchema, vocabWordSchema } from '@/schemas'
+import {
+  grammarPointSchema,
+  kanaSchema,
+  kanjiSchema,
+  listeningLessonSchema,
+  readingPassageSchema,
+  vocabWordSchema,
+} from '@/schemas'
 import { manifestSchema, type ShardRef } from './manifest'
 
 // Validates the actual shipped content in public/data against the schemas so a
@@ -36,5 +43,10 @@ describe('shipped content validates against schemas', () => {
 
   it('grammar shards', () => {
     for (const ref of Object.values(manifest.grammar ?? {})) expectShard(ref, grammarPointSchema)
+  })
+
+  it('reading & listening shards', () => {
+    if (manifest.reading) expectShard(manifest.reading, readingPassageSchema)
+    if (manifest.listening) expectShard(manifest.listening, listeningLessonSchema)
   })
 })
