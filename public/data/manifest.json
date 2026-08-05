@@ -1,28 +1,92 @@
 {
   "version": 1,
-  "generatedAt": "2026-07-31T00:00:00.000Z",
+  "generatedAt": "2026-08-05T18:57:27.778Z",
   "kana": {
-    "hiragana": { "file": "kana/hiragana.json", "count": 104 },
-    "katakana": { "file": "kana/katakana.json", "count": 104 }
+    "hiragana": {
+      "file": "kana/hiragana.json",
+      "count": 104
+    },
+    "katakana": {
+      "file": "kana/katakana.json",
+      "count": 104
+    }
   },
   "kanji": {
-    "N5": { "file": "kanji/n5.json", "count": 80 },
-    "N4": { "file": "kanji/n4.json", "count": 160 },
-    "N3": { "file": "kanji/n3.json", "count": 200 },
-    "N2": { "file": "kanji/n2.json", "count": 395 },
-    "N1": { "file": "kanji/n1.json", "count": 1301 }
+    "N5": {
+      "file": "kanji/n5.json",
+      "count": 80
+    },
+    "N4": {
+      "file": "kanji/n4.json",
+      "count": 160
+    },
+    "N3": {
+      "file": "kanji/n3.json",
+      "count": 200
+    },
+    "N2": {
+      "file": "kanji/n2.json",
+      "count": 395
+    },
+    "N1": {
+      "file": "kanji/n1.json",
+      "count": 1301
+    }
   },
   "vocab": {
-    "N5": { "file": "vocab/n5.json", "count": 800 },
-    "N4": { "file": "vocab/n4.json", "count": 1500 },
-    "N3": { "file": "vocab/n3.json", "count": 2500 },
-    "N2": { "file": "vocab/n2.json", "count": 2200 },
-    "N1": { "file": "vocab/n1.json", "count": 1000 }
+    "N5": {
+      "file": "vocab/n5.json",
+      "count": 1000
+    },
+    "N4": {
+      "file": "vocab/n4.json",
+      "count": 2000
+    },
+    "N3": {
+      "file": "vocab/n3.json",
+      "count": 3500
+    },
+    "N2": {
+      "file": "vocab/n2.json",
+      "count": 5500
+    },
+    "N1": {
+      "file": "vocab/n1.json",
+      "count": 8947
+    }
   },
   "grammar": {
-    "N5": { "file": "grammar/n5.json", "count": 8 }
+    "N5": {
+      "file": "grammar/n5.json",
+      "count": 24
+    },
+    "N4": {
+      "file": "grammar/n4.json",
+      "count": 33
+    },
+    "N3": {
+      "file": "grammar/n3.json",
+      "count": 25
+    },
+    "N2": {
+      "file": "grammar/n2.json",
+      "count": 24
+    },
+    "N1": {
+      "file": "grammar/n1.json",
+      "count": 20
+    }
   },
-  "reading": { "file": "reading/index.json", "count": 2 },
-  "listening": { "file": "listening/index.json", "count": 2 },
-  "everyday": { "file": "everyday/index.json", "count": 2 }
+  "reading": {
+    "file": "reading/index.json",
+    "count": 4
+  },
+  "listening": {
+    "file": "listening/index.json",
+    "count": 2
+  },
+  "everyday": {
+    "file": "everyday/index.json",
+    "count": 2
+  }
 }

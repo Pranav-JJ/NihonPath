@@ -1,0 +1,433 @@
+[
+  {
+    "id": "grammar-plain-form",
+    "title": "Plain (dictionary) form",
+    "jlpt": "N4",
+    "pattern": "行く / 行かない / 行った / 行かなかった",
+    "meaning": "the casual/plain verb forms",
+    "formation": "Dictionary, 〜ない (neg), 〜た (past), 〜なかった (past neg)",
+    "notes": "Plain forms are used in casual speech and before many grammar patterns. Essential building block for N4 grammar.",
+    "examples": [
+      { "jp": "明日 早く 起きる。", "reading": "あした はやく おきる。", "en": "I'll get up early tomorrow. (casual)" }
+    ],
+    "tags": ["verb", "plain-form"]
+  },
+  {
+    "id": "grammar-te-mo-ii",
+    "title": "〜てもいい",
+    "jlpt": "N4",
+    "pattern": "[Verb て-form] + もいい(です)",
+    "meaning": "may / it's OK to …",
+    "formation": "Verb て-form + もいいです",
+    "notes": "Grants or asks permission. Question form 〜てもいいですか asks 'may I …?'.",
+    "examples": [
+      { "jp": "ここで 写真を 撮ってもいいですか。", "reading": "ここで しゃしんを とってもいいですか。", "en": "May I take photos here?" }
+    ],
+    "tags": ["permission", "te-form"]
+  },
+  {
+    "id": "grammar-te-wa-ikenai",
+    "title": "〜てはいけない",
+    "jlpt": "N4",
+    "pattern": "[Verb て-form] + はいけない / はいけません",
+    "meaning": "must not …; may not …",
+    "formation": "Verb て-form + はいけません",
+    "notes": "States a prohibition. Casual contraction: 〜ちゃいけない / 〜じゃいけない.",
+    "examples": [
+      { "jp": "ここで たばこを 吸ってはいけません。", "reading": "ここで たばこを すってはいけません。", "en": "You must not smoke here." }
+    ],
+    "tags": ["prohibition", "te-form"]
+  },
+  {
+    "id": "grammar-nakereba-naranai",
+    "title": "〜なければならない",
+    "jlpt": "N4",
+    "pattern": "[Verb ない-stem] + なければならない",
+    "meaning": "must / have to …",
+    "formation": "Drop 〜ない → なければならない / なければいけない (casual なきゃ)",
+    "notes": "Expresses obligation or necessity. Common casual form: 〜なきゃ(いけない).",
+    "examples": [
+      { "jp": "明日までに レポートを 出さなければなりません。", "reading": "あしたまでに レポートを ださなければなりません。", "en": "I have to submit the report by tomorrow." }
+    ],
+    "tags": ["obligation"]
+  },
+  {
+    "id": "grammar-nakutemo-ii",
+    "title": "〜なくてもいい",
+    "jlpt": "N4",
+    "pattern": "[Verb ない-stem] + なくてもいい",
+    "meaning": "don't have to …",
+    "formation": "Drop 〜ない → なくてもいいです",
+    "notes": "States that an action is not necessary.",
+    "examples": [
+      { "jp": "明日は 来なくてもいいです。", "reading": "あしたは こなくてもいいです。", "en": "You don't have to come tomorrow." }
+    ],
+    "tags": ["necessity"]
+  },
+  {
+    "id": "grammar-ta-koto-ga-aru",
+    "title": "〜たことがある",
+    "jlpt": "N4",
+    "pattern": "[Verb た-form] + ことがある",
+    "meaning": "have (done) before (experience)",
+    "formation": "Verb plain past + ことがある",
+    "notes": "Describes a past experience — something you have done at least once.",
+    "examples": [
+      { "jp": "日本へ 行ったことが あります。", "reading": "にほんへ いったことが あります。", "en": "I have been to Japan before." }
+    ],
+    "tags": ["experience"]
+  },
+  {
+    "id": "grammar-tari-tari",
+    "title": "〜たり〜たりする",
+    "jlpt": "N4",
+    "pattern": "[V1 た] り + [V2 た] りする",
+    "meaning": "do things like A and B (non-exhaustive)",
+    "formation": "Verb past + り … + り + する",
+    "notes": "Lists representative actions among others, not a complete or ordered list.",
+    "examples": [
+      { "jp": "週末は 掃除したり 買い物したりします。", "reading": "しゅうまつは そうじしたり かいものしたりします。", "en": "On weekends I do things like cleaning and shopping." }
+    ],
+    "tags": ["listing"]
+  },
+  {
+    "id": "grammar-koto-ga-dekiru",
+    "title": "〜ことができる",
+    "jlpt": "N4",
+    "pattern": "[Verb dict.] + ことができる",
+    "meaning": "can / be able to …",
+    "formation": "Verb dictionary form + ことができる",
+    "notes": "Expresses ability or possibility. Often interchangeable with the potential form.",
+    "examples": [
+      { "jp": "彼は ピアノを 弾くことが できます。", "reading": "かれは ピアノを ひくことが できます。", "en": "He can play the piano." }
+    ],
+    "tags": ["potential", "ability"]
+  },
+  {
+    "id": "grammar-potential",
+    "title": "Potential form (〜える / 〜られる)",
+    "jlpt": "N4",
+    "pattern": "書ける、食べられる、来られる、できる",
+    "meaning": "can / be able to (verb form)",
+    "formation": "Godan: う→える. Ichidan: 〜る→られる. する→できる, 来る→来られる",
+    "notes": "The potential form makes the object usually take が. e.g. 日本語が 話せる.",
+    "examples": [
+      { "jp": "私は 日本語が 話せます。", "reading": "わたしは にほんごが はなせます。", "en": "I can speak Japanese." }
+    ],
+    "tags": ["potential", "verb"]
+  },
+  {
+    "id": "grammar-to-omou",
+    "title": "〜と思う",
+    "jlpt": "N4",
+    "pattern": "[Plain form] + と思う",
+    "meaning": "I think that …",
+    "formation": "Plain-form clause + と思います",
+    "notes": "Reports the speaker's opinion or guess. The quoted clause is in plain form.",
+    "examples": [
+      { "jp": "明日は 雨が 降ると思います。", "reading": "あしたは あめが ふるとおもいます。", "en": "I think it will rain tomorrow." }
+    ],
+    "tags": ["opinion", "quotation"]
+  },
+  {
+    "id": "grammar-to-iu",
+    "title": "〜と言う / 〜と言っていた",
+    "jlpt": "N4",
+    "pattern": "「…」 + と言う",
+    "meaning": "say that … (quotation)",
+    "formation": "Quoted content + と + 言う/言っていた",
+    "notes": "と marks quoted speech or thought. 〜と言っていた reports what someone said.",
+    "examples": [
+      { "jp": "田中さんは 来ないと言っていました。", "reading": "たなかさんは こないといっていました。", "en": "Tanaka said he wouldn't come." }
+    ],
+    "tags": ["quotation"]
+  },
+  {
+    "id": "grammar-tsumori",
+    "title": "〜つもり",
+    "jlpt": "N4",
+    "pattern": "[Verb dict. / ない] + つもり(だ)",
+    "meaning": "intend / plan to …",
+    "formation": "Verb plain form + つもりです",
+    "notes": "States a personal intention. Negative intention: 〜ないつもり.",
+    "examples": [
+      { "jp": "夏休みに 国へ 帰るつもりです。", "reading": "なつやすみに くにへ かえるつもりです。", "en": "I intend to go back to my country over summer break." }
+    ],
+    "tags": ["intention"]
+  },
+  {
+    "id": "grammar-deshou",
+    "title": "〜でしょう / だろう",
+    "jlpt": "N4",
+    "pattern": "[Plain form] + でしょう / だろう",
+    "meaning": "probably …; …, right?",
+    "formation": "Plain form (drop だ for nouns/na-adj) + でしょう",
+    "notes": "Expresses probability or seeks agreement. だろう is the casual form.",
+    "examples": [
+      { "jp": "明日は 晴れるでしょう。", "reading": "あしたは はれるでしょう。", "en": "It will probably be sunny tomorrow." }
+    ],
+    "tags": ["probability"]
+  },
+  {
+    "id": "grammar-kamoshirenai",
+    "title": "〜かもしれない",
+    "jlpt": "N4",
+    "pattern": "[Plain form] + かもしれない",
+    "meaning": "might / maybe …",
+    "formation": "Plain form (drop だ) + かもしれません",
+    "notes": "Expresses a lower-certainty possibility than でしょう.",
+    "examples": [
+      { "jp": "彼は もう 帰ったかもしれません。", "reading": "かれは もう かえったかもしれません。", "en": "He might have already gone home." }
+    ],
+    "tags": ["possibility"]
+  },
+  {
+    "id": "grammar-tara",
+    "title": "〜たら (conditional)",
+    "jlpt": "N4",
+    "pattern": "[Verb た-form] + ら",
+    "meaning": "if / when …",
+    "formation": "Plain past + ら (adjectives/nouns: 〜かったら / 〜だったら)",
+    "notes": "The most versatile conditional — 'if/when A happens, then B'. Often used for one-time future situations.",
+    "examples": [
+      { "jp": "駅に 着いたら 電話してください。", "reading": "えきに ついたら でんわしてください。", "en": "Please call me when you arrive at the station." }
+    ],
+    "tags": ["conditional"]
+  },
+  {
+    "id": "grammar-ba",
+    "title": "〜ば (conditional)",
+    "jlpt": "N4",
+    "pattern": "行けば / 食べれば / 安ければ",
+    "meaning": "if …",
+    "formation": "Godan う→えば; ichidan 〜る→れば; い-adj 〜い→ければ",
+    "notes": "A conditional focusing on 'if A, (naturally) B'. Common in proverbs and general truths.",
+    "examples": [
+      { "jp": "安ければ 買います。", "reading": "やすければ かいます。", "en": "If it's cheap, I'll buy it." }
+    ],
+    "tags": ["conditional"]
+  },
+  {
+    "id": "grammar-to-conditional",
+    "title": "〜と (natural result)",
+    "jlpt": "N4",
+    "pattern": "[Verb dict.] + と",
+    "meaning": "whenever / if … (inevitable result)",
+    "formation": "Plain non-past + と",
+    "notes": "Expresses that B always/naturally follows A. Cannot be followed by requests or commands.",
+    "examples": [
+      { "jp": "春に なると 桜が 咲きます。", "reading": "はるに なると さくらが さきます。", "en": "When spring comes, the cherry blossoms bloom." }
+    ],
+    "tags": ["conditional"]
+  },
+  {
+    "id": "grammar-nara",
+    "title": "〜なら",
+    "jlpt": "N4",
+    "pattern": "[Noun / plain form] + なら",
+    "meaning": "if it's the case that …; as for …",
+    "formation": "Noun / plain form + なら",
+    "notes": "Introduces a condition based on what the other person said, or gives advice about a topic.",
+    "examples": [
+      { "jp": "日本へ 行くなら、京都が いいですよ。", "reading": "にほんへ いくなら、きょうとが いいですよ。", "en": "If you're going to Japan, Kyoto is good." }
+    ],
+    "tags": ["conditional"]
+  },
+  {
+    "id": "grammar-nagara",
+    "title": "〜ながら",
+    "jlpt": "N4",
+    "pattern": "[Verb stem] + ながら",
+    "meaning": "while doing … (two actions at once)",
+    "formation": "Verb ます-stem + ながら",
+    "notes": "Two simultaneous actions by the same person; the main action is the second clause.",
+    "examples": [
+      { "jp": "音楽を 聞きながら 勉強します。", "reading": "おんがくを ききながら べんきょうします。", "en": "I study while listening to music." }
+    ],
+    "tags": ["simultaneous"]
+  },
+  {
+    "id": "grammar-mae-ato",
+    "title": "〜前に / 〜てから / 〜あとで",
+    "jlpt": "N4",
+    "pattern": "Vる前に / Vてから / Vたあとで",
+    "meaning": "before / after doing …",
+    "formation": "dict.+前に; て-form+から; た-form+あとで",
+    "notes": "Sequencing actions: 前に (before), てから (after and then), あとで (after).",
+    "examples": [
+      { "jp": "寝る前に 歯を 磨きます。", "reading": "ねるまえに はを みがきます。", "en": "I brush my teeth before going to bed." },
+      { "jp": "ご飯を 食べてから 出かけます。", "reading": "ごはんを たべてから でかけます。", "en": "I'll go out after eating." }
+    ],
+    "tags": ["sequence", "time"]
+  },
+  {
+    "id": "grammar-toki",
+    "title": "〜とき",
+    "jlpt": "N4",
+    "pattern": "[Plain form] + とき",
+    "meaning": "when …",
+    "formation": "Plain form / Noun+の / na-adj+な + とき",
+    "notes": "Marks the time or situation of an event. Tense of the とき-clause indicates before/after.",
+    "examples": [
+      { "jp": "子どもの とき、よく 川で 遊びました。", "reading": "こどもの とき、よく かわで あそびました。", "en": "When I was a child, I often played in the river." }
+    ],
+    "tags": ["time"]
+  },
+  {
+    "id": "grammar-node",
+    "title": "〜ので",
+    "jlpt": "N4",
+    "pattern": "[Plain form] + ので",
+    "meaning": "because … (soft/polite reason)",
+    "formation": "Plain form (na-adj/noun + な) + ので",
+    "notes": "States a reason more softly and objectively than から; common in polite requests.",
+    "examples": [
+      { "jp": "頭が 痛いので、早く 帰ります。", "reading": "あたまが いたいので、はやく かえります。", "en": "Because I have a headache, I'll go home early." }
+    ],
+    "tags": ["reason"]
+  },
+  {
+    "id": "grammar-noni",
+    "title": "〜のに",
+    "jlpt": "N4",
+    "pattern": "[Plain form] + のに",
+    "meaning": "even though / although …",
+    "formation": "Plain form (na-adj/noun + な) + のに",
+    "notes": "Expresses an unexpected or contrary result, often with a nuance of surprise or complaint.",
+    "examples": [
+      { "jp": "薬を 飲んだのに、まだ 熱が あります。", "reading": "くすりを のんだのに、まだ ねつが あります。", "en": "Even though I took medicine, I still have a fever." }
+    ],
+    "tags": ["contrast"]
+  },
+  {
+    "id": "grammar-sugiru",
+    "title": "〜すぎる",
+    "jlpt": "N4",
+    "pattern": "[Verb stem / Adj stem] + すぎる",
+    "meaning": "too much / excessively …",
+    "formation": "Verb ます-stem / adj stem (drop い/な) + すぎる",
+    "notes": "Indicates something is done, or a quality is, to an excessive degree.",
+    "examples": [
+      { "jp": "ゆうべ 食べすぎました。", "reading": "ゆうべ たべすぎました。", "en": "I ate too much last night." }
+    ],
+    "tags": ["degree"]
+  },
+  {
+    "id": "grammar-yasui-nikui",
+    "title": "〜やすい / 〜にくい",
+    "jlpt": "N4",
+    "pattern": "[Verb stem] + やすい / にくい",
+    "meaning": "easy to … / hard to …",
+    "formation": "Verb ます-stem + やすい・にくい (conjugate like い-adj)",
+    "notes": "Describes how easy or difficult an action is to perform.",
+    "examples": [
+      { "jp": "この ペンは 書きやすいです。", "reading": "この ペンは かきやすいです。", "en": "This pen is easy to write with." }
+    ],
+    "tags": ["degree"]
+  },
+  {
+    "id": "grammar-sou-desu-appearance",
+    "title": "〜そうだ (looks like / hearsay)",
+    "jlpt": "N4",
+    "pattern": "stem+そう (appearance) / plain+そう (hearsay)",
+    "meaning": "looks like … ; I hear that …",
+    "formation": "Appearance: verb stem / adj stem + そう. Hearsay: plain form + そうだ",
+    "notes": "Attached to a stem = it looks/seems (based on appearance). Attached to a plain form = reported information.",
+    "examples": [
+      { "jp": "この ケーキは おいしそうです。", "reading": "この ケーキは おいしそうです。", "en": "This cake looks delicious." },
+      { "jp": "天気予報に よると 明日は 雨だそうです。", "reading": "てんきよほうに よると あしたは あめだそうです。", "en": "According to the forecast, I hear it'll rain tomorrow." }
+    ],
+    "tags": ["appearance", "hearsay"]
+  },
+  {
+    "id": "grammar-ageru-morau-kureru",
+    "title": "あげる / くれる / もらう",
+    "jlpt": "N4",
+    "pattern": "AはBに〜をあげる / くれる / もらう",
+    "meaning": "giving and receiving",
+    "formation": "あげる (I→other), くれる (other→me), もらう (receive)",
+    "notes": "Direction matters: くれる is used when the receiver is the speaker's side. Also used with て-form for favors (〜てくれる).",
+    "examples": [
+      { "jp": "友だちが 私に 本を くれました。", "reading": "ともだちが わたしに ほんを くれました。", "en": "A friend gave me a book." }
+    ],
+    "tags": ["giving-receiving"]
+  },
+  {
+    "id": "grammar-te-oku",
+    "title": "〜ておく",
+    "jlpt": "N4",
+    "pattern": "[Verb て-form] + おく",
+    "meaning": "do … in advance / leave something done",
+    "formation": "Verb て-form + おく (casual 〜とく)",
+    "notes": "Do something in preparation, or leave a state as-is.",
+    "examples": [
+      { "jp": "旅行の前に ホテルを 予約しておきます。", "reading": "りょこうのまえに ホテルを よやくしておきます。", "en": "I'll book the hotel in advance before the trip." }
+    ],
+    "tags": ["preparation", "te-form"]
+  },
+  {
+    "id": "grammar-te-shimau",
+    "title": "〜てしまう",
+    "jlpt": "N4",
+    "pattern": "[Verb て-form] + しまう",
+    "meaning": "do completely / end up …(regret)",
+    "formation": "Verb て-form + しまう (casual 〜ちゃう)",
+    "notes": "Indicates completion, or that something happened unintentionally / regrettably.",
+    "examples": [
+      { "jp": "宿題を 忘れてしまいました。", "reading": "しゅくだいを わすれてしまいました。", "en": "I ended up forgetting my homework." }
+    ],
+    "tags": ["completion", "regret", "te-form"]
+  },
+  {
+    "id": "grammar-te-miru",
+    "title": "〜てみる",
+    "jlpt": "N4",
+    "pattern": "[Verb て-form] + みる",
+    "meaning": "try doing … (to see what happens)",
+    "formation": "Verb て-form + みる",
+    "notes": "Attempt an action to find out the result.",
+    "examples": [
+      { "jp": "新しい レストランに 行ってみます。", "reading": "あたらしい レストランに いってみます。", "en": "I'll try going to the new restaurant." }
+    ],
+    "tags": ["attempt", "te-form"]
+  },
+  {
+    "id": "grammar-passive",
+    "title": "Passive (〜られる)",
+    "jlpt": "N4",
+    "pattern": "[Verb passive] — 見られる、言われる",
+    "meaning": "to be …-ed (passive voice)",
+    "formation": "Godan: う→あれる; ichidan: 〜る→られる; する→される, 来る→来られる",
+    "notes": "The agent is marked with に. Also used for the 'suffering passive' to show being adversely affected.",
+    "examples": [
+      { "jp": "先生に 名前を 呼ばれました。", "reading": "せんせいに なまえを よばれました。", "en": "I was called on by the teacher." }
+    ],
+    "tags": ["passive", "verb"]
+  },
+  {
+    "id": "grammar-causative",
+    "title": "Causative (〜させる)",
+    "jlpt": "N4",
+    "pattern": "[Verb causative] — 行かせる、食べさせる",
+    "meaning": "make / let someone do …",
+    "formation": "Godan: う→あせる; ichidan: 〜る→させる; する→させる, 来る→来させる",
+    "notes": "Expresses making or allowing someone to do something. The causee is marked with を or に.",
+    "examples": [
+      { "jp": "母は 弟に 部屋を 掃除させました。", "reading": "ははは おとうとに へやを そうじさせました。", "en": "Mom made my little brother clean the room." }
+    ],
+    "tags": ["causative", "verb"]
+  },
+  {
+    "id": "grammar-volitional-plain",
+    "title": "Volitional plain (〜よう)",
+    "jlpt": "N4",
+    "pattern": "行こう / 食べよう / しよう",
+    "meaning": "let's … (casual); I think I'll …",
+    "formation": "Godan: う→おう; ichidan: 〜る→よう; する→しよう, 来る→来よう",
+    "notes": "Casual equivalent of ましょう. With と思う (〜ようと思う) it expresses intention.",
+    "examples": [
+      { "jp": "そろそろ 帰ろう。", "reading": "そろそろ かえろう。", "en": "Let's head home soon. (casual)" }
+    ],
+    "tags": ["volitional", "verb"]
+  }
+]

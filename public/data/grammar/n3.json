@@ -1,0 +1,331 @@
+[
+  {
+    "id": "grammar-you-ni-naru",
+    "title": "〜ようになる",
+    "jlpt": "N3",
+    "pattern": "[Verb dict./potential] + ようになる",
+    "meaning": "come to (do) …; reach the point where …",
+    "formation": "Verb dictionary/potential form + ようになる",
+    "notes": "Expresses a gradual change to a new state or ability. Negative: 〜なくなる.",
+    "examples": [
+      { "jp": "毎日 練習して、泳げるようになりました。", "reading": "まいにち れんしゅうして、およげるようになりました。", "en": "I practiced every day and came to be able to swim." }
+    ],
+    "tags": ["change"]
+  },
+  {
+    "id": "grammar-you-ni-suru",
+    "title": "〜ようにする",
+    "jlpt": "N3",
+    "pattern": "[Verb dict./ない] + ようにする",
+    "meaning": "make an effort to …; try to (habitually)",
+    "formation": "Verb dictionary/ない form + ようにする",
+    "notes": "Expresses making a conscious, ongoing effort. 〜ようにしている = 'I make a point of …'.",
+    "examples": [
+      { "jp": "毎日 野菜を 食べるようにしています。", "reading": "まいにち やさいを たべるようにしています。", "en": "I make an effort to eat vegetables every day." }
+    ],
+    "tags": ["effort"]
+  },
+  {
+    "id": "grammar-you-ni-purpose",
+    "title": "〜ように",
+    "jlpt": "N3",
+    "pattern": "[Verb potential/ない] + ように、…",
+    "meaning": "so that / in order to (non-volitional)",
+    "formation": "Potential / ない / spontaneous verb + ように",
+    "notes": "States a purpose with a verb the subject doesn't fully control (potential, negative). Contrast ために (volitional).",
+    "examples": [
+      { "jp": "よく 見えるように、前に 座りました。", "reading": "よく みえるように、まえに すわりました。", "en": "I sat at the front so that I could see well." }
+    ],
+    "tags": ["purpose"]
+  },
+  {
+    "id": "grammar-tame-ni",
+    "title": "〜ために",
+    "jlpt": "N3",
+    "pattern": "[Verb dict. / Noun+の] + ために",
+    "meaning": "in order to …; for the sake of …",
+    "formation": "Verb dictionary form / Noun + の + ために",
+    "notes": "States a purpose with a volitional action, or a beneficiary. Also expresses cause (〜たために = because of).",
+    "examples": [
+      { "jp": "車を 買うために お金を 貯めています。", "reading": "くるまを かうために おかねを ためています。", "en": "I'm saving money in order to buy a car." }
+    ],
+    "tags": ["purpose"]
+  },
+  {
+    "id": "grammar-hazu",
+    "title": "〜はずだ",
+    "jlpt": "N3",
+    "pattern": "[Plain form] + はずだ",
+    "meaning": "should be …; be supposed to (expectation)",
+    "formation": "Plain form (na-adj+な, noun+の) + はずだ",
+    "notes": "Expresses a logical expectation based on evidence. 〜はずがない = 'there's no way …'.",
+    "examples": [
+      { "jp": "彼は 今日 来るはずです。", "reading": "かれは きょう くるはずです。", "en": "He is supposed to come today." }
+    ],
+    "tags": ["expectation"]
+  },
+  {
+    "id": "grammar-beki",
+    "title": "〜べきだ",
+    "jlpt": "N3",
+    "pattern": "[Verb dict.] + べきだ",
+    "meaning": "should / ought to (strong advice)",
+    "formation": "Verb dictionary form + べきだ (する→すべき also OK)",
+    "notes": "States what is the right thing to do. Stronger and more moral than 〜方がいい.",
+    "examples": [
+      { "jp": "約束は 守るべきです。", "reading": "やくそくは まもるべきです。", "en": "You should keep your promises." }
+    ],
+    "tags": ["advice"]
+  },
+  {
+    "id": "grammar-wake",
+    "title": "〜わけだ",
+    "jlpt": "N3",
+    "pattern": "[Plain form] + わけだ",
+    "meaning": "that means …; no wonder …",
+    "formation": "Plain form + わけだ",
+    "notes": "Draws a logical conclusion from what was just said. 〜わけではない = 'it's not that …'.",
+    "examples": [
+      { "jp": "10年 住んでいるから、日本語が 上手なわけです。", "reading": "じゅうねん すんでいるから、にほんごが じょうずなわけです。", "en": "He's lived here 10 years, so no wonder his Japanese is good." }
+    ],
+    "tags": ["conclusion"]
+  },
+  {
+    "id": "grammar-tokoro",
+    "title": "〜ところだ",
+    "jlpt": "N3",
+    "pattern": "dict.+ところ / ている+ところ / た+ところ",
+    "meaning": "about to / in the middle of / just finished",
+    "formation": "dict.+ところ (about to); 〜ているところ (in the middle); 〜たところ (just did)",
+    "notes": "Pinpoints a stage of an action relative to now, depending on the verb form before ところ.",
+    "examples": [
+      { "jp": "今 出かけるところです。", "reading": "いま でかけるところです。", "en": "I'm just about to go out." },
+      { "jp": "ちょうど 食べ終わったところです。", "reading": "ちょうど たべおわったところです。", "en": "I've just finished eating." }
+    ],
+    "tags": ["aspect", "time"]
+  },
+  {
+    "id": "grammar-ta-bakari",
+    "title": "〜たばかり",
+    "jlpt": "N3",
+    "pattern": "[Verb た-form] + ばかり",
+    "meaning": "just (did) … (only a short time ago)",
+    "formation": "Verb plain past + ばかり",
+    "notes": "Emphasises that little time has passed since the action, subjectively. Contrast 〜たところ (objective timing).",
+    "examples": [
+      { "jp": "この 会社に 入ったばかりです。", "reading": "この かいしゃに はいったばかりです。", "en": "I just joined this company." }
+    ],
+    "tags": ["time"]
+  },
+  {
+    "id": "grammar-aida-ni",
+    "title": "〜間に",
+    "jlpt": "N3",
+    "pattern": "[Verb ている / Noun+の] + 間に",
+    "meaning": "while … / during the time that …",
+    "formation": "Verb ている / Noun + の + 間に",
+    "notes": "Something happens within a period. 間に (に) = happens at a point during; 間 = continues throughout.",
+    "examples": [
+      { "jp": "母が 出かけている間に 掃除しました。", "reading": "ははが でかけているあいだに そうじしました。", "en": "I cleaned while my mother was out." }
+    ],
+    "tags": ["time"]
+  },
+  {
+    "id": "grammar-uchi-ni",
+    "title": "〜うちに",
+    "jlpt": "N3",
+    "pattern": "[Verb dict./ない/ている] + うちに",
+    "meaning": "while / before (a state changes)",
+    "formation": "Verb dict./ない/ている, adj, Noun+の + うちに",
+    "notes": "Do something while conditions still allow. 〜ないうちに = 'before … happens'.",
+    "examples": [
+      { "jp": "温かいうちに 食べてください。", "reading": "あたたかいうちに たべてください。", "en": "Please eat it while it's warm." }
+    ],
+    "tags": ["time"]
+  },
+  {
+    "id": "grammar-mama",
+    "title": "〜まま",
+    "jlpt": "N3",
+    "pattern": "[Verb た / ない / Noun+の / adj] + まま",
+    "meaning": "as it is; leaving (a state) unchanged",
+    "formation": "Verb た/ない form, Noun+の, adjective + まま",
+    "notes": "Describes an unchanged state while another action occurs.",
+    "examples": [
+      { "jp": "テレビを つけたまま 寝てしまいました。", "reading": "テレビを つけたまま ねてしまいました。", "en": "I fell asleep with the TV still on." }
+    ],
+    "tags": ["state"]
+  },
+  {
+    "id": "grammar-okage-sei",
+    "title": "〜おかげで / 〜せいで",
+    "jlpt": "N3",
+    "pattern": "[Plain form] + おかげで / せいで",
+    "meaning": "thanks to … / because of … (blame)",
+    "formation": "Plain form (noun+の, na-adj+な) + おかげで / せいで",
+    "notes": "おかげで credits a positive result; せいで blames a negative one.",
+    "examples": [
+      { "jp": "先生の おかげで 合格できました。", "reading": "せんせいの おかげで ごうかくできました。", "en": "Thanks to my teacher, I was able to pass." },
+      { "jp": "雨の せいで 試合が 中止に なりました。", "reading": "あめの せいで しあいが ちゅうしに なりました。", "en": "Because of the rain, the match was cancelled." }
+    ],
+    "tags": ["cause"]
+  },
+  {
+    "id": "grammar-ni-yotte",
+    "title": "〜によって",
+    "jlpt": "N3",
+    "pattern": "[Noun] + によって",
+    "meaning": "depending on / by means of / by (agent)",
+    "formation": "Noun + によって / により",
+    "notes": "Multiple uses: variation ('depending on'), means, and the agent in a passive sentence.",
+    "examples": [
+      { "jp": "国に よって 習慣が 違います。", "reading": "くにに よって しゅうかんが ちがいます。", "en": "Customs differ depending on the country." }
+    ],
+    "tags": ["means", "variation"]
+  },
+  {
+    "id": "grammar-ni-tsuite",
+    "title": "〜について",
+    "jlpt": "N3",
+    "pattern": "[Noun] + について",
+    "meaning": "about / concerning …",
+    "formation": "Noun + について",
+    "notes": "Marks the topic being discussed, studied, or written about.",
+    "examples": [
+      { "jp": "日本の 文化について 発表します。", "reading": "にほんの ぶんかについて はっぴょうします。", "en": "I'll give a presentation about Japanese culture." }
+    ],
+    "tags": ["topic"]
+  },
+  {
+    "id": "grammar-toshite",
+    "title": "〜として",
+    "jlpt": "N3",
+    "pattern": "[Noun] + として",
+    "meaning": "as / in the capacity of …",
+    "formation": "Noun + として",
+    "notes": "States a role, status, or function.",
+    "examples": [
+      { "jp": "彼は 医者として 働いています。", "reading": "かれは いしゃとして はたらいています。", "en": "He works as a doctor." }
+    ],
+    "tags": ["role"]
+  },
+  {
+    "id": "grammar-ni-taishite",
+    "title": "〜に対して",
+    "jlpt": "N3",
+    "pattern": "[Noun] + に対して",
+    "meaning": "toward / with respect to / in contrast to",
+    "formation": "Noun + に対して",
+    "notes": "Marks the target of an attitude/action, or contrasts two things.",
+    "examples": [
+      { "jp": "お客様に対して ていねいに 話します。", "reading": "おきゃくさまにたいして ていねいに はなします。", "en": "I speak politely toward customers." }
+    ],
+    "tags": ["target", "contrast"]
+  },
+  {
+    "id": "grammar-rashii",
+    "title": "〜らしい",
+    "jlpt": "N3",
+    "pattern": "[Plain form / Noun] + らしい",
+    "meaning": "seems / apparently …; typical of …",
+    "formation": "Plain form / Noun + らしい",
+    "notes": "Reports information from an external source, or (after a noun) means 'typical/befitting'.",
+    "examples": [
+      { "jp": "あの 店は 高いらしいです。", "reading": "あの みせは たかいらしいです。", "en": "That shop is apparently expensive." },
+      { "jp": "今日は 春らしい 天気です。", "reading": "きょうは はるらしい てんきです。", "en": "Today has weather typical of spring." }
+    ],
+    "tags": ["hearsay", "typical"]
+  },
+  {
+    "id": "grammar-mitai",
+    "title": "〜みたい",
+    "jlpt": "N3",
+    "pattern": "[Plain form / Noun] + みたい",
+    "meaning": "like / seems like … (casual)",
+    "formation": "Plain form / Noun + みたい (だ/な/に)",
+    "notes": "Casual equivalent of よう. Expresses resemblance ('like') or conjecture ('seems').",
+    "examples": [
+      { "jp": "彼は 疲れているみたいです。", "reading": "かれは つかれているみたいです。", "en": "He seems tired." }
+    ],
+    "tags": ["conjecture", "resemblance"]
+  },
+  {
+    "id": "grammar-garu",
+    "title": "〜がる / 〜がっている",
+    "jlpt": "N3",
+    "pattern": "[Adj stem] + がる",
+    "meaning": "show signs of (a third person's feeling)",
+    "formation": "Feeling adjective stem (ほしい, 〜たい, 怖い…) + がる",
+    "notes": "Used to describe someone else's emotions/desires, which you can only observe.",
+    "examples": [
+      { "jp": "子どもが 新しい おもちゃを ほしがっています。", "reading": "こどもが あたらしい おもちゃを ほしがっています。", "en": "The child wants a new toy." }
+    ],
+    "tags": ["emotion"]
+  },
+  {
+    "id": "grammar-shika-nai",
+    "title": "〜しか〜ない",
+    "jlpt": "N3",
+    "pattern": "[Noun] + しか + [negative]",
+    "meaning": "only / nothing but …",
+    "formation": "Noun (+ particle) + しか … + negative verb",
+    "notes": "Always paired with a negative verb; more emphatic and limiting than だけ.",
+    "examples": [
+      { "jp": "財布に 100円しか ありません。", "reading": "さいふに ひゃくえんしか ありません。", "en": "I only have 100 yen in my wallet." }
+    ],
+    "tags": ["limitation"]
+  },
+  {
+    "id": "grammar-dake-de-naku",
+    "title": "〜だけでなく",
+    "jlpt": "N3",
+    "pattern": "[Noun / plain] + だけでなく … も",
+    "meaning": "not only … but also …",
+    "formation": "Noun/plain form + だけでなく … (も)",
+    "notes": "Adds a second, often larger, item. Frequently paired with も in the second clause.",
+    "examples": [
+      { "jp": "彼女は 英語だけでなく、中国語も 話せます。", "reading": "かのじょは えいごだけでなく、ちゅうごくごも はなせます。", "en": "She can speak not only English but also Chinese." }
+    ],
+    "tags": ["addition"]
+  },
+  {
+    "id": "grammar-causative-passive",
+    "title": "Causative-passive (〜させられる)",
+    "jlpt": "N3",
+    "pattern": "行かせられる / 待たされる / 食べさせられる",
+    "meaning": "be made to do … (against one's will)",
+    "formation": "Causative + passive: 〜(さ)せられる (godan often contracts to 〜される)",
+    "notes": "Expresses being forced to do something, usually reluctantly.",
+    "examples": [
+      { "jp": "パーティーで 歌わされました。", "reading": "パーティーで うたわされました。", "en": "I was made to sing at the party." }
+    ],
+    "tags": ["causative", "passive"]
+  },
+  {
+    "id": "grammar-koto-ni-suru-naru",
+    "title": "〜ことにする / 〜ことになる",
+    "jlpt": "N3",
+    "pattern": "[Verb dict./ない] + ことにする / ことになる",
+    "meaning": "decide to … / it's been decided that …",
+    "formation": "Verb plain form + ことにする (own decision) / ことになる (external decision)",
+    "notes": "ことにする = the speaker decides; ことになる = it's been arranged/decided by circumstances or others.",
+    "examples": [
+      { "jp": "来月 引っ越すことに しました。", "reading": "らいげつ ひっこすことに しました。", "en": "I've decided to move next month." },
+      { "jp": "会議は 金曜日に なることに なりました。", "reading": "かいぎは きんようびに なることに なりました。", "en": "It's been decided the meeting will be on Friday." }
+    ],
+    "tags": ["decision"]
+  },
+  {
+    "id": "grammar-te-hoshii",
+    "title": "〜てほしい",
+    "jlpt": "N3",
+    "pattern": "[Verb て-form] + ほしい",
+    "meaning": "want someone (else) to do …",
+    "formation": "Verb て-form + ほしい (negative: 〜ないでほしい)",
+    "notes": "Expresses a wish for another person to do something. The person is marked with に.",
+    "examples": [
+      { "jp": "もっと 早く 来てほしかったです。", "reading": "もっと はやく きてほしかったです。", "en": "I wanted you to come earlier." }
+    ],
+    "tags": ["desire"]
+  }
+]

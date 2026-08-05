@@ -6,15 +6,16 @@ import path from 'node:path'
 import { collect, decodeXml, first, gunzipText, VENDOR, writeJson } from './lib.mjs'
 
 const JLPT_LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1']
-const TARGET = 8000
-// Cumulative rank cutoffs → unofficial level estimate.
+// Keep every "common" JMdict entry (news1/ichi1/spec1/gai1). Cumulative rank
+// cutoffs map frequency → unofficial level estimate (a widening pyramid).
 const LEVEL_CUTOFFS = [
-  ['N5', 800],
-  ['N4', 2300],
-  ['N3', 4800],
-  ['N2', 7000],
+  ['N5', 1000],
+  ['N4', 3000],
+  ['N3', 6500],
+  ['N2', 12000],
   ['N1', Infinity],
 ]
+const MAX_EXAMPLES = 3
 
 // Map common JMdict part-of-speech entity codes to readable labels.
 const POS = {
@@ -88,10 +89,10 @@ for (const block of entries) {
   })
 }
 
-// Rank by news-frequency band, then ichiman-common flag; keep the top TARGET.
+// Rank by news-frequency band, then ichiman-common flag; keep all common words.
 candidates.sort((a, b) => a.rank - b.rank || a.hasIchi - b.hasIchi)
-const kept = candidates.slice(0, TARGET)
-console.log(`JMdict: ${entries.length} entries → ${candidates.length} common → ${kept.length} kept`)
+const kept = candidates
+console.log(`JMdict: ${entries.length} entries → ${kept.length} common kept`)
 
 // ---- Tanaka Corpus examples, indexed by headword (B-line base tokens) ----
 console.log('Parsing Tanaka examples…')
@@ -118,7 +119,7 @@ for (let i = 0; i < lines.length - 1; i++) {
     if (!termSet.has(head) || seen.has(head)) continue
     seen.add(head)
     const arr = examplesByTerm.get(head) ?? []
-    if (arr.length < 2) {
+    if (arr.length < MAX_EXAMPLES) {
       arr.push(sourceId ? { jp, en, sourceId } : { jp, en })
       examplesByTerm.set(head, arr)
     }

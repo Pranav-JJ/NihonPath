@@ -1,0 +1,262 @@
+[
+  {
+    "id": "grammar-narade-wa",
+    "title": "〜ならでは",
+    "jlpt": "N1",
+    "pattern": "[Noun] + ならでは(の)",
+    "meaning": "unique to …; only … can/does",
+    "formation": "Noun + ならでは(の + noun)",
+    "notes": "Praises something as being possible or special only because of the noun.",
+    "examples": [
+      { "jp": "これは この 店ならではの 味だ。", "reading": "これは この みせならではの あじだ。", "en": "This is a flavor unique to this shop." }
+    ],
+    "tags": ["uniqueness"]
+  },
+  {
+    "id": "grammar-wo-oite",
+    "title": "〜をおいて(…ない)",
+    "jlpt": "N1",
+    "pattern": "[Noun] + をおいて + [negative]",
+    "meaning": "no one/nothing but …; other than …",
+    "formation": "Noun + をおいて … + negative",
+    "notes": "Emphasises that the noun is the only viable choice.",
+    "examples": [
+      { "jp": "彼を おいて 適任者は いない。", "reading": "かれを おいて てきにんしゃは いない。", "en": "There's no one but him suited for the job." }
+    ],
+    "tags": ["exclusivity"]
+  },
+  {
+    "id": "grammar-ya-inaya",
+    "title": "〜や否や / 〜が早いか",
+    "jlpt": "N1",
+    "pattern": "[Verb dict.] + や否や / が早いか",
+    "meaning": "as soon as …; no sooner … than …",
+    "formation": "Verb dictionary form + や否や / が早いか",
+    "notes": "Two events occur almost simultaneously; literary. Similar to 〜たとたん but more formal.",
+    "examples": [
+      { "jp": "ベルが 鳴るや否や、生徒たちは 教室を 出た。", "reading": "ベルが なるやいなや、せいとたちは きょうしつを でた。", "en": "The moment the bell rang, the students left the classroom." }
+    ],
+    "tags": ["time", "literary"]
+  },
+  {
+    "id": "grammar-sobakara",
+    "title": "〜そばから",
+    "jlpt": "N1",
+    "pattern": "[Verb dict./た] + そばから",
+    "meaning": "as soon as … (only for it to happen again)",
+    "formation": "Verb dict./た form + そばから",
+    "notes": "A repeated, often frustrating pattern: no sooner is A done than the undoing occurs.",
+    "examples": [
+      { "jp": "習ったそばから 忘れてしまう。", "reading": "ならったそばから わすれてしまう。", "en": "No sooner do I learn it than I forget it." }
+    ],
+    "tags": ["time", "repetition"]
+  },
+  {
+    "id": "grammar-tekara-toiumono",
+    "title": "〜てからというもの",
+    "jlpt": "N1",
+    "pattern": "[Verb て-form] + からというもの",
+    "meaning": "ever since … (a lasting change)",
+    "formation": "Verb て-form + からというもの",
+    "notes": "Since a turning-point event, a continuing state or change has held.",
+    "examples": [
+      { "jp": "子どもが 生まれてからというもの、生活が 変わった。", "reading": "こどもが うまれてからというもの、せいかつが かわった。", "en": "Ever since my child was born, my life has changed." }
+    ],
+    "tags": ["time", "change"]
+  },
+  {
+    "id": "grammar-beku",
+    "title": "〜べく",
+    "jlpt": "N1",
+    "pattern": "[Verb dict.] + べく",
+    "meaning": "in order to … (formal, written)",
+    "formation": "Verb dictionary form + べく (する→すべく)",
+    "notes": "Literary equivalent of ために for purpose. Followed by a deliberate action.",
+    "examples": [
+      { "jp": "真実を 明らかにすべく 調査を 続けた。", "reading": "しんじつを あきらかにすべく ちょうさを つづけた。", "en": "They continued the investigation in order to reveal the truth." }
+    ],
+    "tags": ["purpose", "formal"]
+  },
+  {
+    "id": "grammar-wo-yoginaku",
+    "title": "〜を余儀なくされる",
+    "jlpt": "N1",
+    "pattern": "[Noun] + を余儀なくされる",
+    "meaning": "be forced/compelled to …",
+    "formation": "Noun + を余儀なくされる",
+    "notes": "Circumstances leave no choice but the (usually unwelcome) noun-action. Formal.",
+    "examples": [
+      { "jp": "けがで 引退を 余儀なくされた。", "reading": "けがで いんたいを よぎなくされた。", "en": "An injury forced him into retirement." }
+    ],
+    "tags": ["inevitability", "formal"]
+  },
+  {
+    "id": "grammar-zu-niwa-irarenai",
+    "title": "〜ずにはいられない",
+    "jlpt": "N1",
+    "pattern": "[Verb ない-stem] + ずにはいられない",
+    "meaning": "can't help but …; can't resist …",
+    "formation": "Drop 〜ない → ずにはいられない (する→せずにはいられない)",
+    "notes": "An urge or emotion is so strong the action is involuntary.",
+    "examples": [
+      { "jp": "あの 映画を 見ると 泣かずには いられない。", "reading": "あの えいがを みると なかずには いられない。", "en": "I can't help crying when I watch that film." }
+    ],
+    "tags": ["compulsion"]
+  },
+  {
+    "id": "grammar-te-yamanai",
+    "title": "〜てやまない",
+    "jlpt": "N1",
+    "pattern": "[Verb て-form] + やまない",
+    "meaning": "sincerely / can't stop (feeling) …",
+    "formation": "Emotion verb て-form + やまない",
+    "notes": "Expresses a strong, enduring emotion (hope, love, respect). Formal/written.",
+    "examples": [
+      { "jp": "皆様の ご成功を 願ってやみません。", "reading": "みなさまの ごせいこうを ねがってやみません。", "en": "I sincerely wish you all every success." }
+    ],
+    "tags": ["emotion", "formal"]
+  },
+  {
+    "id": "grammar-ni-taenai",
+    "title": "〜に堪えない",
+    "jlpt": "N1",
+    "pattern": "[Verb dict. / Noun] + に堪えない",
+    "meaning": "cannot bear to …; not worth …",
+    "formation": "Verb dict. / Noun + に堪えない",
+    "notes": "Too unpleasant to endure (見るに堪えない), or (with emotion nouns) overwhelmingly felt.",
+    "examples": [
+      { "jp": "その 記事は 読むに 堪えない。", "reading": "その きじは よむに たえない。", "en": "That article is unbearable to read." }
+    ],
+    "tags": ["endurance", "formal"]
+  },
+  {
+    "id": "grammar-kirai-ga-aru",
+    "title": "〜きらいがある",
+    "jlpt": "N1",
+    "pattern": "[Verb dict./ない / Noun+の] + きらいがある",
+    "meaning": "tend to … (an undesirable tendency)",
+    "formation": "Verb dict./ない, Noun + の + きらいがある",
+    "notes": "Points out a negative disposition or tendency.",
+    "examples": [
+      { "jp": "彼は 物事を 悲観的に 考えるきらいが ある。", "reading": "かれは ものごとを ひかんてきに かんがえるきらいが ある。", "en": "He tends to think about things pessimistically." }
+    ],
+    "tags": ["tendency"]
+  },
+  {
+    "id": "grammar-mamire",
+    "title": "〜まみれ",
+    "jlpt": "N1",
+    "pattern": "[Noun] + まみれ",
+    "meaning": "covered/smeared all over with …",
+    "formation": "Noun (dirt, liquid…) + まみれ",
+    "notes": "Physically covered in an unpleasant substance (泥, 汗, 血). Also 借金まみれ figuratively.",
+    "examples": [
+      { "jp": "子どもは 泥まみれに なって 遊んでいた。", "reading": "こどもは どろまみれに なって あそんでいた。", "en": "The kids were playing, covered in mud." }
+    ],
+    "tags": ["state"]
+  },
+  {
+    "id": "grammar-zukume",
+    "title": "〜ずくめ",
+    "jlpt": "N1",
+    "pattern": "[Noun] + ずくめ",
+    "meaning": "entirely …; nothing but …",
+    "formation": "Noun + ずくめ",
+    "notes": "Everything is that one thing (いいことずくめ = all good things; 黒ずくめ = dressed all in black).",
+    "examples": [
+      { "jp": "今年は いいことずくめの 一年だった。", "reading": "ことしは いいことずくめの いちねんだった。", "en": "This year was a year full of nothing but good things." }
+    ],
+    "tags": ["state"]
+  },
+  {
+    "id": "grammar-kiwamarinai",
+    "title": "〜極まりない",
+    "jlpt": "N1",
+    "pattern": "[na-adjective] + 極まりない",
+    "meaning": "extremely …; utterly … (negative)",
+    "formation": "na-adjective (stem) + 極まりない / 極まる",
+    "notes": "Emphatic, usually for undesirable qualities. Formal/written.",
+    "examples": [
+      { "jp": "彼の 態度は 失礼極まりない。", "reading": "かれの たいどは しつれいきわまりない。", "en": "His attitude is extremely rude." }
+    ],
+    "tags": ["degree", "formal"]
+  },
+  {
+    "id": "grammar-sura",
+    "title": "〜すら",
+    "jlpt": "N1",
+    "pattern": "[Noun] + すら",
+    "meaning": "even …",
+    "formation": "Noun (+ particle) + すら",
+    "notes": "Cites an extreme example ('even X'). More formal than さえ.",
+    "examples": [
+      { "jp": "疲れて、立つことすら できなかった。", "reading": "つかれて、たつことすら できなかった。", "en": "I was so tired I couldn't even stand." }
+    ],
+    "tags": ["emphasis"]
+  },
+  {
+    "id": "grammar-wo-monotomosezu",
+    "title": "〜をものともせず(に)",
+    "jlpt": "N1",
+    "pattern": "[Noun] + をものともせず(に)",
+    "meaning": "undaunted by …; in defiance of …",
+    "formation": "Noun + をものともせず(に)",
+    "notes": "Overcomes a hardship without being deterred by it. Admiring tone.",
+    "examples": [
+      { "jp": "彼は 大けがを ものともせず、試合に 出た。", "reading": "かれは おおけがを ものともせず、しあいに でた。", "en": "Undaunted by a serious injury, he played in the match." }
+    ],
+    "tags": ["defiance"]
+  },
+  {
+    "id": "grammar-wo-yoso-ni",
+    "title": "〜をよそに",
+    "jlpt": "N1",
+    "pattern": "[Noun] + をよそに",
+    "meaning": "ignoring …; despite …",
+    "formation": "Noun + をよそに",
+    "notes": "Acts without regard for something one would normally consider (others' worry, opposition).",
+    "examples": [
+      { "jp": "親の 心配を よそに、彼は 旅に 出た。", "reading": "おやの しんぱいを よそに、かれは たびに でた。", "en": "Ignoring his parents' worry, he set off on a journey." }
+    ],
+    "tags": ["disregard"]
+  },
+  {
+    "id": "grammar-to-iedomo",
+    "title": "〜といえども",
+    "jlpt": "N1",
+    "pattern": "[Noun / plain form] + といえども",
+    "meaning": "even though …; even (if) …",
+    "formation": "Noun / plain form + といえども",
+    "notes": "Concessive: 'even X, which you'd expect to be an exception, is not'. Formal.",
+    "examples": [
+      { "jp": "専門家といえども 間違えることは ある。", "reading": "せんもんかといえども まちがえることは ある。", "en": "Even experts make mistakes." }
+    ],
+    "tags": ["concession", "formal"]
+  },
+  {
+    "id": "grammar-tokorode",
+    "title": "〜たところで",
+    "jlpt": "N1",
+    "pattern": "[Verb た-form] + ところで",
+    "meaning": "even if … (it won't help)",
+    "formation": "Verb plain past + ところで",
+    "notes": "Even if the action is done, the result will be futile or negative. Followed by a negative outcome.",
+    "examples": [
+      { "jp": "今から 急いだところで 間に合わない。", "reading": "いまから いそいだところで まにあわない。", "en": "Even if I hurry now, I won't make it." }
+    ],
+    "tags": ["concession", "futility"]
+  },
+  {
+    "id": "grammar-nimo-kakawarazu",
+    "title": "〜にもかかわらず",
+    "jlpt": "N1",
+    "pattern": "[Plain form / Noun] + にもかかわらず",
+    "meaning": "in spite of …; despite …",
+    "formation": "Plain form / Noun + にもかかわらず",
+    "notes": "A result occurs contrary to what the first clause would lead you to expect. Formal.",
+    "examples": [
+      { "jp": "悪天候にも かかわらず、試合は 行われた。", "reading": "あくてんこうにも かかわらず、しあいは おこなわれた。", "en": "Despite the bad weather, the match was held." }
+    ],
+    "tags": ["concession", "formal"]
+  }
+]

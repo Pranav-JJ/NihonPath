@@ -1,0 +1,314 @@
+[
+  {
+    "id": "grammar-ba-hodo",
+    "title": "〜ば〜ほど",
+    "jlpt": "N2",
+    "pattern": "[Verb ば-form] + [dict.] + ほど",
+    "meaning": "the more … the more …",
+    "formation": "Verb ば-form + same verb dict. + ほど (い-adj: 〜ければ〜いほど)",
+    "notes": "Shows that as one thing increases, another changes proportionally.",
+    "examples": [
+      { "jp": "練習すればするほど 上手に なります。", "reading": "れんしゅうすればするほど じょうずに なります。", "en": "The more you practice, the better you get." }
+    ],
+    "tags": ["degree"]
+  },
+  {
+    "id": "grammar-hodo",
+    "title": "〜ほど",
+    "jlpt": "N2",
+    "pattern": "[Plain form / Noun] + ほど",
+    "meaning": "to the extent that …; so … that",
+    "formation": "Verb plain / Noun + ほど",
+    "notes": "Expresses degree by comparison to an extreme example.",
+    "examples": [
+      { "jp": "歩けないほど 疲れました。", "reading": "あるけないほど つかれました。", "en": "I was so tired I couldn't walk." }
+    ],
+    "tags": ["degree"]
+  },
+  {
+    "id": "grammar-totan",
+    "title": "〜たとたん(に)",
+    "jlpt": "N2",
+    "pattern": "[Verb た-form] + とたん(に)",
+    "meaning": "the moment … / just as …",
+    "formation": "Verb plain past + とたん(に)",
+    "notes": "A second event happens immediately and often unexpectedly right after the first.",
+    "examples": [
+      { "jp": "ドアを 開けたとたん、猫が 逃げ出した。", "reading": "ドアを あけたとたん、ねこが にげだした。", "en": "The moment I opened the door, the cat ran off." }
+    ],
+    "tags": ["time"]
+  },
+  {
+    "id": "grammar-shidai",
+    "title": "〜次第",
+    "jlpt": "N2",
+    "pattern": "[Verb stem] + 次第",
+    "meaning": "as soon as …",
+    "formation": "Verb ます-stem + 次第",
+    "notes": "Formal. Do B as soon as A is completed. B is usually a future volitional action.",
+    "examples": [
+      { "jp": "着き次第、ご連絡します。", "reading": "つきしだい、ごれんらくします。", "en": "I'll contact you as soon as I arrive." }
+    ],
+    "tags": ["time", "formal"]
+  },
+  {
+    "id": "grammar-ippou-de",
+    "title": "〜一方(で)",
+    "jlpt": "N2",
+    "pattern": "[Plain form] + 一方(で)",
+    "meaning": "on one hand … (while on the other) …",
+    "formation": "Plain form (na-adj+な/である, noun+である) + 一方で",
+    "notes": "Contrasts two coexisting aspects or trends.",
+    "examples": [
+      { "jp": "都市の 人口が 増える一方で、田舎は 減っている。", "reading": "としの じんこうが ふえるいっぽうで、いなかは へっている。", "en": "While city populations grow, the countryside is shrinking." }
+    ],
+    "tags": ["contrast"]
+  },
+  {
+    "id": "grammar-hanmen",
+    "title": "〜反面",
+    "jlpt": "N2",
+    "pattern": "[Plain form] + 反面",
+    "meaning": "on the other hand …; while (also) …",
+    "formation": "Plain form (na-adj+な/である) + 反面",
+    "notes": "Presents two contrasting sides of the same thing.",
+    "examples": [
+      { "jp": "この 仕事は 給料が いい反面、忙しい。", "reading": "この しごとは きゅうりょうが いいはんめん、いそがしい。", "en": "This job pays well, but on the other hand it's busy." }
+    ],
+    "tags": ["contrast"]
+  },
+  {
+    "id": "grammar-dokoroka",
+    "title": "〜どころか",
+    "jlpt": "N2",
+    "pattern": "[Plain form / Noun] + どころか",
+    "meaning": "far from …; let alone …",
+    "formation": "Noun / plain form + どころか",
+    "notes": "Denies an expectation and states the opposite or something more extreme.",
+    "examples": [
+      { "jp": "貯金どころか、借金が あります。", "reading": "ちょきんどころか、しゃっきんが あります。", "en": "Far from having savings, I have debt." }
+    ],
+    "tags": ["contrast"]
+  },
+  {
+    "id": "grammar-monono",
+    "title": "〜ものの",
+    "jlpt": "N2",
+    "pattern": "[Plain form] + ものの",
+    "meaning": "although …; even though …",
+    "formation": "Plain form (na-adj+な/である) + ものの",
+    "notes": "Concedes a fact that is then contradicted by the result. Somewhat formal/written.",
+    "examples": [
+      { "jp": "買ったものの、まだ 一度も 使っていない。", "reading": "かったものの、まだ いちども つかっていない。", "en": "Although I bought it, I haven't used it even once." }
+    ],
+    "tags": ["contrast"]
+  },
+  {
+    "id": "grammar-kuseni",
+    "title": "〜くせに",
+    "jlpt": "N2",
+    "pattern": "[Plain form] + くせに",
+    "meaning": "even though … (and yet) — with criticism",
+    "formation": "Plain form (na-adj+な, noun+の) + くせに",
+    "notes": "Like のに but carries blame, contempt, or complaint toward the subject.",
+    "examples": [
+      { "jp": "知っているくせに 教えてくれない。", "reading": "しっているくせに おしえてくれない。", "en": "He knows and yet won't tell me." }
+    ],
+    "tags": ["contrast", "criticism"]
+  },
+  {
+    "id": "grammar-warini",
+    "title": "〜わりに(は)",
+    "jlpt": "N2",
+    "pattern": "[Plain form / Noun+の] + わりに(は)",
+    "meaning": "considering …; for (a) …",
+    "formation": "Plain form (na-adj+な, noun+の) + わりに",
+    "notes": "The result is disproportionate to what the first clause would lead you to expect.",
+    "examples": [
+      { "jp": "値段の わりに おいしい。", "reading": "ねだんの わりに おいしい。", "en": "It's tasty considering the (low) price." }
+    ],
+    "tags": ["contrast"]
+  },
+  {
+    "id": "grammar-tsuideni",
+    "title": "〜ついでに",
+    "jlpt": "N2",
+    "pattern": "[Verb dict./た / Noun+の] + ついでに",
+    "meaning": "while you're at it; on the occasion of …",
+    "formation": "Verb dict./た form, Noun + の + ついでに",
+    "notes": "Do a second thing taking advantage of the opportunity of the first.",
+    "examples": [
+      { "jp": "買い物の ついでに 郵便局にも 寄った。", "reading": "かいものの ついでに ゆうびんきょくにも よった。", "en": "While shopping, I also stopped by the post office." }
+    ],
+    "tags": ["opportunity"]
+  },
+  {
+    "id": "grammar-nioite",
+    "title": "〜において",
+    "jlpt": "N2",
+    "pattern": "[Noun] + において",
+    "meaning": "in / at / on (formal setting)",
+    "formation": "Noun + において / における (before nouns)",
+    "notes": "Formal marker of place, time, or situation, common in writing and speeches.",
+    "examples": [
+      { "jp": "会議は 大ホールにおいて 行われます。", "reading": "かいぎは だいホールにおいて おこなわれます。", "en": "The meeting will be held in the main hall." }
+    ],
+    "tags": ["formal", "place"]
+  },
+  {
+    "id": "grammar-ni-oujite",
+    "title": "〜に応じて",
+    "jlpt": "N2",
+    "pattern": "[Noun] + に応じて",
+    "meaning": "according to / in response to …",
+    "formation": "Noun + に応じて",
+    "notes": "Something changes flexibly to match the noun.",
+    "examples": [
+      { "jp": "収入に 応じて 税金が 変わる。", "reading": "しゅうにゅうに おうじて ぜいきんが かわる。", "en": "Taxes change according to income." }
+    ],
+    "tags": ["correspondence"]
+  },
+  {
+    "id": "grammar-nitotte",
+    "title": "〜にとって",
+    "jlpt": "N2",
+    "pattern": "[Noun] + にとって",
+    "meaning": "for / to (someone); from the standpoint of …",
+    "formation": "Noun + にとって",
+    "notes": "Presents a judgment from a particular person's or group's perspective.",
+    "examples": [
+      { "jp": "私にとって 家族が 一番 大切です。", "reading": "わたしにとって かぞくが いちばん たいせつです。", "en": "For me, family is the most important thing." }
+    ],
+    "tags": ["perspective"]
+  },
+  {
+    "id": "grammar-ni-kuwaete",
+    "title": "〜に加えて",
+    "jlpt": "N2",
+    "pattern": "[Noun] + に加えて",
+    "meaning": "in addition to …",
+    "formation": "Noun + に加えて",
+    "notes": "Adds a further item on top of the first.",
+    "examples": [
+      { "jp": "風に 加えて 雨も 降ってきた。", "reading": "かぜに くわえて あめも ふってきた。", "en": "In addition to the wind, it started to rain too." }
+    ],
+    "tags": ["addition"]
+  },
+  {
+    "id": "grammar-ni-motozuite",
+    "title": "〜に基づいて",
+    "jlpt": "N2",
+    "pattern": "[Noun] + に基づいて",
+    "meaning": "based on …",
+    "formation": "Noun + に基づいて / に基づく (before nouns)",
+    "notes": "An action or judgment takes the noun as its foundation.",
+    "examples": [
+      { "jp": "この 映画は 実話に 基づいています。", "reading": "この えいがは じつわに もとづいています。", "en": "This film is based on a true story." }
+    ],
+    "tags": ["basis"]
+  },
+  {
+    "id": "grammar-wo-hajime",
+    "title": "〜をはじめ",
+    "jlpt": "N2",
+    "pattern": "[Noun] + をはじめ(として)",
+    "meaning": "starting with …; …and others",
+    "formation": "Noun + をはじめ(として)",
+    "notes": "Gives a representative example that heads a larger group.",
+    "examples": [
+      { "jp": "東京を はじめ、日本には 大都市が 多い。", "reading": "とうきょうを はじめ、にほんには だいとしが おおい。", "en": "Starting with Tokyo, Japan has many big cities." }
+    ],
+    "tags": ["example"]
+  },
+  {
+    "id": "grammar-wo-tsuujite",
+    "title": "〜を通じて / 〜を通して",
+    "jlpt": "N2",
+    "pattern": "[Noun] + を通じて / を通して",
+    "meaning": "through / throughout / by way of …",
+    "formation": "Noun + を通じて / を通して",
+    "notes": "Marks a medium or means, or a span of time throughout which something holds.",
+    "examples": [
+      { "jp": "友人を 通じて 彼と 知り合った。", "reading": "ゆうじんを つうじて かれと しりあった。", "en": "I got to know him through a friend." }
+    ],
+    "tags": ["means"]
+  },
+  {
+    "id": "grammar-karaniwa",
+    "title": "〜からには",
+    "jlpt": "N2",
+    "pattern": "[Plain form] + からには",
+    "meaning": "now that … / since … (so naturally)",
+    "formation": "Plain form + からには",
+    "notes": "Given a fact, a strong obligation, determination, or expectation follows.",
+    "examples": [
+      { "jp": "約束したからには 守ります。", "reading": "やくそくしたからには まもります。", "en": "Now that I've promised, I'll keep it." }
+    ],
+    "tags": ["reason", "resolve"]
+  },
+  {
+    "id": "grammar-ijou",
+    "title": "〜以上(は)",
+    "jlpt": "N2",
+    "pattern": "[Plain form] + 以上(は)",
+    "meaning": "now that … / since … (given that)",
+    "formation": "Plain form (noun/na-adj + である) + 以上は",
+    "notes": "Similar to からには — given a fact, a natural obligation or judgment follows.",
+    "examples": [
+      { "jp": "引き受けた以上は、最後まで やります。", "reading": "ひきうけたいじょうは、さいごまで やります。", "en": "Since I've taken it on, I'll see it through." }
+    ],
+    "tags": ["reason"]
+  },
+  {
+    "id": "grammar-zaru-o-enai",
+    "title": "〜ざるを得ない",
+    "jlpt": "N2",
+    "pattern": "[Verb ない-stem] + ざるを得ない",
+    "meaning": "have no choice but to …; be forced to …",
+    "formation": "Drop 〜ない → ざるを得ない (する→せざるを得ない)",
+    "notes": "Formal. Expresses reluctant inevitability due to circumstances.",
+    "examples": [
+      { "jp": "台風なので 中止せざるを得ない。", "reading": "たいふうなので ちゅうしせざるをえない。", "en": "Because of the typhoon, we have no choice but to cancel." }
+    ],
+    "tags": ["inevitability", "formal"]
+  },
+  {
+    "id": "grammar-wake-niwa-ikanai",
+    "title": "〜わけにはいかない",
+    "jlpt": "N2",
+    "pattern": "[Verb dict./ない] + わけにはいかない",
+    "meaning": "can't afford to … / mustn't … (for social reasons)",
+    "formation": "Verb dict. + わけにはいかない (can't); ない + わけにはいかない (must)",
+    "notes": "Impossibility due to social, moral, or circumstantial reasons, not physical inability.",
+    "examples": [
+      { "jp": "大事な 会議だから 休むわけには いかない。", "reading": "だいじな かいぎだから やすむわけには いかない。", "en": "It's an important meeting, so I can't afford to take the day off." }
+    ],
+    "tags": ["obligation"]
+  },
+  {
+    "id": "grammar-ni-chigainai",
+    "title": "〜に違いない",
+    "jlpt": "N2",
+    "pattern": "[Plain form] + に違いない",
+    "meaning": "must be …; there's no doubt that …",
+    "formation": "Plain form (drop だ for noun/na-adj) + に違いない",
+    "notes": "A confident conclusion based on evidence.",
+    "examples": [
+      { "jp": "電気が 消えている。もう 寝たに 違いない。", "reading": "でんきが きえている。もう ねたに ちがいない。", "en": "The lights are off. He must have gone to bed already." }
+    ],
+    "tags": ["certainty"]
+  },
+  {
+    "id": "grammar-mono-da",
+    "title": "〜ものだ",
+    "jlpt": "N2",
+    "pattern": "[Plain form] + ものだ",
+    "meaning": "general truth; used to …; should …",
+    "formation": "Verb/adj plain form + ものだ",
+    "notes": "States a general truth or common sense; with past た, recalls how things used to be.",
+    "examples": [
+      { "jp": "子どもの 頃は よく 川で 泳いだものだ。", "reading": "こどもの ころは よく かわで およいだものだ。", "en": "As a child I used to swim in the river a lot." }
+    ],
+    "tags": ["general-truth"]
+  }
+]

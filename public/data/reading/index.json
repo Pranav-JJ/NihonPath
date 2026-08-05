@@ -89,5 +89,105 @@
         "answerIndex": 2
       }
     ]
+  },
+  {
+    "id": "reading-weekend",
+    "title": "Weekend Plans / 週末の予定",
+    "level": "N4",
+    "segments": [
+      { "text": "今週", "reading": "こんしゅう" },
+      { "text": "の " },
+      { "text": "週末", "reading": "しゅうまつ" },
+      { "text": "、" },
+      { "text": "友", "reading": "とも" },
+      { "text": "だちと " },
+      { "text": "映画", "reading": "えいが" },
+      { "text": "を " },
+      { "text": "見", "reading": "み" },
+      { "text": "に " },
+      { "text": "行", "reading": "い" },
+      { "text": "くつもりです。" },
+      { "text": "その あと、レストランで " },
+      { "text": "晩", "reading": "ばん" },
+      { "text": "ごはんを " },
+      { "text": "食", "reading": "た" },
+      { "text": "べます。" },
+      { "text": "日曜日", "reading": "にちようび" },
+      { "text": "は " },
+      { "text": "家", "reading": "いえ" },
+      { "text": "で ゆっくり " },
+      { "text": "休", "reading": "やす" },
+      { "text": "みたいです。" }
+    ],
+    "translation": "This weekend I plan to go see a movie with a friend. After that, we'll have dinner at a restaurant. On Sunday, I want to relax at home.",
+    "glossary": [
+      { "term": "つもり", "meaning": "intend to; plan to" },
+      { "term": "ゆっくり", "meaning": "leisurely; relaxed" }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "Who will the writer see a movie with?",
+        "choices": ["Family", "A friend", "A coworker", "Alone"],
+        "answerIndex": 1
+      },
+      {
+        "id": "q2",
+        "prompt": "What does the writer want to do on Sunday?",
+        "choices": ["Work", "Study", "Relax at home", "Travel"],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": "reading-konbini",
+    "title": "Convenience Stores / 日本のコンビニ",
+    "level": "N3",
+    "segments": [
+      { "text": "日本", "reading": "にほん" },
+      { "text": "の コンビニは とても " },
+      { "text": "便利", "reading": "べんり" },
+      { "text": "です。" },
+      { "text": "食", "reading": "た" },
+      { "text": "べ" },
+      { "text": "物", "reading": "もの" },
+      { "text": "や " },
+      { "text": "飲", "reading": "の" },
+      { "text": "み" },
+      { "text": "物", "reading": "もの" },
+      { "text": "だけでなく、" },
+      { "text": "切手", "reading": "きって" },
+      { "text": "や チケットも " },
+      { "text": "買", "reading": "か" },
+      { "text": "えます。" },
+      { "text": "最近", "reading": "さいきん" },
+      { "text": "は " },
+      { "text": "外国人", "reading": "がいこくじん" },
+      { "text": "の " },
+      { "text": "観光客", "reading": "かんこうきゃく" },
+      { "text": "にも " },
+      { "text": "人気", "reading": "にんき" },
+      { "text": "が あります。" }
+    ],
+    "translation": "Convenience stores in Japan are very convenient. You can buy not only food and drinks but also stamps and tickets. Recently, they have become popular with foreign tourists too.",
+    "glossary": [
+      { "term": "便利", "reading": "べんり", "meaning": "convenient" },
+      { "term": "〜だけでなく", "meaning": "not only … (but also)" },
+      { "term": "観光客", "reading": "かんこうきゃく", "meaning": "tourist" }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "Besides food and drinks, what can you buy?",
+        "choices": ["Stamps and tickets", "Clothes", "Furniture", "Cars"],
+        "answerIndex": 0
+      },
+      {
+        "id": "q2",
+        "prompt": "Who have convenience stores become popular with recently?",
+        "choices": ["Children", "Foreign tourists", "Students", "Elderly people"],
+        "answerIndex": 1
+      }
+    ]
   }
 ]

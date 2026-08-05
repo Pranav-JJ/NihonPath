@@ -12,10 +12,12 @@ export function gunzipText(absPath) {
   return zlib.gunzipSync(fs.readFileSync(absPath)).toString('utf8')
 }
 
+// Generated shards are minified (not hand-edited) to keep the repo and the
+// browser download lean; authored content files stay pretty-printed.
 export function writeJson(relFromData, data) {
   const out = path.join(DATA_DIR, relFromData)
   fs.mkdirSync(path.dirname(out), { recursive: true })
-  fs.writeFileSync(out, JSON.stringify(data, null, 2) + '\n')
+  fs.writeFileSync(out, JSON.stringify(data) + '\n')
 }
 
 /** Collect inner text of every <tag ...>...</tag> occurrence in a block. */

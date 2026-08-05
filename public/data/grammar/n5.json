@@ -5,8 +5,8 @@
     "jlpt": "N5",
     "pattern": "[Noun] + です",
     "meaning": "to be; is/am/are (polite copula)",
-    "formation": "Noun/na-adjective + です",
-    "notes": "です is the polite copula used to state that something is the case. It attaches to nouns and na-adjectives and makes the sentence polite. Its past tense is でした, and its negative is ではありません (casual じゃない).",
+    "formation": "Noun / na-adjective + です",
+    "notes": "です is the polite copula used to state that something is the case. Past: でした. Negative: ではありません (casual じゃない).",
     "examples": [
       { "jp": "わたしは 学生です。", "reading": "わたしは がくせいです。", "en": "I am a student." },
       { "jp": "これは 水です。", "reading": "これは みずです。", "en": "This is water." }
@@ -20,9 +20,23 @@
     "pattern": "[Topic] + は + [comment]",
     "meaning": "marks the topic of the sentence",
     "formation": "Noun + は (pronounced 'wa')",
-    "notes": "The particle は marks what the sentence is about. Although written with the hiragana は, it is pronounced 'wa' when used as the topic particle.",
+    "notes": "は marks what the sentence is about. Written with the hiragana は but pronounced 'wa' as a particle.",
     "examples": [
       { "jp": "田中さんは 先生です。", "reading": "たなかさんは せんせいです。", "en": "Mr. Tanaka is a teacher." }
+    ],
+    "tags": ["particle"]
+  },
+  {
+    "id": "grammar-ga-subject",
+    "title": "〜が (subject)",
+    "jlpt": "N5",
+    "pattern": "[Subject] + が",
+    "meaning": "marks the grammatical subject; introduces new information",
+    "formation": "Noun + が",
+    "notes": "が marks the subject, often for new or emphasised information, and is used with existence verbs and certain adjectives (好き, 上手, ある/いる).",
+    "examples": [
+      { "jp": "猫が います。", "reading": "ねこが います。", "en": "There is a cat." },
+      { "jp": "日本語が 好きです。", "reading": "にほんごが すきです。", "en": "I like Japanese." }
     ],
     "tags": ["particle"]
   },
@@ -33,65 +47,104 @@
     "pattern": "[Object] + を + [verb]",
     "meaning": "marks the direct object of a verb",
     "formation": "Noun + を + verb",
-    "notes": "を marks the direct object — the thing the action is done to. It is pronounced 'o'.",
+    "notes": "を marks the thing the action is done to. Pronounced 'o'.",
     "examples": [
-      { "jp": "水を 飲みます。", "reading": "みずを のみます。", "en": "I drink water." },
-      { "jp": "本を 読みます。", "reading": "ほんを よみます。", "en": "I read a book." }
+      { "jp": "水を 飲みます。", "reading": "みずを のみます。", "en": "I drink water." }
     ],
     "tags": ["particle"]
   },
   {
-    "id": "grammar-ka",
-    "title": "〜か (question)",
+    "id": "grammar-ni-time",
+    "title": "〜に (time)",
     "jlpt": "N5",
-    "pattern": "[Sentence] + か",
-    "meaning": "turns a statement into a question",
-    "formation": "Sentence + か",
-    "notes": "Adding か to the end of a sentence makes it a question. No question mark is required in Japanese, though it is often used casually.",
+    "pattern": "[Time] + に",
+    "meaning": "at / on / in (a specific time)",
+    "formation": "Time word + に",
+    "notes": "に marks a specific point in time (clock times, days, dates). Relative times like きょう, あした take no に.",
     "examples": [
-      { "jp": "学生ですか。", "reading": "がくせいですか。", "en": "Are you a student?" }
+      { "jp": "7時に 起きます。", "reading": "しちじに おきます。", "en": "I get up at 7 o'clock." }
     ],
-    "tags": ["particle", "question"]
+    "tags": ["particle", "time"]
   },
   {
-    "id": "grammar-masu",
-    "title": "〜ます",
+    "id": "grammar-ni-location",
+    "title": "〜に (existence)",
     "jlpt": "N5",
-    "pattern": "[Verb stem] + ます",
-    "meaning": "polite non-past verb ending",
-    "formation": "Verb ます-stem + ます",
-    "notes": "The ます form makes a verb polite. It expresses present or future actions. The negative is 〜ません and the past is 〜ました.",
+    "pattern": "[Place] + に + あります / います",
+    "meaning": "marks where something exists",
+    "formation": "Place + に + ある/いる",
+    "notes": "With existence verbs, に marks the location where someone or something is.",
     "examples": [
-      { "jp": "毎日 食べます。", "reading": "まいにち たべます。", "en": "I eat every day." }
+      { "jp": "机の上に 本が あります。", "reading": "つくえのうえに ほんが あります。", "en": "There is a book on the desk." }
     ],
-    "tags": ["verb", "polite"]
+    "tags": ["particle", "location"]
   },
   {
-    "id": "grammar-masen",
-    "title": "〜ません",
+    "id": "grammar-de-place",
+    "title": "〜で (place of action)",
     "jlpt": "N5",
-    "pattern": "[Verb stem] + ません",
-    "meaning": "polite negative verb ending",
-    "formation": "Verb ます-stem + ません",
-    "notes": "〜ません is the polite negative form of a verb, meaning 'do not / will not do' something.",
+    "pattern": "[Place] + で + [action]",
+    "meaning": "marks where an action takes place",
+    "formation": "Place + で + verb",
+    "notes": "で marks the location of an activity (contrast with に for mere existence).",
     "examples": [
-      { "jp": "お酒を 飲みません。", "reading": "おさけを のみません。", "en": "I don't drink alcohol." }
+      { "jp": "図書館で 勉強します。", "reading": "としょかんで べんきょうします。", "en": "I study at the library." }
     ],
-    "tags": ["verb", "polite", "negative"]
+    "tags": ["particle", "location"]
   },
   {
-    "id": "grammar-no",
-    "title": "〜の (possessive)",
+    "id": "grammar-de-means",
+    "title": "〜で (means)",
     "jlpt": "N5",
-    "pattern": "[A] + の + [B]",
-    "meaning": "'s; of (connects two nouns)",
-    "formation": "Noun + の + Noun",
-    "notes": "の links two nouns, most often to show possession ('A's B') or a relationship ('B of A').",
+    "pattern": "[Means] + で",
+    "meaning": "by / with / using (a method or tool)",
+    "formation": "Noun + で",
+    "notes": "で also marks the means, tool, or material used to do something.",
     "examples": [
-      { "jp": "わたしの 本", "reading": "わたしの ほん", "en": "my book" },
-      { "jp": "日本語の 先生", "reading": "にほんごの せんせい", "en": "Japanese(-language) teacher" }
+      { "jp": "バスで 行きます。", "reading": "バスで いきます。", "en": "I go by bus." },
+      { "jp": "はしで 食べます。", "reading": "はしで たべます。", "en": "I eat with chopsticks." }
     ],
-    "tags": ["particle", "possessive"]
+    "tags": ["particle", "means"]
+  },
+  {
+    "id": "grammar-e",
+    "title": "〜へ (direction)",
+    "jlpt": "N5",
+    "pattern": "[Destination] + へ",
+    "meaning": "to / toward (a direction)",
+    "formation": "Place + へ (pronounced 'e')",
+    "notes": "へ marks the direction of movement. Often interchangeable with に for destinations.",
+    "examples": [
+      { "jp": "学校へ 行きます。", "reading": "がっこうへ いきます。", "en": "I go to school." }
+    ],
+    "tags": ["particle", "direction"]
+  },
+  {
+    "id": "grammar-kara-made",
+    "title": "〜から〜まで",
+    "jlpt": "N5",
+    "pattern": "[A] + から + [B] + まで",
+    "meaning": "from A to/until B",
+    "formation": "Noun + から … Noun + まで",
+    "notes": "から marks a starting point (time or place); まで marks the end point.",
+    "examples": [
+      { "jp": "9時から 5時まで 働きます。", "reading": "くじから ごじまで はたらきます。", "en": "I work from 9 to 5." }
+    ],
+    "tags": ["particle", "range"]
+  },
+  {
+    "id": "grammar-to-and",
+    "title": "〜と (and / with)",
+    "jlpt": "N5",
+    "pattern": "[N1] + と + [N2]",
+    "meaning": "and (exhaustive list); with (together)",
+    "formation": "Noun + と + Noun",
+    "notes": "と joins nouns in a complete list, and also means doing something together with someone.",
+    "examples": [
+      { "jp": "パンと たまごを 買います。", "reading": "パンと たまごを かいます。", "en": "I'll buy bread and eggs." },
+      { "jp": "友だちと 話します。", "reading": "ともだちと はなします。", "en": "I talk with a friend." }
+    ],
+    "tags": ["particle"]
   },
   {
     "id": "grammar-mo",
@@ -100,10 +153,173 @@
     "pattern": "[Noun] + も",
     "meaning": "also; too; as well",
     "formation": "Noun + も (replaces は or を)",
-    "notes": "も means 'also' or 'too'. It replaces the particles は or を rather than being added alongside them.",
+    "notes": "も means 'also/too'. It replaces は or を rather than being added alongside them.",
     "examples": [
       { "jp": "わたしも 行きます。", "reading": "わたしも いきます。", "en": "I will go too." }
     ],
     "tags": ["particle"]
+  },
+  {
+    "id": "grammar-no",
+    "title": "〜の (possessive)",
+    "jlpt": "N5",
+    "pattern": "[A] + の + [B]",
+    "meaning": "'s; of (connects two nouns)",
+    "formation": "Noun + の + Noun",
+    "notes": "の links two nouns to show possession or a relationship ('B of A').",
+    "examples": [
+      { "jp": "わたしの 本", "reading": "わたしの ほん", "en": "my book" },
+      { "jp": "日本語の 先生", "reading": "にほんごの せんせい", "en": "Japanese teacher" }
+    ],
+    "tags": ["particle", "possessive"]
+  },
+  {
+    "id": "grammar-ka",
+    "title": "〜か (question)",
+    "jlpt": "N5",
+    "pattern": "[Sentence] + か",
+    "meaning": "turns a statement into a question",
+    "formation": "Sentence + か",
+    "notes": "Adding か at the end makes a question. No question mark is required in formal writing.",
+    "examples": [
+      { "jp": "学生ですか。", "reading": "がくせいですか。", "en": "Are you a student?" }
+    ],
+    "tags": ["particle", "question"]
+  },
+  {
+    "id": "grammar-masu",
+    "title": "〜ます / 〜ません",
+    "jlpt": "N5",
+    "pattern": "[Verb stem] + ます / ません",
+    "meaning": "polite non-past (affirmative / negative)",
+    "formation": "Verb ます-stem + ます・ません・ました・ませんでした",
+    "notes": "The ます form makes a verb polite. Negative 〜ません, past 〜ました, past negative 〜ませんでした.",
+    "examples": [
+      { "jp": "毎日 日本語を 勉強します。", "reading": "まいにち にほんごを べんきょうします。", "en": "I study Japanese every day." },
+      { "jp": "お酒を 飲みません。", "reading": "おさけを のみません。", "en": "I don't drink alcohol." }
+    ],
+    "tags": ["verb", "polite"]
+  },
+  {
+    "id": "grammar-mashou",
+    "title": "〜ましょう / 〜ましょうか",
+    "jlpt": "N5",
+    "pattern": "[Verb stem] + ましょう(か)",
+    "meaning": "let's …; shall we …?",
+    "formation": "Verb ます-stem + ましょう / ましょうか",
+    "notes": "ましょう proposes doing something together; ましょうか softens it into an offer or suggestion.",
+    "examples": [
+      { "jp": "いっしょに 帰りましょう。", "reading": "いっしょに かえりましょう。", "en": "Let's go home together." },
+      { "jp": "窓を 開けましょうか。", "reading": "まどを あけましょうか。", "en": "Shall I open the window?" }
+    ],
+    "tags": ["verb", "suggestion"]
+  },
+  {
+    "id": "grammar-masenka",
+    "title": "〜ませんか",
+    "jlpt": "N5",
+    "pattern": "[Verb stem] + ませんか",
+    "meaning": "won't you …? (invitation)",
+    "formation": "Verb ます-stem + ませんか",
+    "notes": "A polite invitation. More inviting than ましょう because it asks the listener's wishes.",
+    "examples": [
+      { "jp": "いっしょに 昼ごはんを 食べませんか。", "reading": "いっしょに ひるごはんを たべませんか。", "en": "Would you like to have lunch together?" }
+    ],
+    "tags": ["verb", "invitation"]
+  },
+  {
+    "id": "grammar-te-kudasai",
+    "title": "〜てください",
+    "jlpt": "N5",
+    "pattern": "[Verb て-form] + ください",
+    "meaning": "please do …",
+    "formation": "Verb て-form + ください",
+    "notes": "A polite request or instruction. The negative 'please don't' is 〜ないでください.",
+    "examples": [
+      { "jp": "ここに 名前を 書いてください。", "reading": "ここに なまえを かいてください。", "en": "Please write your name here." }
+    ],
+    "tags": ["verb", "request", "te-form"]
+  },
+  {
+    "id": "grammar-teimasu",
+    "title": "〜ています",
+    "jlpt": "N5",
+    "pattern": "[Verb て-form] + います",
+    "meaning": "is doing …; is in a state",
+    "formation": "Verb て-form + います",
+    "notes": "Expresses an ongoing action or a resulting state. e.g. 住んでいます = 'live (currently)'.",
+    "examples": [
+      { "jp": "今 テレビを 見ています。", "reading": "いま テレビを みています。", "en": "I'm watching TV now." },
+      { "jp": "東京に 住んでいます。", "reading": "とうきょうに すんでいます。", "en": "I live in Tokyo." }
+    ],
+    "tags": ["verb", "aspect", "te-form"]
+  },
+  {
+    "id": "grammar-tai",
+    "title": "〜たい",
+    "jlpt": "N5",
+    "pattern": "[Verb stem] + たい",
+    "meaning": "want to do …",
+    "formation": "Verb ます-stem + たい (conjugates like an い-adjective)",
+    "notes": "Expresses the speaker's desire to do something. Conjugates like an い-adjective (〜たくない, 〜たかった).",
+    "examples": [
+      { "jp": "日本へ 行きたいです。", "reading": "にほんへ いきたいです。", "en": "I want to go to Japan." }
+    ],
+    "tags": ["verb", "desire"]
+  },
+  {
+    "id": "grammar-hoshii",
+    "title": "〜が ほしい",
+    "jlpt": "N5",
+    "pattern": "[Noun] + が ほしい",
+    "meaning": "want (a thing)",
+    "formation": "Noun + が + ほしい",
+    "notes": "Expresses wanting a noun (not an action — for actions use 〜たい). い-adjective conjugation.",
+    "examples": [
+      { "jp": "新しい かばんが ほしいです。", "reading": "あたらしい かばんが ほしいです。", "en": "I want a new bag." }
+    ],
+    "tags": ["desire"]
+  },
+  {
+    "id": "grammar-i-adj",
+    "title": "い-adjectives",
+    "jlpt": "N5",
+    "pattern": "〜い / 〜くない / 〜かった / 〜くなかった",
+    "meaning": "conjugating い-adjectives",
+    "formation": "Drop 〜い → くない (neg), かった (past), くなかった (past neg)",
+    "notes": "い-adjectives conjugate by themselves. 良い (いい) is irregular: よくない, よかった.",
+    "examples": [
+      { "jp": "この 本は おもしろいです。", "reading": "この ほんは おもしろいです。", "en": "This book is interesting." },
+      { "jp": "映画は おもしろくなかったです。", "reading": "えいがは おもしろくなかったです。", "en": "The movie wasn't interesting." }
+    ],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "grammar-na-adj",
+    "title": "な-adjectives",
+    "jlpt": "N5",
+    "pattern": "〜な + Noun / 〜です / 〜ではありません",
+    "meaning": "using な-adjectives",
+    "formation": "Adjective + な before a noun; + です/でした/ではありません as predicate",
+    "notes": "な-adjectives take な directly before a noun and behave like nouns with the copula.",
+    "examples": [
+      { "jp": "きれいな 花ですね。", "reading": "きれいな はなですね。", "en": "It's a pretty flower, isn't it?" },
+      { "jp": "この 町は 静かです。", "reading": "この まちは しずかです。", "en": "This town is quiet." }
+    ],
+    "tags": ["adjective"]
+  },
+  {
+    "id": "grammar-arimasu-imasu",
+    "title": "あります / います",
+    "jlpt": "N5",
+    "pattern": "[Thing]が あります / [Person・animal]が います",
+    "meaning": "there is / to have (existence)",
+    "formation": "Noun + が + ある (inanimate) / いる (animate)",
+    "notes": "あります for inanimate things, います for people and animals.",
+    "examples": [
+      { "jp": "駅の前に コンビニが あります。", "reading": "えきのまえに コンビニが あります。", "en": "There's a convenience store in front of the station." },
+      { "jp": "部屋に 犬が います。", "reading": "へやに いぬが います。", "en": "There is a dog in the room." }
+    ],
+    "tags": ["existence"]
   }
 ]
