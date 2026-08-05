@@ -67,6 +67,23 @@ function KanjiDetail({
                   </>
                 )}
               </dl>
+              {kanji.exampleWords.length > 0 && (
+                <div className="w-full">
+                  <h3 className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted-foreground">
+                    Example words
+                  </h3>
+                  <ul className="flex flex-col gap-1">
+                    {kanji.exampleWords.map((w, i) => (
+                      <li key={i} className="flex items-center gap-2 text-sm">
+                        <SpeakButton text={w.term} size="icon" variant="ghost" />
+                        <span className="font-jp">{w.term}</span>
+                        <span className="font-jp text-xs text-muted-foreground">{w.reading}</span>
+                        <span className="ml-auto line-clamp-1 text-muted-foreground">{w.meaning}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
             </div>
             <Button
               variant={status === 'known' ? 'secondary' : 'default'}

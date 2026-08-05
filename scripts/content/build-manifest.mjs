@@ -35,6 +35,7 @@ const manifest = {
   },
   kanji: levelShards('kanji'),
   vocab: levelShards('vocab'),
+  vocabIndex: ref('vocab/index.json') ?? undefined,
   grammar: levelShards('grammar'),
   reading: ref('reading/index.json') ?? undefined,
   listening: ref('listening/index.json') ?? undefined,

@@ -9,6 +9,7 @@ import {
   kanjiSchema,
   listeningLessonSchema,
   readingPassageSchema,
+  vocabIndexEntrySchema,
   vocabWordSchema,
 } from '@/schemas'
 import { manifestSchema, type ShardRef } from './manifest'
@@ -53,5 +54,9 @@ describe('shipped content validates against schemas', () => {
 
   it('everyday shards', () => {
     if (manifest.everyday) expectShard(manifest.everyday, everydayLessonSchema)
+  })
+
+  it('vocab search index', () => {
+    if (manifest.vocabIndex) expectShard(manifest.vocabIndex, vocabIndexEntrySchema)
   })
 })

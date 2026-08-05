@@ -6,6 +6,7 @@ import {
   kanjiSchema,
   listeningLessonSchema,
   readingPassageSchema,
+  vocabIndexEntrySchema,
   vocabWordSchema,
   type EverydayLesson,
   type GrammarPoint,
@@ -15,6 +16,7 @@ import {
   type Kanji,
   type ListeningLesson,
   type ReadingPassage,
+  type VocabIndexEntry,
   type VocabWord,
 } from '@/schemas'
 import { manifestSchema, type ContentManifest } from './manifest'
@@ -113,6 +115,12 @@ export async function loadVocab(level: JlptLevel): Promise<VocabWord[]> {
   const manifest = await loadManifest()
   const ref = manifest.vocab?.[level]
   return ref ? loadShard(ref.file, vocabWordSchema) : []
+}
+
+/** Slim all-levels index for dictionary search (falls back to [] if absent). */
+export async function loadVocabIndex(): Promise<VocabIndexEntry[]> {
+  const manifest = await loadManifest()
+  return manifest.vocabIndex ? loadShard(manifest.vocabIndex.file, vocabIndexEntrySchema) : []
 }
 
 export async function loadGrammar(level: JlptLevel): Promise<GrammarPoint[]> {

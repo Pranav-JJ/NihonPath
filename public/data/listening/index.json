@@ -47,5 +47,56 @@
         "answerIndex": 2
       }
     ]
+  },
+  {
+    "id": "listening-directions",
+    "title": "Asking Directions / 道を聞く",
+    "level": "N4",
+    "lines": [
+      { "speaker": "観光客", "jp": "すみません、駅は どこですか。", "reading": "すみません、えきは どこですか。", "en": "Excuse me, where is the station?" },
+      { "speaker": "店員", "jp": "この 道を まっすぐ 行って、二つ目の 角を 右に 曲がってください。", "reading": "この みちを まっすぐ いって、ふたつめの かどを みぎに まがってください。", "en": "Go straight down this road and turn right at the second corner." },
+      { "speaker": "観光客", "jp": "ありがとうございます。遠いですか。", "reading": "ありがとうございます。とおいですか。", "en": "Thank you. Is it far?" },
+      { "speaker": "店員", "jp": "いいえ、歩いて 5分ぐらいです。", "reading": "いいえ、あるいて ごふんぐらいです。", "en": "No, it's about five minutes on foot." }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "Where does the tourist want to go?",
+        "choices": ["The station", "The hospital", "The airport", "The park"],
+        "answerIndex": 0
+      },
+      {
+        "id": "q2",
+        "prompt": "How long does it take on foot?",
+        "choices": ["About 5 minutes", "About 10 minutes", "About 15 minutes", "About 20 minutes"],
+        "answerIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "listening-reservation",
+    "title": "Making a Reservation / 電話で予約",
+    "level": "N3",
+    "lines": [
+      { "speaker": "店員", "jp": "お電話ありがとうございます。さくらレストランでございます。", "reading": "おでんわありがとうございます。さくらレストランでございます。", "en": "Thank you for calling. This is Sakura Restaurant." },
+      { "speaker": "客", "jp": "今夜 7時に 3人で 予約したいのですが。", "reading": "こんや しちじに さんにんで よやくしたいのですが。", "en": "I'd like to make a reservation for three people at 7 tonight." },
+      { "speaker": "店員", "jp": "かしこまりました。お名前を いただけますか。", "reading": "かしこまりました。おなまえを いただけますか。", "en": "Certainly. May I have your name?" },
+      { "speaker": "客", "jp": "山田と 申します。", "reading": "やまだと もうします。", "en": "My name is Yamada." },
+      { "speaker": "店員", "jp": "山田様ですね。7時に お待ちしております。", "reading": "やまださまですね。しちじに おまちしております。", "en": "Mr. Yamada. We'll be expecting you at 7." }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "How many people is the reservation for?",
+        "choices": ["Two", "Three", "Four", "Five"],
+        "answerIndex": 1
+      },
+      {
+        "id": "q2",
+        "prompt": "What time is the reservation?",
+        "choices": ["6 pm", "7 pm", "8 pm", "9 pm"],
+        "answerIndex": 1
+      }
+    ]
   }
 ]

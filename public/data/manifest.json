@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-08-05T18:57:27.778Z",
+  "generatedAt": "2026-08-05T19:10:25.486Z",
   "kana": {
     "hiragana": {
       "file": "kana/hiragana.json",
@@ -55,6 +55,10 @@
       "count": 8947
     }
   },
+  "vocabIndex": {
+    "file": "vocab/index.json",
+    "count": 20947
+  },
   "grammar": {
     "N5": {
       "file": "grammar/n5.json",
@@ -83,10 +87,10 @@
   },
   "listening": {
     "file": "listening/index.json",
-    "count": 2
+    "count": 4
   },
   "everyday": {
     "file": "everyday/index.json",
-    "count": 2
+    "count": 4
   }
 }

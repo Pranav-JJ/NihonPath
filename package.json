@@ -17,8 +17,9 @@
     "content:kana": "node scripts/content/build-kana.mjs",
     "content:kanji": "node scripts/content/build-kanji.mjs",
     "content:vocab": "node scripts/content/build-vocab.mjs",
+    "content:kanji-examples": "node scripts/content/build-kanji-examples.mjs",
     "content:manifest": "node scripts/content/build-manifest.mjs",
-    "content:all": "npm run content:kana && npm run content:kanji && npm run content:vocab && npm run content:manifest"
+    "content:all": "npm run content:kana && npm run content:kanji && npm run content:vocab && npm run content:kanji-examples && npm run content:manifest"
   },
   "dependencies": {
     "@radix-ui/react-dialog": "^1.1.4",

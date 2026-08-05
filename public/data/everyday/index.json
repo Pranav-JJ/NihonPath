@@ -66,5 +66,81 @@
         ]
       }
     ]
+  },
+  {
+    "id": "everyday-shopping",
+    "title": "Shopping & Ordering",
+    "jp": "買い物",
+    "summary": "Set phrases for shops, cafés, and restaurants.",
+    "order": 3,
+    "blocks": [
+      {
+        "kind": "prose",
+        "markdown": "At shops and restaurants, staff greet you with いらっしゃいませ (welcome) — you don't need to reply. A handful of set phrases will carry you through most purchases."
+      },
+      {
+        "kind": "vocab",
+        "title": "Useful phrases",
+        "items": [
+          { "jp": "いくらですか", "reading": "いくらですか", "romaji": "ikura desu ka", "en": "How much is it?" },
+          { "jp": "これ / それ / あれ", "reading": "これ / それ / あれ", "romaji": "kore / sore / are", "en": "this / that / that over there" },
+          { "jp": "〜をください", "reading": "〜をください", "romaji": "~ o kudasai", "en": "Please give me ~" },
+          { "jp": "カード", "reading": "カード", "romaji": "kādo", "en": "(credit) card" },
+          { "jp": "袋", "reading": "ふくろ", "romaji": "fukuro", "en": "bag" }
+        ]
+      },
+      {
+        "kind": "dialogue",
+        "title": "At a shop",
+        "lines": [
+          { "speaker": "店員", "jp": "いらっしゃいませ。", "reading": "いらっしゃいませ。", "en": "Welcome!" },
+          { "speaker": "客", "jp": "すみません、これは いくらですか。", "reading": "すみません、これは いくらですか。", "en": "Excuse me, how much is this?" },
+          { "speaker": "店員", "jp": "500円です。", "reading": "ごひゃくえんです。", "en": "It's 500 yen." },
+          { "speaker": "客", "jp": "じゃあ、これを ください。", "reading": "じゃあ、これを ください。", "en": "OK, I'll take this one." }
+        ]
+      },
+      {
+        "kind": "note",
+        "text": "〜をください is the polite, all-purpose way to ask for something. For counted items, add a counter: コーヒーを 一つ ください (one coffee, please)."
+      }
+    ]
+  },
+  {
+    "id": "everyday-numbers",
+    "title": "Numbers & Telling Time",
+    "jp": "数字と時間",
+    "summary": "Count, ask the price, and tell the time.",
+    "order": 4,
+    "blocks": [
+      {
+        "kind": "prose",
+        "markdown": "Japanese counts 一 (いち), 二 (に), 三 (さん), 四 (よん/し), 五 (ご)… Clock times use 〜時 (o'clock) and 〜分 (minutes); 半 (はん) means 'half past'."
+      },
+      {
+        "kind": "vocab",
+        "title": "Numbers & time words",
+        "items": [
+          { "jp": "一・二・三", "reading": "いち・に・さん", "romaji": "ichi, ni, san", "en": "1, 2, 3" },
+          { "jp": "十", "reading": "じゅう", "romaji": "jū", "en": "ten" },
+          { "jp": "百", "reading": "ひゃく", "romaji": "hyaku", "en": "hundred" },
+          { "jp": "千", "reading": "せん", "romaji": "sen", "en": "thousand" },
+          { "jp": "今", "reading": "いま", "romaji": "ima", "en": "now" },
+          { "jp": "何時", "reading": "なんじ", "romaji": "nanji", "en": "what time" }
+        ]
+      },
+      {
+        "kind": "dialogue",
+        "title": "Asking the time",
+        "lines": [
+          { "speaker": "A", "jp": "すみません、今 何時ですか。", "reading": "すみません、いま なんじですか。", "en": "Excuse me, what time is it now?" },
+          { "speaker": "B", "jp": "3時半です。", "reading": "さんじはんです。", "en": "It's half past three." },
+          { "speaker": "A", "jp": "ありがとうございます。", "reading": "ありがとうございます。", "en": "Thank you." }
+        ]
+      },
+      {
+        "kind": "note",
+        "text": "何時 (なんじ) = 'what time'. Note the special readings: 4時 is よじ, 7時 is しちじ, 9時 is くじ."
+      }
+    ]
   }
 ]

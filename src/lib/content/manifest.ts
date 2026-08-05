@@ -33,6 +33,8 @@ export const manifestSchema = z.object({
   }),
   kanji: levelShardsSchema.optional(),
   vocab: levelShardsSchema.optional(),
+  /** Slim, all-levels index that powers dictionary search (much smaller than the shards). */
+  vocabIndex: shardRefSchema.optional(),
   grammar: levelShardsSchema.optional(),
   reading: shardRefSchema.optional(),
   listening: shardRefSchema.optional(),

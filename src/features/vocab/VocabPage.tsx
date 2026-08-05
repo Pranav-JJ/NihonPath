@@ -1,8 +1,8 @@
 import { useMemo, useRef, useState } from 'react'
 import { Check, Search } from 'lucide-react'
 import MiniSearch from 'minisearch'
-import { JLPT_LEVELS, type JlptLevel, type StudyStatus, type VocabWord } from '@/schemas'
-import { loadVocab, useContent } from '@/lib/content'
+import type { JlptLevel, StudyStatus, VocabIndexEntry, VocabWord } from '@/schemas'
+import { loadVocab, loadVocabIndex, useContent } from '@/lib/content'
 import { progressRepo } from '@/lib/db'
 import { useProgressStatus } from '@/features/review/use-progress-status'
 import { FlashcardSession } from '@/features/review/FlashcardSession'
@@ -91,19 +91,26 @@ function VocabDetail({
   )
 }
 
+interface WordLike {
+  id: string
+  term: string
+  reading: string
+  meanings: string[]
+}
+
 function VocabRow({
   word,
   status,
-  onSelect,
+  onClick,
 }: {
-  word: VocabWord
+  word: WordLike
   status: StudyStatus
-  onSelect: (w: VocabWord) => void
+  onClick: () => void
 }) {
   return (
     <button
       type="button"
-      onClick={() => onSelect(word)}
+      onClick={onClick}
       className="flex w-full items-center gap-3 px-4 py-3 text-left transition-colors hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
     >
       <span className={cn('h-2 w-2 shrink-0 rounded-full', DOT[status])} />
@@ -124,37 +131,44 @@ export function VocabPage() {
   const { data: vocab, loading } = useContent(() => loadVocab(level), [level])
   const { statusById, learned, refresh } = useProgressStatus('vocab')
 
-  // Cross-level dictionary index, built lazily on first search.
-  const [allWords, setAllWords] = useState<Map<string, VocabWord> | null>(null)
+  // Cross-level dictionary search uses the slim index (loaded lazily once).
+  const [index, setIndex] = useState<Map<string, VocabIndexEntry> | null>(null)
   const [indexing, setIndexing] = useState(false)
   const miniRef = useRef<MiniSearch | null>(null)
 
   const ensureIndex = async () => {
-    if (allWords || indexing) return
+    if (index || indexing) return
     setIndexing(true)
-    const lists = await Promise.all(JLPT_LEVELS.map((l) => loadVocab(l)))
-    const map = new Map<string, VocabWord>()
-    lists.flat().forEach((w) => map.set(w.id, w))
+    const entries = await loadVocabIndex()
+    const map = new Map<string, VocabIndexEntry>()
+    entries.forEach((e) => map.set(e.id, e))
     const ms = new MiniSearch({
       fields: ['term', 'reading', 'meanings'],
       storeFields: ['id'],
       searchOptions: { prefix: true, fuzzy: 0.2, combineWith: 'AND' },
     })
-    ms.addAll([...map.values()].map((w) => ({ ...w, meanings: w.meanings.join(' ') })))
+    ms.addAll(entries.map((e) => ({ ...e, meanings: e.meanings.join(' ') })))
     miniRef.current = ms
-    setAllWords(map)
+    setIndex(map)
     setIndexing(false)
   }
 
   const results = useMemo(() => {
     const q = query.trim()
-    if (!q || !miniRef.current || !allWords) return []
+    if (!q || !miniRef.current || !index) return []
     return miniRef.current
       .search(q)
       .slice(0, 60)
-      .map((r) => allWords.get(r.id as string))
-      .filter((w): w is VocabWord => Boolean(w))
-  }, [query, allWords])
+      .map((r) => index.get(r.id as string))
+      .filter((e): e is VocabIndexEntry => Boolean(e))
+  }, [query, index])
+
+  // Search results carry only slim data; load the full word (with examples) on open.
+  const openSearchResult = async (entry: VocabIndexEntry) => {
+    const words = await loadVocab(entry.level)
+    const full = words.find((w) => w.id === entry.id)
+    if (full) setSelected(full)
+  }
 
   const markKnown = async (w: VocabWord) => {
     await progressRepo.setStatus('vocab', w.id, 'known')
@@ -210,15 +224,19 @@ export function VocabPage() {
       {/* Search results (across all levels) */}
       {view === 'browse' && searching && (
         <>
-          {indexing && !allWords ? (
+          {indexing && !index ? (
             <p className="text-sm text-muted-foreground">Building dictionary index…</p>
           ) : results.length === 0 ? (
             <p className="text-sm text-muted-foreground">No matches for “{query}”.</p>
           ) : (
             <ul className="divide-y rounded-md border">
-              {results.map((w) => (
-                <li key={w.id}>
-                  <VocabRow word={w} status={statusById.get(w.id) ?? 'new'} onSelect={setSelected} />
+              {results.map((e) => (
+                <li key={e.id}>
+                  <VocabRow
+                    word={e}
+                    status={statusById.get(e.id) ?? 'new'}
+                    onClick={() => void openSearchResult(e)}
+                  />
                 </li>
               ))}
             </ul>
@@ -231,7 +249,11 @@ export function VocabPage() {
         <ul className="divide-y rounded-md border">
           {items.map((w) => (
             <li key={w.id}>
-              <VocabRow word={w} status={statusById.get(w.id) ?? 'new'} onSelect={setSelected} />
+              <VocabRow
+                word={w}
+                status={statusById.get(w.id) ?? 'new'}
+                onClick={() => setSelected(w)}
+              />
             </li>
           ))}
         </ul>

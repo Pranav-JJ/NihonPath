@@ -59,6 +59,14 @@ export type Kana = z.infer<typeof kanaSchema>
 
 /* ------------------------------------------------------------------- kanji */
 
+/** A common vocab word that uses a kanji, shown on the kanji detail. */
+export const kanjiExampleWordSchema = z.object({
+  term: z.string(),
+  reading: z.string(),
+  meaning: z.string(),
+})
+export type KanjiExampleWord = z.infer<typeof kanjiExampleWordSchema>
+
 export const kanjiSchema = z.object({
   id: z.string(), // usually the literal
   literal: z.string(), // '水'
@@ -70,7 +78,7 @@ export const kanjiSchema = z.object({
   jlpt: jlptLevelSchema.optional(), // unofficial estimate
   frequency: z.number().int().optional(), // corpus rank, lower = more common
   radicals: z.array(z.string()).default([]),
-  exampleWordIds: z.array(z.string()).default([]),
+  exampleWords: z.array(kanjiExampleWordSchema).default([]),
   sources: z.array(sourceRefSchema).default([]),
 })
 export type Kanji = z.infer<typeof kanjiSchema>
@@ -99,6 +107,16 @@ export const vocabWordSchema = z.object({
   sources: z.array(sourceRefSchema).default([]),
 })
 export type VocabWord = z.infer<typeof vocabWordSchema>
+
+/** Slim vocab record used only to power the cross-level dictionary search. */
+export const vocabIndexEntrySchema = z.object({
+  id: z.string(),
+  term: z.string(),
+  reading: z.string(),
+  meanings: z.array(z.string()),
+  level: jlptLevelSchema,
+})
+export type VocabIndexEntry = z.infer<typeof vocabIndexEntrySchema>
 
 /** Example sentence (Tatoeba or authored). License is carried per-item. */
 export const sentenceSchema = z.object({

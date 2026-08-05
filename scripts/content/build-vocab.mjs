@@ -144,12 +144,18 @@ kept.forEach((k, i) => {
 })
 
 const manifestVocab = {}
+const searchIndex = []
 for (const level of JLPT_LEVELS) {
   const items = byLevel[level]
   writeJson(`vocab/${level.toLowerCase()}.json`, items)
   manifestVocab[level] = { file: `vocab/${level.toLowerCase()}.json`, count: items.length }
+  for (const w of items) {
+    searchIndex.push({ id: w.id, term: w.term, reading: w.reading, meanings: w.meanings, level })
+  }
   console.log(`vocab ${level}: ${items.length}`)
 }
+// Slim all-levels index for dictionary search (no examples/sources → much smaller).
+writeJson('vocab/index.json', searchIndex)
 const withEx = kept.filter((k) => examplesByTerm.has(k.term)).length
-console.log(`examples attached to ${withEx}/${kept.length} words`)
+console.log(`examples attached to ${withEx}/${kept.length} words; search index: ${searchIndex.length}`)
 console.log('MANIFEST vocab:', JSON.stringify(manifestVocab))
