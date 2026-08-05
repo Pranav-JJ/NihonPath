@@ -1,5 +1,6 @@
 import { Check } from 'lucide-react'
-import type { Kana, StudyStatus } from '@/schemas'
+import type { Kana, StrokeMap, StudyStatus } from '@/schemas'
+import { loadStrokes, useContent } from '@/lib/content'
 import {
   Dialog,
   DialogContent,
@@ -9,6 +10,7 @@ import {
 } from '@/components/ui/dialog'
 import { Button } from '@/components/ui/button'
 import { SpeakButton } from '@/components/japanese/SpeakButton'
+import { StrokeOrderDiagram } from '@/components/japanese/StrokeOrderDiagram'
 
 interface KanaDetailDialogProps {
   kana: Kana | null
@@ -26,6 +28,13 @@ const VARIANT_LABEL: Record<Kana['variant'], string> = {
 
 /** Detail modal for a single kana: large glyph, romaji, TTS, and mark-as-known. */
 export function KanaDetailDialog({ kana, status, onOpenChange, onMarkKnown }: KanaDetailDialogProps) {
+  // Stroke data is loaded per syllabary and cached; combos (yōon) simply have none.
+  const { data: strokes } = useContent(
+    () => (kana ? loadStrokes(kana.type) : Promise.resolve<StrokeMap>({})),
+    [kana?.type],
+  )
+  const paths = kana ? (strokes?.[kana.kana] ?? []) : []
+
   return (
     <Dialog open={kana !== null} onOpenChange={onOpenChange}>
       <DialogContent className="max-w-sm">
@@ -49,6 +58,7 @@ export function KanaDetailDialog({ kana, status, onOpenChange, onMarkKnown }: Ka
               <p className="text-xs uppercase tracking-wide text-muted-foreground">
                 {VARIANT_LABEL[kana.variant]}
               </p>
+              {paths.length > 0 && <StrokeOrderDiagram paths={paths} />}
             </div>
 
             <Button

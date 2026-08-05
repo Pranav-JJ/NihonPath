@@ -6,6 +6,7 @@ import {
   kanjiSchema,
   listeningLessonSchema,
   readingPassageSchema,
+  strokeMapSchema,
   vocabIndexEntrySchema,
   vocabWordSchema,
   type EverydayLesson,
@@ -16,6 +17,7 @@ import {
   type Kanji,
   type ListeningLesson,
   type ReadingPassage,
+  type StrokeMap,
   type VocabIndexEntry,
   type VocabWord,
 } from '@/schemas'
@@ -142,4 +144,17 @@ export async function loadListening(): Promise<ListeningLesson[]> {
 export async function loadEveryday(): Promise<EverydayLesson[]> {
   const manifest = await loadManifest()
   return manifest.everyday ? loadShard(manifest.everyday.file, everydayLessonSchema) : []
+}
+
+/**
+ * Stroke-order data by convention path (strokes/<key>.json), e.g. "hiragana",
+ * "katakana", "kanji-n5". Returns {} if the file is absent so callers degrade
+ * gracefully when a set hasn't been generated yet.
+ */
+export async function loadStrokes(key: string): Promise<StrokeMap> {
+  try {
+    return await fetchAndValidate(`strokes/${key}.json`, strokeMapSchema)
+  } catch {
+    return {}
+  }
 }

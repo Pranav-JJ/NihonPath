@@ -25,9 +25,10 @@ export function AboutPage() {
             <strong>vocabulary</strong> from <strong>JMdict</strong> — both © the Electronic
             Dictionary Research and Development Group, used under{' '}
             <strong>CC BY-SA 4.0</strong>. Example sentences come from the{' '}
-            <strong>Tanaka Corpus</strong> (via Tatoeba) under <strong>CC BY 2.0 FR</strong>. This
-            derived data remains under its CC BY-SA / CC BY licenses (not MIT). Full details are in
-            the project&apos;s ATTRIBUTION file.
+            <strong>Tanaka Corpus</strong> (via Tatoeba) under <strong>CC BY 2.0 FR</strong>.
+            Stroke-order diagrams use <strong>KanjiVG</strong> (© Ulrich Apel) under{' '}
+            <strong>CC BY-SA 3.0</strong>. This derived data remains under its CC BY-SA / CC BY
+            licenses (not MIT). Full details are in the project&apos;s ATTRIBUTION file.
           </p>
           <p className="rounded-md border border-amber-500/40 bg-amber-500/10 p-3 text-xs">
             <strong>JLPT levels are unofficial estimates.</strong> The JLPT organizers have not

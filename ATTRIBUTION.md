@@ -28,6 +28,7 @@ repo under `content/vendor/*/raw/`.
 | **KANJIDIC2** (EDRDG) | Kanji meanings, readings, stroke counts, grades | **CC BY-SA 4.0** | Attribution + ShareAlike — derived kanji data stays CC BY-SA 4.0 |
 | **JMdict** (EDRDG) | Vocabulary terms, readings, meanings, POS | **CC BY-SA 4.0** | Attribution + ShareAlike — derived vocab data stays CC BY-SA 4.0 |
 | **Tanaka Corpus** (via Tatoeba / EDRDG) | Example sentences on vocab words | **CC BY 2.0 FR** | Attribution |
+| **KanjiVG** (© Ulrich Apel / the KanjiVG project) | Stroke-order data for kana & kanji (`public/data/strokes/`) | **CC BY-SA 3.0** | Attribution + ShareAlike |
 
 EDRDG materials are used under the [EDRDG License](https://www.edrdg.org/edrdg/licence.html).
 KANJIDIC2 and JMdict are the property of the [Electronic Dictionary Research and Development

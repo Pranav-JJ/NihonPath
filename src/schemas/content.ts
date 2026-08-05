@@ -46,6 +46,13 @@ export type KanaType = z.infer<typeof kanaTypeSchema>
 export const kanaVariantSchema = z.enum(['base', 'dakuten', 'handakuten', 'yoon'])
 export type KanaVariant = z.infer<typeof kanaVariantSchema>
 
+/**
+ * Stroke-order data (from KanjiVG): character → ordered list of SVG path `d`
+ * strings drawn on a 109×109 canvas.
+ */
+export const strokeMapSchema = z.record(z.string(), z.array(z.string()))
+export type StrokeMap = z.infer<typeof strokeMapSchema>
+
 export const kanaSchema = z.object({
   id: z.string(), // e.g. 'hiragana-a'
   kana: z.string(), // 'あ'
