@@ -1,7 +1,8 @@
 import { useState } from 'react'
 import { Check } from 'lucide-react'
-import type { JlptLevel, Kanji, StudyStatus } from '@/schemas'
-import { loadKanji, useContent } from '@/lib/content'
+import type { JlptLevel, Kanji, StrokeMap, StudyStatus } from '@/schemas'
+import { loadKanji, loadStrokes, useContent } from '@/lib/content'
+import { StrokeOrderDiagram } from '@/components/japanese/StrokeOrderDiagram'
 import { progressRepo } from '@/lib/db'
 import { useProgressStatus } from '@/features/review/use-progress-status'
 import { FlashcardSession } from '@/features/review/FlashcardSession'
@@ -34,9 +35,19 @@ function KanjiDetail({
   onOpenChange: (open: boolean) => void
   onMarkKnown: (k: Kanji) => void
 }) {
+  // Load stroke data for this kanji's level (cached per level); [] if unavailable.
+  const { data: strokes } = useContent(
+    () =>
+      kanji?.jlpt
+        ? loadStrokes(`kanji-${kanji.jlpt.toLowerCase()}`)
+        : Promise.resolve<StrokeMap>({}),
+    [kanji?.jlpt],
+  )
+  const paths = kanji ? (strokes?.[kanji.literal] ?? []) : []
+
   return (
     <Dialog open={kanji !== null} onOpenChange={onOpenChange}>
-      <DialogContent className="max-w-sm">
+      <DialogContent className="max-h-[85vh] max-w-sm overflow-y-auto">
         {kanji && (
           <>
             <DialogHeader>
@@ -44,7 +55,11 @@ function KanjiDetail({
               <DialogDescription className="sr-only">Kanji detail</DialogDescription>
             </DialogHeader>
             <div className="flex flex-col items-center gap-3 py-2">
-              <span className="font-jp text-8xl leading-none">{kanji.literal}</span>
+              {paths.length > 0 ? (
+                <StrokeOrderDiagram paths={paths} />
+              ) : (
+                <span className="font-jp text-8xl leading-none">{kanji.literal}</span>
+              )}
               <SpeakButton text={kanji.literal} size="icon" variant="outline" />
               <p className="text-center text-lg font-medium">{kanji.meanings.join(', ')}</p>
               <dl className="grid w-full grid-cols-[auto_1fr] gap-x-4 gap-y-1 text-sm">

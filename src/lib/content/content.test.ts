@@ -9,6 +9,7 @@ import {
   kanjiSchema,
   listeningLessonSchema,
   readingPassageSchema,
+  strokeMapSchema,
   vocabIndexEntrySchema,
   vocabWordSchema,
 } from '@/schemas'
@@ -58,5 +59,15 @@ describe('shipped content validates against schemas', () => {
 
   it('vocab search index', () => {
     if (manifest.vocabIndex) expectShard(manifest.vocabIndex, vocabIndexEntrySchema)
+  })
+
+  it('stroke-order data (KanjiVG) is valid and non-empty', () => {
+    for (const key of ['hiragana', 'katakana', 'kanji-n5']) {
+      const map = strokeMapSchema.parse(readJson(`strokes/${key}.json`))
+      const chars = Object.keys(map)
+      expect(chars.length).toBeGreaterThan(0)
+      // Every character must have at least one ordered stroke path.
+      expect(chars.every((c) => map[c]!.length > 0)).toBe(true)
+    }
   })
 })
