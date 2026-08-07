@@ -1,9 +1,11 @@
 import { useEffect, useMemo, useState } from 'react'
+import { Printer } from 'lucide-react'
 import type { Kana, KanaType, StrokeMap } from '@/schemas'
 import { loadKana, loadStrokes, useContent } from '@/lib/content'
 import { progressRepo } from '@/lib/db'
 import { useProgressStatus } from '@/features/review/use-progress-status'
 import { StrokeQuiz, type StrokeQuizItem } from '@/features/strokes'
+import { PracticeSheet } from '@/features/practice'
 import { Button } from '@/components/ui/button'
 import { KanaChart } from './KanaChart'
 import { KanaDetailDialog } from './KanaDetailDialog'
@@ -24,6 +26,7 @@ const META: Record<KanaType, { title: string; jp: string }> = {
 export function KanaPage({ type }: { type: KanaType }) {
   const { data: kana, loading, error } = useContent(() => loadKana(type), [type])
   const [view, setView] = useState<View>('chart')
+  const [sheetOpen, setSheetOpen] = useState(false)
   const [selected, setSelected] = useState<Kana | null>(null)
   // hiragana & katakana share the 'kana' type, so filter by id prefix.
   const { statusById, learned, refresh } = useProgressStatus('kana', `${type}-`)
@@ -66,19 +69,34 @@ export function KanaPage({ type }: { type: KanaType }) {
             {learned} / {total} learned
           </p>
         </div>
-        <div className="inline-flex rounded-md border p-0.5">
-          {VIEWS.map((v) => (
-            <Button
-              key={v.key}
-              size="sm"
-              variant={view === v.key ? 'secondary' : 'ghost'}
-              onClick={() => setView(v.key)}
-            >
-              {v.label}
-            </Button>
-          ))}
+        <div className="flex flex-wrap items-center gap-2">
+          <div className="inline-flex rounded-md border p-0.5">
+            {VIEWS.map((v) => (
+              <Button
+                key={v.key}
+                size="sm"
+                variant={view === v.key ? 'secondary' : 'ghost'}
+                onClick={() => setView(v.key)}
+              >
+                {v.label}
+              </Button>
+            ))}
+          </div>
+          <Button size="sm" variant="outline" onClick={() => setSheetOpen(true)} disabled={!kana}>
+            <Printer /> Practice sheet
+          </Button>
         </div>
       </header>
+
+      {sheetOpen && kana && (
+        <PracticeSheet
+          title={`${meta.title} ${meta.jp}`}
+          characters={kana
+            .filter((k) => k.variant !== 'yoon')
+            .map((k) => ({ char: k.kana, reading: k.romaji }))}
+          onClose={() => setSheetOpen(false)}
+        />
+      )}
 
       {loading && <p className="text-sm text-muted-foreground">Loading {meta.title}…</p>}
       {error && (

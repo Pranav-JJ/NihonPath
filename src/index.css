@@ -56,6 +56,28 @@
   }
 }
 
+/* Practice sheet: print only the .print-sheet overlay, nothing else. */
+@media print {
+  @page {
+    margin: 12mm;
+  }
+  body * {
+    visibility: hidden;
+  }
+  .print-sheet,
+  .print-sheet * {
+    visibility: visible;
+  }
+  .print-sheet {
+    position: absolute;
+    inset: 0;
+    overflow: visible;
+  }
+  .print-hide {
+    display: none !important;
+  }
+}
+
 @layer base {
   * {
     @apply border-border;

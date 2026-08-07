@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { Check } from 'lucide-react'
+import { Check, Printer } from 'lucide-react'
 import type { JlptLevel, Kanji, StrokeMap, StudyStatus } from '@/schemas'
 import { loadKanji, loadStrokes, useContent } from '@/lib/content'
 import { StrokeOrderDiagram } from '@/components/japanese/StrokeOrderDiagram'
@@ -7,6 +7,7 @@ import { progressRepo } from '@/lib/db'
 import { useProgressStatus } from '@/features/review/use-progress-status'
 import { FlashcardSession } from '@/features/review/FlashcardSession'
 import { StrokeQuiz, type StrokeQuizItem } from '@/features/strokes'
+import { PracticeSheet } from '@/features/practice'
 import { LevelTabs } from '@/components/LevelTabs'
 import { Button } from '@/components/ui/button'
 import {
@@ -118,6 +119,7 @@ function KanjiDetail({
 export function KanjiPage() {
   const [level, setLevel] = useState<JlptLevel>('N5')
   const [view, setView] = useState<'browse' | 'practice' | 'strokes'>('browse')
+  const [sheetOpen, setSheetOpen] = useState(false)
   const [selected, setSelected] = useState<Kanji | null>(null)
   const { data: kanji, loading } = useContent(() => loadKanji(level), [level])
   const { statusById, learned, refresh } = useProgressStatus('kanji')
@@ -165,8 +167,28 @@ export function KanjiPage() {
               Stroke quiz
             </Button>
           </div>
+          <Button
+            size="sm"
+            variant="outline"
+            onClick={() => setSheetOpen(true)}
+            disabled={items.length === 0}
+          >
+            <Printer /> Practice sheet
+          </Button>
         </div>
       </header>
+
+      {sheetOpen && items.length > 0 && (
+        <PracticeSheet
+          title={`Kanji 漢字 — ${level}`}
+          characters={items.map((k) => ({
+            char: k.literal,
+            reading: [...k.onyomi, ...k.kunyomi][0],
+            meaning: k.meanings[0],
+          }))}
+          onClose={() => setSheetOpen(false)}
+        />
+      )}
 
       {loading && <p className="text-sm text-muted-foreground">Loading…</p>}
       {!loading && items.length === 0 && (
