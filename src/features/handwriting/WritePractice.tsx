@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { ArrowRight, SkipForward } from 'lucide-react'
+import { ArrowRight, Eye, EyeOff, SkipForward } from 'lucide-react'
 import type { HandwritingChar, Rating, StudyItemType } from '@/schemas'
 import { reviewService } from '@/lib/srs'
 import { useSession } from '@/features/review/use-session'
@@ -36,6 +36,8 @@ interface WritePracticeProps {
 
 export function WritePractice({ items, type, leniency, showOutline, onExit }: WritePracticeProps) {
   const [session, setSession] = useState<WriteItem[] | null>(null)
+  // Per-session outline choice, seeded from settings; a "test mode" turns it off.
+  const [outline, setOutline] = useState(showOutline)
 
   if (session) {
     return (
@@ -43,7 +45,7 @@ export function WritePractice({ items, type, leniency, showOutline, onExit }: Wr
         items={session}
         type={type}
         leniency={leniency}
-        showOutline={showOutline}
+        showOutline={outline}
         onRestart={() => setSession(null)}
         onExit={onExit}
       />
@@ -57,6 +59,16 @@ export function WritePractice({ items, type, leniency, showOutline, onExit }: Wr
           Write each character stroke by stroke — every stroke is checked for order and shape.
           Fewer mistakes schedule it further out in your reviews.
         </p>
+        <Button
+          variant={outline ? 'ghost' : 'secondary'}
+          size="sm"
+          onClick={() => setOutline((o) => !o)}
+          aria-pressed={!outline}
+          title={outline ? 'Outline guide shown while writing' : 'Test mode: write from memory'}
+        >
+          {outline ? <Eye /> : <EyeOff />}
+          {outline ? 'Outline guide: on' : 'Test mode: no outline'}
+        </Button>
         <div className="flex flex-wrap justify-center gap-2">
           {SESSION_SIZES.filter((n) => n <= items.length).map((n) => (
             <Button key={n} onClick={() => setSession(shuffle(items).slice(0, n))}>
