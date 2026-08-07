@@ -1,12 +1,20 @@
-import { useEffect, useState } from 'react'
-import type { Kana, KanaType } from '@/schemas'
-import { loadKana, useContent } from '@/lib/content'
+import { useEffect, useMemo, useState } from 'react'
+import type { Kana, KanaType, StrokeMap } from '@/schemas'
+import { loadKana, loadStrokes, useContent } from '@/lib/content'
 import { progressRepo } from '@/lib/db'
 import { useProgressStatus } from '@/features/review/use-progress-status'
+import { StrokeQuiz, type StrokeQuizItem } from '@/features/strokes'
 import { Button } from '@/components/ui/button'
 import { KanaChart } from './KanaChart'
 import { KanaDetailDialog } from './KanaDetailDialog'
 import { KanaDrill } from './KanaDrill'
+
+type View = 'chart' | 'practice' | 'strokes'
+const VIEWS: { key: View; label: string }[] = [
+  { key: 'chart', label: 'Chart' },
+  { key: 'practice', label: 'Practice' },
+  { key: 'strokes', label: 'Stroke quiz' },
+]
 
 const META: Record<KanaType, { title: string; jp: string }> = {
   hiragana: { title: 'Hiragana', jp: 'ひらがな' },
@@ -15,10 +23,23 @@ const META: Record<KanaType, { title: string; jp: string }> = {
 
 export function KanaPage({ type }: { type: KanaType }) {
   const { data: kana, loading, error } = useContent(() => loadKana(type), [type])
-  const [view, setView] = useState<'chart' | 'practice'>('chart')
+  const [view, setView] = useState<View>('chart')
   const [selected, setSelected] = useState<Kana | null>(null)
   // hiragana & katakana share the 'kana' type, so filter by id prefix.
   const { statusById, learned, refresh } = useProgressStatus('kana', `${type}-`)
+
+  // Stroke data (loaded only for the stroke quiz).
+  const { data: strokes } = useContent(
+    () => (view === 'strokes' ? loadStrokes(type) : Promise.resolve<StrokeMap>({})),
+    [view, type],
+  )
+  const strokeItems = useMemo<StrokeQuizItem[]>(
+    () =>
+      (kana ?? [])
+        .filter((k) => strokes?.[k.kana]?.length)
+        .map((k) => ({ id: k.id, char: k.kana, label: k.romaji, paths: strokes![k.kana]! })),
+    [kana, strokes],
+  )
 
   // Re-pull progress whenever we return to the chart view.
   useEffect(() => {
@@ -46,20 +67,16 @@ export function KanaPage({ type }: { type: KanaType }) {
           </p>
         </div>
         <div className="inline-flex rounded-md border p-0.5">
-          <Button
-            size="sm"
-            variant={view === 'chart' ? 'secondary' : 'ghost'}
-            onClick={() => setView('chart')}
-          >
-            Chart
-          </Button>
-          <Button
-            size="sm"
-            variant={view === 'practice' ? 'secondary' : 'ghost'}
-            onClick={() => setView('practice')}
-          >
-            Practice
-          </Button>
+          {VIEWS.map((v) => (
+            <Button
+              key={v.key}
+              size="sm"
+              variant={view === v.key ? 'secondary' : 'ghost'}
+              onClick={() => setView(v.key)}
+            >
+              {v.label}
+            </Button>
+          ))}
         </div>
       </header>
 
@@ -81,6 +98,13 @@ export function KanaPage({ type }: { type: KanaType }) {
       )}
 
       {kana && view === 'practice' && <KanaDrill kana={kana} onExit={() => setView('chart')} />}
+
+      {view === 'strokes' &&
+        (strokeItems.length > 0 ? (
+          <StrokeQuiz items={strokeItems} type="kana" onExit={() => setView('chart')} />
+        ) : (
+          <p className="text-sm text-muted-foreground">Loading stroke data…</p>
+        ))}
     </div>
   )
 }

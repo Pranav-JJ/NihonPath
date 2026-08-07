@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useMemo, useState } from 'react'
 import { Check } from 'lucide-react'
 import type { JlptLevel, Kanji, StrokeMap, StudyStatus } from '@/schemas'
 import { loadKanji, loadStrokes, useContent } from '@/lib/content'
@@ -6,6 +6,7 @@ import { StrokeOrderDiagram } from '@/components/japanese/StrokeOrderDiagram'
 import { progressRepo } from '@/lib/db'
 import { useProgressStatus } from '@/features/review/use-progress-status'
 import { FlashcardSession } from '@/features/review/FlashcardSession'
+import { StrokeQuiz, type StrokeQuizItem } from '@/features/strokes'
 import { LevelTabs } from '@/components/LevelTabs'
 import { Button } from '@/components/ui/button'
 import {
@@ -116,10 +117,23 @@ function KanjiDetail({
 
 export function KanjiPage() {
   const [level, setLevel] = useState<JlptLevel>('N5')
-  const [view, setView] = useState<'browse' | 'practice'>('browse')
+  const [view, setView] = useState<'browse' | 'practice' | 'strokes'>('browse')
   const [selected, setSelected] = useState<Kanji | null>(null)
   const { data: kanji, loading } = useContent(() => loadKanji(level), [level])
   const { statusById, learned, refresh } = useProgressStatus('kanji')
+
+  // Stroke data for this level (loaded only for the stroke quiz).
+  const { data: strokes } = useContent(
+    () => (view === 'strokes' ? loadStrokes(`kanji-${level.toLowerCase()}`) : Promise.resolve<StrokeMap>({})),
+    [view, level],
+  )
+  const strokeItems = useMemo<StrokeQuizItem[]>(
+    () =>
+      (kanji ?? [])
+        .filter((k) => strokes?.[k.literal]?.length)
+        .map((k) => ({ id: k.id, char: k.literal, label: k.meanings[0] ?? '', paths: strokes![k.literal]! })),
+    [kanji, strokes],
+  )
 
   const markKnown = async (k: Kanji) => {
     await progressRepo.setStatus('kanji', k.id, 'known')
@@ -146,6 +160,9 @@ export function KanjiPage() {
             </Button>
             <Button size="sm" variant={view === 'practice' ? 'secondary' : 'ghost'} onClick={() => setView('practice')}>
               Practice
+            </Button>
+            <Button size="sm" variant={view === 'strokes' ? 'secondary' : 'ghost'} onClick={() => setView('strokes')}>
+              Stroke quiz
             </Button>
           </div>
         </div>
@@ -212,6 +229,14 @@ export function KanjiPage() {
           )}
         />
       )}
+
+      {items.length > 0 &&
+        view === 'strokes' &&
+        (strokeItems.length > 0 ? (
+          <StrokeQuiz items={strokeItems} type="kanji" onExit={() => setView('browse')} />
+        ) : (
+          <p className="text-sm text-muted-foreground">Loading stroke data…</p>
+        ))}
     </div>
   )
 }
