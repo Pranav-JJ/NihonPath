@@ -159,6 +159,35 @@ export function SettingsPage() {
 
       <Card>
         <CardHeader>
+          <CardTitle className="text-base">Handwriting</CardTitle>
+        </CardHeader>
+        <CardContent className="divide-y">
+          <Row label="Show outline guide" hint="Faint character to trace while writing">
+            <input
+              type="checkbox"
+              className="h-5 w-5"
+              checked={settings.handwriting.showOutline}
+              onChange={(e) => settings.setHandwriting({ showOutline: e.target.checked })}
+            />
+          </Row>
+          <Row
+            label={`Leniency (${settings.handwriting.leniency.toFixed(1)})`}
+            hint="Higher = more forgiving stroke checking"
+          >
+            <input
+              type="range"
+              min={0.5}
+              max={3}
+              step={0.1}
+              value={settings.handwriting.leniency}
+              onChange={(e) => settings.setHandwriting({ leniency: Number(e.target.value) })}
+            />
+          </Row>
+        </CardContent>
+      </Card>
+
+      <Card>
+        <CardHeader>
           <CardTitle className="text-base">Study goals</CardTitle>
         </CardHeader>
         <CardContent className="divide-y">

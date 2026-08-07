@@ -18,11 +18,20 @@ export const ttsSettingsSchema = z.object({
 })
 export type TtsSettings = z.infer<typeof ttsSettingsSchema>
 
+export const handwritingSettingsSchema = z.object({
+  /** hanzi-writer leniency; higher = more forgiving stroke checking. */
+  leniency: z.number().min(0.5).max(3).default(1.5),
+  /** Show a faint outline to trace while writing. */
+  showOutline: z.boolean().default(true),
+})
+export type HandwritingSettings = z.infer<typeof handwritingSettingsSchema>
+
 export const settingsSchema = z.object({
   theme: themeSchema.default('system'),
   showRomaji: z.boolean().default(true),
   showFurigana: z.boolean().default(true),
   tts: ttsSettingsSchema.default({}),
+  handwriting: handwritingSettingsSchema.default({}),
   dailyGoal: z.number().int().positive().default(20),
   reviewsPerSession: z.number().int().positive().default(20),
 })

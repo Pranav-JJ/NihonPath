@@ -3,6 +3,7 @@ import { persist, createJSONStorage } from 'zustand/middleware'
 import {
   defaultSettings,
   parseSettings,
+  type HandwritingSettings,
   type Settings,
   type Theme,
   type TtsSettings,
@@ -18,6 +19,7 @@ interface SettingsStore extends Settings {
   setShowRomaji: (value: boolean) => void
   setShowFurigana: (value: boolean) => void
   setTts: (patch: Partial<TtsSettings>) => void
+  setHandwriting: (patch: Partial<HandwritingSettings>) => void
   setDailyGoal: (value: number) => void
   setReviewsPerSession: (value: number) => void
   /** Replace all settings (used by import in M13). */
@@ -35,6 +37,7 @@ export const useSettingsStore = create<SettingsStore>()(
       setShowRomaji: (showRomaji) => set({ showRomaji }),
       setShowFurigana: (showFurigana) => set({ showFurigana }),
       setTts: (patch) => set({ tts: { ...get().tts, ...patch } }),
+      setHandwriting: (patch) => set({ handwriting: { ...get().handwriting, ...patch } }),
       setDailyGoal: (dailyGoal) => set({ dailyGoal }),
       setReviewsPerSession: (reviewsPerSession) => set({ reviewsPerSession }),
       replaceAll: (settings) => set({ ...settings }),
@@ -49,6 +52,7 @@ export const useSettingsStore = create<SettingsStore>()(
         showRomaji: state.showRomaji,
         showFurigana: state.showFurigana,
         tts: state.tts,
+        handwriting: state.handwriting,
         dailyGoal: state.dailyGoal,
         reviewsPerSession: state.reviewsPerSession,
       }),

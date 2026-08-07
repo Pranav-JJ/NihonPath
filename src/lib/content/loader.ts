@@ -4,6 +4,7 @@ import {
   grammarPointSchema,
   kanaSchema,
   kanjiSchema,
+  handwritingMapSchema,
   listeningLessonSchema,
   readingPassageSchema,
   strokeMapSchema,
@@ -11,6 +12,7 @@ import {
   vocabWordSchema,
   type EverydayLesson,
   type GrammarPoint,
+  type HandwritingMap,
   type JlptLevel,
   type Kana,
   type KanaType,
@@ -154,6 +156,15 @@ export async function loadEveryday(): Promise<EverydayLesson[]> {
 export async function loadStrokes(key: string): Promise<StrokeMap> {
   try {
     return await fetchAndValidate(`strokes/${key}.json`, strokeMapSchema)
+  } catch {
+    return {}
+  }
+}
+
+/** Handwriting (draw-and-check) data by convention path (handwriting/<key>.json). */
+export async function loadHandwriting(key: string): Promise<HandwritingMap> {
+  try {
+    return await fetchAndValidate(`handwriting/${key}.json`, handwritingMapSchema)
   } catch {
     return {}
   }

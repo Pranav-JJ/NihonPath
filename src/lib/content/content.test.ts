@@ -8,6 +8,7 @@ import {
   kanaSchema,
   kanjiSchema,
   listeningLessonSchema,
+  handwritingMapSchema,
   readingPassageSchema,
   strokeMapSchema,
   vocabIndexEntrySchema,
@@ -68,6 +69,16 @@ describe('shipped content validates against schemas', () => {
       expect(chars.length).toBeGreaterThan(0)
       // Every character must have at least one ordered stroke path.
       expect(chars.every((c) => map[c]!.length > 0)).toBe(true)
+    }
+  })
+
+  it('handwriting data (hanzi-writer format) is valid with matching strokes/medians', () => {
+    for (const key of ['hiragana', 'katakana', 'kanji-n5']) {
+      const map = handwritingMapSchema.parse(readJson(`handwriting/${key}.json`))
+      const chars = Object.values(map)
+      expect(chars.length).toBeGreaterThan(0)
+      // Each character needs one median list per stroke.
+      expect(chars.every((c) => c.strokes.length > 0 && c.strokes.length === c.medians.length)).toBe(true)
     }
   })
 })

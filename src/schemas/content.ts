@@ -53,6 +53,20 @@ export type KanaVariant = z.infer<typeof kanaVariantSchema>
 export const strokeMapSchema = z.record(z.string(), z.array(z.string()))
 export type StrokeMap = z.infer<typeof strokeMapSchema>
 
+/**
+ * hanzi-writer handwriting data (derived from KanjiVG): character →
+ * { strokes: SVG paths, medians: [x,y] points per stroke } in hanzi-writer's
+ * coordinate space. Powers draw-and-check practice.
+ */
+export const handwritingCharSchema = z.object({
+  strokes: z.array(z.string()),
+  medians: z.array(z.array(z.tuple([z.number(), z.number()]))),
+})
+export type HandwritingChar = z.infer<typeof handwritingCharSchema>
+
+export const handwritingMapSchema = z.record(z.string(), handwritingCharSchema)
+export type HandwritingMap = z.infer<typeof handwritingMapSchema>
+
 export const kanaSchema = z.object({
   id: z.string(), // e.g. 'hiragana-a'
   kana: z.string(), // 'あ'

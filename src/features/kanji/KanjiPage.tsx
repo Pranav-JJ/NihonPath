@@ -1,12 +1,14 @@
 import { useMemo, useState } from 'react'
 import { Check, Printer } from 'lucide-react'
-import type { JlptLevel, Kanji, StrokeMap, StudyStatus } from '@/schemas'
-import { loadKanji, loadStrokes, useContent } from '@/lib/content'
+import type { HandwritingMap, JlptLevel, Kanji, StrokeMap, StudyStatus } from '@/schemas'
+import { loadHandwriting, loadKanji, loadStrokes, useContent } from '@/lib/content'
 import { StrokeOrderDiagram } from '@/components/japanese/StrokeOrderDiagram'
 import { progressRepo } from '@/lib/db'
+import { useSettingsStore } from '@/stores/settings-store'
 import { useProgressStatus } from '@/features/review/use-progress-status'
 import { FlashcardSession } from '@/features/review/FlashcardSession'
 import { StrokeQuiz, type StrokeQuizItem } from '@/features/strokes'
+import { WritePractice, type WriteItem } from '@/features/handwriting'
 import { PracticeSheet } from '@/features/practice'
 import { LevelTabs } from '@/components/LevelTabs'
 import { Button } from '@/components/ui/button'
@@ -118,7 +120,7 @@ function KanjiDetail({
 
 export function KanjiPage() {
   const [level, setLevel] = useState<JlptLevel>('N5')
-  const [view, setView] = useState<'browse' | 'practice' | 'strokes'>('browse')
+  const [view, setView] = useState<'browse' | 'practice' | 'strokes' | 'write'>('browse')
   const [sheetOpen, setSheetOpen] = useState(false)
   const [selected, setSelected] = useState<Kanji | null>(null)
   const { data: kanji, loading } = useContent(() => loadKanji(level), [level])
@@ -135,6 +137,20 @@ export function KanjiPage() {
         .filter((k) => strokes?.[k.literal]?.length)
         .map((k) => ({ id: k.id, char: k.literal, label: k.meanings[0] ?? '', paths: strokes![k.literal]! })),
     [kanji, strokes],
+  )
+
+  // Handwriting data for this level (loaded only for the write practice).
+  const { data: handwriting } = useContent(
+    () => (view === 'write' ? loadHandwriting(`kanji-${level.toLowerCase()}`) : Promise.resolve<HandwritingMap>({})),
+    [view, level],
+  )
+  const hw = useSettingsStore((s) => s.handwriting)
+  const writeItems = useMemo<WriteItem[]>(
+    () =>
+      (kanji ?? [])
+        .filter((k) => handwriting?.[k.literal])
+        .map((k) => ({ id: k.id, char: k.literal, label: k.meanings[0] ?? '', data: handwriting![k.literal]! })),
+    [kanji, handwriting],
   )
 
   const markKnown = async (k: Kanji) => {
@@ -165,6 +181,9 @@ export function KanjiPage() {
             </Button>
             <Button size="sm" variant={view === 'strokes' ? 'secondary' : 'ghost'} onClick={() => setView('strokes')}>
               Stroke quiz
+            </Button>
+            <Button size="sm" variant={view === 'write' ? 'secondary' : 'ghost'} onClick={() => setView('write')}>
+              Write
             </Button>
           </div>
           <Button
@@ -258,6 +277,20 @@ export function KanjiPage() {
           <StrokeQuiz items={strokeItems} type="kanji" onExit={() => setView('browse')} />
         ) : (
           <p className="text-sm text-muted-foreground">Loading stroke data…</p>
+        ))}
+
+      {items.length > 0 &&
+        view === 'write' &&
+        (writeItems.length > 0 ? (
+          <WritePractice
+            items={writeItems}
+            type="kanji"
+            leniency={hw.leniency}
+            showOutline={hw.showOutline}
+            onExit={() => setView('browse')}
+          />
+        ) : (
+          <p className="text-sm text-muted-foreground">Loading handwriting data…</p>
         ))}
     </div>
   )
