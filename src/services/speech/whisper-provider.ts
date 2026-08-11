@@ -7,32 +7,34 @@ type Transcriber = (
   opts: Record<string, unknown>,
 ) => Promise<{ text: string }>
 
-type Dtype = 'q8' | 'fp32' | 'fp16' | 'q4' | 'int8'
+type Dtype = 'fp32' | 'fp16' | 'q8' | 'q4' | 'int8'
+type Device = 'wasm' | 'webgpu'
 
 export interface WhisperOptions {
-  /** Swappable: 'Xenova/whisper-tiny' now, 'Xenova/whisper-base' later. */
+  /** Swappable: 'Xenova/whisper-tiny' now, whisper-base later. */
   modelId?: string
-  /** Quantisation dtype (q8 keeps whisper-tiny small). */
+  /** Undefined = library default precision (safest for correctness). */
   dtype?: Dtype
+  /** Undefined = library default device (WASM). */
+  device?: Device
 }
 
 /**
- * Whisper ASR via @huggingface/transformers, running on WebGPU when available
- * (falls back to WASM). Japanese, fully on-device.
- *
- * SPIKE NOTE: model + ORT wasm currently download from the transformers.js
- * default host on first use. Audio still never leaves the device. Self-hosting
- * those static files (offline, zero third-party) is the next milestone.
+ * Whisper ASR via @huggingface/transformers, fully on-device (audio never
+ * leaves the browser). Model/precision/device are configurable so we can find
+ * the best accuracy/speed trade-off and later swap tiny→base.
  */
 export class WhisperProvider implements SpeechProvider {
   readonly id = 'whisper'
   private transcriber: Transcriber | null = null
-  private readonly modelId: string
-  private readonly dtype: Dtype
+  readonly modelId: string
+  private readonly dtype?: Dtype
+  private readonly device?: Device
 
   constructor(opts: WhisperOptions = {}) {
     this.modelId = opts.modelId ?? 'Xenova/whisper-tiny'
-    this.dtype = opts.dtype ?? 'q8'
+    this.dtype = opts.dtype
+    this.device = opts.device
   }
 
   isLoaded(): boolean {
@@ -42,11 +44,9 @@ export class WhisperProvider implements SpeechProvider {
   async load(onProgress?: (p: LoadProgress) => void): Promise<void> {
     if (this.transcriber) return
     const { pipeline } = await import('@huggingface/transformers')
-    const device =
-      typeof navigator !== 'undefined' && 'gpu' in navigator ? 'webgpu' : 'wasm'
     const transcriber = await pipeline('automatic-speech-recognition', this.modelId, {
       dtype: this.dtype,
-      device,
+      device: this.device,
       progress_callback: onProgress as ((p: unknown) => void) | undefined,
     })
     this.transcriber = transcriber as unknown as Transcriber
@@ -58,6 +58,10 @@ export class WhisperProvider implements SpeechProvider {
       language: 'japanese',
       task: 'transcribe',
       chunk_length_s: 30,
+      return_timestamps: false,
+      // Guard against the runaway multilingual-repetition failure mode.
+      no_repeat_ngram_size: 3,
+      temperature: 0,
     })
     return (out.text ?? '').trim()
   }
