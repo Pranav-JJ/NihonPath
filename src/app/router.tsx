@@ -23,6 +23,10 @@ const SettingsPage = lazy(() => import('@/features/settings').then((m) => ({ def
 const AboutPage = lazy(() => import('@/features/about').then((m) => ({ default: m.AboutPage })))
 const JlptHubPage = lazy(() => import('@/features/jlpt').then((m) => ({ default: m.JlptHubPage })))
 const JlptLevelPage = lazy(() => import('@/features/jlpt').then((m) => ({ default: m.JlptLevelPage })))
+// Hidden spike (not in nav): #/speak-spike
+const SpeakSpikePage = lazy(() =>
+  import('@/features/speak/SpeakSpikePage').then((m) => ({ default: m.SpeakSpikePage })),
+)
 
 const IMPLEMENTED: Record<string, ReactNode> = {
   '/': <DashboardPage />,
@@ -68,6 +72,10 @@ export const router = createHashRouter([
   {
     path: '/',
     element: <AppLayout />,
-    children: [...featureRoutes, { path: '*', element: <NotFound /> }],
+    children: [
+      ...featureRoutes,
+      { path: 'speak-spike', element: <SpeakSpikePage /> },
+      { path: '*', element: <NotFound /> },
+    ],
   },
 ])

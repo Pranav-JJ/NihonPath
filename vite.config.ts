@@ -38,6 +38,8 @@ export default defineConfig({
       workbox: {
         // Precache the app shell + code-split chunks so the app boots fully offline.
         globPatterns: ['**/*.{js,css,html,svg,woff2}'],
+        // Keep the heavy, opt-in speech engine out of the precache (loaded on demand).
+        globIgnores: ['**/transformers*.js'],
         // Hash router serves everything from index.html; fall back there for any navigation.
         navigateFallback: `${BASE}index.html`,
         cleanupOutdatedCaches: true,
@@ -64,5 +66,10 @@ export default defineConfig({
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url)),
     },
+  },
+  optimizeDeps: {
+    // transformers.js (+ onnxruntime) is heavy and dynamically imported only in
+    // the speech feature; don't pre-bundle it into the dev/optimizer graph.
+    exclude: ['@huggingface/transformers'],
   },
 })
