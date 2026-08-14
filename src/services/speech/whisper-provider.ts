@@ -43,7 +43,16 @@ export class WhisperProvider implements SpeechProvider {
 
   async load(onProgress?: (p: LoadProgress) => void): Promise<void> {
     if (this.transcriber) return
-    const { pipeline } = await import('@huggingface/transformers')
+    const tf = await import('@huggingface/transformers')
+    // Load from our self-hosted files (offline, no third-party); remote stays a
+    // fallback for any file/model we don't host (e.g. whisper-base).
+    const base = import.meta.env.BASE_URL
+    tf.env.allowLocalModels = true
+    tf.env.localModelPath = `${base}models/`
+    if (tf.env.backends?.onnx?.wasm) {
+      tf.env.backends.onnx.wasm.wasmPaths = `${base}ort/`
+    }
+    const { pipeline } = tf
     const transcriber = await pipeline('automatic-speech-recognition', this.modelId, {
       dtype: this.dtype,
       device: this.device,

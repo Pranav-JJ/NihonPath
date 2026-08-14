@@ -2,3 +2,7 @@
 * text=auto eol=lf
 *.png binary
 *.svg text eol=lf
+# Binary model / runtime assets must never be EOL-normalized (would corrupt them).
+*.onnx binary
+*.wasm binary
+*.bin binary

@@ -19,13 +19,20 @@ export const MODEL_SIZE_MB: Record<SpeechSettings['model'], number> = {
 }
 
 export function getSpeechProvider(settings: SpeechSettings): WhisperProvider {
-  const key = `${settings.model}:${settings.device}`
+  // Resolve 'auto', then pick a device-appropriate precision that we self-host:
+  // WebGPU → fp16, WASM → q8. (fp32 can't be self-hosted; see fetch script.)
+  const wantGpu =
+    settings.device === 'webgpu' ||
+    (settings.device === 'auto' && typeof navigator !== 'undefined' && 'gpu' in navigator)
+  const device = wantGpu ? 'webgpu' : 'wasm'
+  const dtype = wantGpu ? 'fp16' : 'q8'
+
+  const key = `${settings.model}:${device}:${dtype}`
   if (current?.key !== key) {
-    const provider = new WhisperProvider({
-      modelId: MODEL_IDS[settings.model],
-      ...(settings.device !== 'auto' ? { device: settings.device } : {}),
-    })
-    current = { key, provider }
+    current = {
+      key,
+      provider: new WhisperProvider({ modelId: MODEL_IDS[settings.model], device, dtype }),
+    }
   }
   return current.provider
 }

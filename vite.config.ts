@@ -54,6 +54,17 @@ export default defineConfig({
               expiration: { maxEntries: 200, maxAgeSeconds: 60 * 60 * 24 * 30 },
             },
           },
+          {
+            // Self-hosted speech model + onnxruntime wasm: cache once for offline use.
+            urlPattern: ({ url }) =>
+              url.pathname.includes('/models/') || url.pathname.includes('/ort/'),
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'jlh-speech',
+              expiration: { maxEntries: 40, maxAgeSeconds: 60 * 60 * 24 * 90 },
+              cacheableResponse: { statuses: [0, 200] },
+            },
+          },
         ],
       },
       devOptions: {
