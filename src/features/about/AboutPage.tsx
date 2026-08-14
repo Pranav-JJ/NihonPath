@@ -44,8 +44,10 @@ export function AboutPage() {
         </CardHeader>
         <CardContent className="text-sm text-muted-foreground">
           React, React Router, Tailwind CSS, Radix UI, lucide-react, Dexie, Zustand, Zod, ts-fsrs,
-          and vite-plugin-pwa — all open source. Pronunciation uses your browser's built-in
-          text-to-speech.
+          hanzi-writer, and vite-plugin-pwa — all open source. Text-to-speech uses your browser's
+          built-in voices. Optional pronunciation practice runs OpenAI Whisper (MIT) on-device via
+          transformers.js (Apache-2.0) — <strong>your microphone audio is transcribed in the browser
+          and never uploaded</strong>.
         </CardContent>
       </Card>
     </div>

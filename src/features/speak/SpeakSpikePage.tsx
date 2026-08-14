@@ -19,7 +19,7 @@ const TARGETS: Target[] = [
   { label: 'Sentence — わたしは学生です', mode: 'sentence', forms: ['わたしは学生です', 'わたしはがくせいです'] },
 ]
 
-const MODELS = ['Xenova/whisper-tiny', 'Xenova/whisper-base', 'onnx-community/whisper-base']
+const MODELS = ['Xenova/whisper-tiny', 'Xenova/whisper-base']
 const DEVICES = ['auto', 'wasm', 'webgpu'] as const
 const DTYPES = ['default', 'fp32', 'fp16', 'q8', 'q4'] as const
 
@@ -84,28 +84,26 @@ export function SpeakSpikePage() {
   }
 
   const toggleRecord = async () => {
-    if (!providerRef.current) return
-    if (!recording) {
-      recorderRef.current = new MicRecorder()
-      try {
-        await recorderRef.current.start()
-        setRecording(true)
-        setResult(null)
-        setDiag('')
-        setStatus('Recording… read the target aloud, then press Stop.')
-      } catch {
-        setStatus('Microphone permission denied or unavailable.')
-      }
+    const provider = providerRef.current
+    if (!provider) return
+    if (recording) {
+      recorderRef.current?.stop() // force auto-stop early
       return
     }
-    setRecording(false)
-    setBusy(true)
-    setStatus('Transcribing on-device…')
+    const rec = new MicRecorder()
+    recorderRef.current = rec
+    setResult(null)
+    setDiag('')
+    setRecording(true)
+    setStatus('Recording… speak, it auto-stops on silence (or press Stop).')
     try {
-      const audio = await recorderRef.current!.stop()
+      const audio = await rec.record({})
+      setRecording(false)
+      setBusy(true)
+      setStatus('Transcribing on-device…')
       const a = analyze(audio)
       const t0 = performance.now()
-      const heard = await providerRef.current.transcribe(audio)
+      const heard = await provider.transcribe(audio)
       const ms = Math.round(performance.now() - t0)
       setResult(matchJapanese(heard, target.forms, { mode: target.mode }))
       setDiag(
@@ -115,6 +113,7 @@ export function SpeakSpikePage() {
     } catch (e) {
       setStatus(`Error: ${e instanceof Error ? e.message : String(e)}`)
     } finally {
+      setRecording(false)
       setBusy(false)
     }
   }

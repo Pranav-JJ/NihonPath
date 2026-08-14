@@ -26,12 +26,21 @@ export const handwritingSettingsSchema = z.object({
 })
 export type HandwritingSettings = z.infer<typeof handwritingSettingsSchema>
 
+export const speechSettingsSchema = z.object({
+  /** Opt-in: pronunciation practice downloads an on-device model on first use. */
+  enabled: z.boolean().default(false),
+  model: z.enum(['tiny', 'base']).default('tiny'),
+  device: z.enum(['auto', 'webgpu', 'wasm']).default('auto'),
+})
+export type SpeechSettings = z.infer<typeof speechSettingsSchema>
+
 export const settingsSchema = z.object({
   theme: themeSchema.default('system'),
   showRomaji: z.boolean().default(true),
   showFurigana: z.boolean().default(true),
   tts: ttsSettingsSchema.default({}),
   handwriting: handwritingSettingsSchema.default({}),
+  speech: speechSettingsSchema.default({}),
   dailyGoal: z.number().int().positive().default(20),
   reviewsPerSession: z.number().int().positive().default(20),
 })

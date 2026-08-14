@@ -6,6 +6,7 @@ import { loadVocab, loadVocabIndex, useContent } from '@/lib/content'
 import { progressRepo } from '@/lib/db'
 import { useProgressStatus } from '@/features/review/use-progress-status'
 import { FlashcardSession } from '@/features/review/FlashcardSession'
+import { SpeakPractice, type SpeakItem } from '@/features/speak'
 import { LevelTabs } from '@/components/LevelTabs'
 import { Button } from '@/components/ui/button'
 import {
@@ -125,7 +126,7 @@ function VocabRow({
 
 export function VocabPage() {
   const [level, setLevel] = useState<JlptLevel>('N5')
-  const [view, setView] = useState<'browse' | 'practice'>('browse')
+  const [view, setView] = useState<'browse' | 'practice' | 'speak'>('browse')
   const [selected, setSelected] = useState<VocabWord | null>(null)
   const [query, setQuery] = useState('')
   const { data: vocab, loading } = useContent(() => loadVocab(level), [level])
@@ -198,6 +199,9 @@ export function VocabPage() {
             </Button>
             <Button size="sm" variant={view === 'practice' ? 'secondary' : 'ghost'} onClick={() => setView('practice')}>
               Practice
+            </Button>
+            <Button size="sm" variant={view === 'speak' ? 'secondary' : 'ghost'} onClick={() => setView('speak')}>
+              Speak
             </Button>
           </div>
         </div>
@@ -280,6 +284,23 @@ export function VocabPage() {
               <p className="text-lg font-medium">{w.meanings.join('; ')}</p>
             </div>
           )}
+        />
+      )}
+
+      {view === 'speak' && items.length > 0 && (
+        <SpeakPractice
+          items={items.map<SpeakItem>((w) => ({
+            id: w.id,
+            prompt: w.term,
+            sub: w.meanings.join('; '),
+            forms: [w.term, w.reading, ...(w.romaji ? [w.romaji] : [])],
+          }))}
+          type="vocab"
+          mode="word"
+          onExit={() => {
+            setView('browse')
+            void refresh()
+          }}
         />
       )}
 

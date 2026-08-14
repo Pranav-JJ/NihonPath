@@ -5,6 +5,7 @@ import {
   parseSettings,
   type HandwritingSettings,
   type Settings,
+  type SpeechSettings,
   type Theme,
   type TtsSettings,
 } from '@/schemas'
@@ -20,6 +21,7 @@ interface SettingsStore extends Settings {
   setShowFurigana: (value: boolean) => void
   setTts: (patch: Partial<TtsSettings>) => void
   setHandwriting: (patch: Partial<HandwritingSettings>) => void
+  setSpeech: (patch: Partial<SpeechSettings>) => void
   setDailyGoal: (value: number) => void
   setReviewsPerSession: (value: number) => void
   /** Replace all settings (used by import in M13). */
@@ -38,6 +40,7 @@ export const useSettingsStore = create<SettingsStore>()(
       setShowFurigana: (showFurigana) => set({ showFurigana }),
       setTts: (patch) => set({ tts: { ...get().tts, ...patch } }),
       setHandwriting: (patch) => set({ handwriting: { ...get().handwriting, ...patch } }),
+      setSpeech: (patch) => set({ speech: { ...get().speech, ...patch } }),
       setDailyGoal: (dailyGoal) => set({ dailyGoal }),
       setReviewsPerSession: (reviewsPerSession) => set({ reviewsPerSession }),
       replaceAll: (settings) => set({ ...settings }),
@@ -53,6 +56,7 @@ export const useSettingsStore = create<SettingsStore>()(
         showFurigana: state.showFurigana,
         tts: state.tts,
         handwriting: state.handwriting,
+        speech: state.speech,
         dailyGoal: state.dailyGoal,
         reviewsPerSession: state.reviewsPerSession,
       }),

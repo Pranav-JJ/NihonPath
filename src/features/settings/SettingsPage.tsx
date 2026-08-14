@@ -188,6 +188,48 @@ export function SettingsPage() {
 
       <Card>
         <CardHeader>
+          <CardTitle className="text-base">Pronunciation (speech)</CardTitle>
+        </CardHeader>
+        <CardContent className="divide-y">
+          <Row
+            label="Enable"
+            hint="On-device only — audio is never uploaded. Downloads a model on first use."
+          >
+            <input
+              type="checkbox"
+              className="h-5 w-5"
+              checked={settings.speech.enabled}
+              onChange={(e) => settings.setSpeech({ enabled: e.target.checked })}
+            />
+          </Row>
+          <Row label="Model" hint="tiny = faster & smaller · base = more accurate & larger">
+            <select
+              className="rounded-md border bg-background px-2 py-1 text-sm"
+              value={settings.speech.model}
+              onChange={(e) => settings.setSpeech({ model: e.target.value as 'tiny' | 'base' })}
+            >
+              <option value="tiny">Whisper tiny</option>
+              <option value="base">Whisper base</option>
+            </select>
+          </Row>
+          <Row label="Device" hint="auto uses WebGPU when available, else WASM">
+            <select
+              className="rounded-md border bg-background px-2 py-1 text-sm"
+              value={settings.speech.device}
+              onChange={(e) =>
+                settings.setSpeech({ device: e.target.value as 'auto' | 'webgpu' | 'wasm' })
+              }
+            >
+              <option value="auto">Auto</option>
+              <option value="webgpu">WebGPU</option>
+              <option value="wasm">WASM</option>
+            </select>
+          </Row>
+        </CardContent>
+      </Card>
+
+      <Card>
+        <CardHeader>
           <CardTitle className="text-base">Study goals</CardTitle>
         </CardHeader>
         <CardContent className="divide-y">
