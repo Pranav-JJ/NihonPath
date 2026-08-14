@@ -1,18 +1,21 @@
 import { useState } from 'react'
-import { ArrowLeft, Volume2 } from 'lucide-react'
+import { ArrowLeft, Mic, Volume2 } from 'lucide-react'
 import type { ReadingPassage } from '@/schemas'
 import { loadReading, useContent } from '@/lib/content'
 import { useSettingsStore } from '@/stores/settings-store'
 import { FuriganaText } from '@/components/japanese/FuriganaText'
 import { ComprehensionQuiz } from '@/components/japanese/ComprehensionQuiz'
 import { SpeakButton } from '@/components/japanese/SpeakButton'
+import { SpeakPractice, type SpeakItem } from '@/features/speak'
 import { Button } from '@/components/ui/button'
 
 function PassageReader({ passage, onBack }: { passage: ReadingPassage; onBack: () => void }) {
   const showFurigana = useSettingsStore((s) => s.showFurigana)
   const setShowFurigana = useSettingsStore((s) => s.setShowFurigana)
   const [showTranslation, setShowTranslation] = useState(false)
+  const [speaking, setSpeaking] = useState(false)
   const plainText = passage.segments.map((s) => s.text).join('')
+  const kanaReading = passage.segments.map((s) => s.reading ?? s.text).join('')
 
   return (
     <article className="flex flex-col gap-5">
@@ -25,6 +28,13 @@ function PassageReader({ passage, onBack }: { passage: ReadingPassage; onBack: (
             {showFurigana ? 'Hide furigana' : 'Show furigana'}
           </Button>
           <SpeakButton text={plainText} size="sm" variant="outline" label="Read aloud" />
+          <Button
+            size="sm"
+            variant={speaking ? 'secondary' : 'outline'}
+            onClick={() => setSpeaking((v) => !v)}
+          >
+            <Mic /> Practice speaking
+          </Button>
         </div>
       </div>
 
@@ -33,6 +43,21 @@ function PassageReader({ passage, onBack }: { passage: ReadingPassage; onBack: (
       <p className="text-2xl leading-loose">
         <FuriganaText segments={passage.segments} showFurigana={showFurigana} />
       </p>
+
+      {speaking && (
+        <SpeakPractice
+          mode="sentence"
+          onExit={() => setSpeaking(false)}
+          items={[
+            {
+              id: passage.id,
+              prompt: plainText,
+              sub: 'Read the whole passage aloud',
+              forms: [plainText, kanaReading],
+            } satisfies SpeakItem,
+          ]}
+        />
+      )}
 
       {passage.translation && (
         <div>

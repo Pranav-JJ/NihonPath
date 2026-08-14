@@ -31,7 +31,8 @@ function ratingFor(result: MatchResult | null): Rating {
 
 interface SpeakPracticeProps {
   items: SpeakItem[]
-  type: StudyItemType
+  /** SRS category; omit for practice that shouldn't schedule reviews (e.g. reading). */
+  type?: StudyItemType
   mode: 'word' | 'sentence'
   onExit: () => void
 }
@@ -126,15 +127,18 @@ function SpeakRunner({
 }: {
   items: SpeakItem[]
   provider: ReturnType<typeof getSpeechProvider>
-  type: StudyItemType
+  type?: StudyItemType
   mode: 'word' | 'sentence'
   onRestart: () => void
   onExit: () => void
 }) {
   const dailyGoal = useSettingsStore((s) => s.dailyGoal)
+  // Sentences take longer to read aloud than single words.
+  const maxMs = mode === 'sentence' ? 15000 : 8000
   const { current, index, total, done, summary, submit } = useSession(items, {
     getKey: (it) => it.id,
     onGrade: async (it, rating) => {
+      if (!type) return
       const card = await reviewService.ensureCard(type, it.id)
       await reviewService.gradeCard(card, rating, dailyGoal)
     },
@@ -178,7 +182,7 @@ function SpeakRunner({
     setResult(null)
     setPhase('recording')
     try {
-      const audio = await rec.record({})
+      const audio = await rec.record({ maxMs })
       setPhase('thinking')
       const heard = await provider.transcribe(audio)
       setResult(matchJapanese(heard, current.forms, { mode }))
