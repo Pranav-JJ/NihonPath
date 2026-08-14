@@ -11,10 +11,10 @@ import { toHiragana } from 'wanakana'
 
 /** Fold to a comparable form: katakana/romaji → hiragana; drop spaces & punctuation. */
 export function normalizeJa(input: string): string {
-  return toHiragana(input, { passRomaji: false })
-    .replace(/[\s　]/g, '')
-    .replace(/[、。，．・！？!?.,「」『』（）()＝=~〜…]/g, '')
-    .toLowerCase()
+  // Strip whitespace, punctuation, and KANJIDIC okurigana/prefix markers ('.', '-')
+  // BEFORE converting — otherwise wanakana turns '-' into the long-vowel mark 'ー'.
+  const cleaned = input.replace(/[\s　、。，．・！？!?.,「」『』（）()＝=~〜…\-－−]/g, '')
+  return toHiragana(cleaned, { passRomaji: false }).toLowerCase()
 }
 
 function levenshtein(a: string, b: string): number {

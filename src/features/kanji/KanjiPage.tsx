@@ -9,6 +9,7 @@ import { useProgressStatus } from '@/features/review/use-progress-status'
 import { FlashcardSession } from '@/features/review/FlashcardSession'
 import { StrokeQuiz, type StrokeQuizItem } from '@/features/strokes'
 import { WritePractice, type WriteItem } from '@/features/handwriting'
+import { SpeakPractice, type SpeakItem } from '@/features/speak'
 import { PracticeSheet } from '@/features/practice'
 import { LevelTabs } from '@/components/LevelTabs'
 import { Button } from '@/components/ui/button'
@@ -120,7 +121,7 @@ function KanjiDetail({
 
 export function KanjiPage() {
   const [level, setLevel] = useState<JlptLevel>('N5')
-  const [view, setView] = useState<'browse' | 'practice' | 'strokes' | 'write'>('browse')
+  const [view, setView] = useState<'browse' | 'practice' | 'strokes' | 'write' | 'speak'>('browse')
   const [sheetOpen, setSheetOpen] = useState(false)
   const [selected, setSelected] = useState<Kanji | null>(null)
   const { data: kanji, loading } = useContent(() => loadKanji(level), [level])
@@ -184,6 +185,9 @@ export function KanjiPage() {
             </Button>
             <Button size="sm" variant={view === 'write' ? 'secondary' : 'ghost'} onClick={() => setView('write')}>
               Write
+            </Button>
+            <Button size="sm" variant={view === 'speak' ? 'secondary' : 'ghost'} onClick={() => setView('speak')}>
+              Speak
             </Button>
           </div>
           <Button
@@ -292,6 +296,21 @@ export function KanjiPage() {
         ) : (
           <p className="text-sm text-muted-foreground">Loading handwriting data…</p>
         ))}
+
+      {items.length > 0 && view === 'speak' && (
+        <SpeakPractice
+          items={items.map<SpeakItem>((k) => ({
+            id: k.id,
+            prompt: k.literal,
+            sub: k.meanings[0],
+            // Accept any on/kun reading (matcher folds katakana→hiragana, strips . and -).
+            forms: Array.from(new Set([k.literal, ...k.onyomi, ...k.kunyomi])),
+          }))}
+          type="kanji"
+          mode="word"
+          onExit={() => setView('browse')}
+        />
+      )}
     </div>
   )
 }

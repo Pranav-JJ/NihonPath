@@ -7,6 +7,14 @@ describe('normalizeJa', () => {
     expect(normalizeJa('mizu')).toBe('みず')
     expect(normalizeJa('今日は、いい 天気ですね。')).toBe('今日はいい天気ですね')
   })
+  it('strips KANJIDIC okurigana/prefix markers (. and -)', () => {
+    expect(normalizeJa('み.る')).toBe('みる')
+    expect(normalizeJa('おお-')).toBe('おお')
+  })
+  it('matches a spoken kun-reading against a KANJIDIC form', () => {
+    // 見: ケン (on) / み.る (kun) — saying "みる" should match.
+    expect(matchJapanese('みる', ['見', 'ケン', 'み.る'], { mode: 'word' }).match).toBe(true)
+  })
 })
 
 describe('similarity', () => {

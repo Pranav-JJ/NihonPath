@@ -7,18 +7,20 @@ import { useSettingsStore } from '@/stores/settings-store'
 import { useProgressStatus } from '@/features/review/use-progress-status'
 import { StrokeQuiz, type StrokeQuizItem } from '@/features/strokes'
 import { WritePractice, type WriteItem } from '@/features/handwriting'
+import { SpeakPractice, type SpeakItem } from '@/features/speak'
 import { PracticeSheet } from '@/features/practice'
 import { Button } from '@/components/ui/button'
 import { KanaChart } from './KanaChart'
 import { KanaDetailDialog } from './KanaDetailDialog'
 import { KanaDrill } from './KanaDrill'
 
-type View = 'chart' | 'practice' | 'strokes' | 'write'
+type View = 'chart' | 'practice' | 'strokes' | 'write' | 'speak'
 const VIEWS: { key: View; label: string }[] = [
   { key: 'chart', label: 'Chart' },
   { key: 'practice', label: 'Practice' },
   { key: 'strokes', label: 'Stroke quiz' },
   { key: 'write', label: 'Write' },
+  { key: 'speak', label: 'Speak' },
 ]
 
 const META: Record<KanaType, { title: string; jp: string }> = {
@@ -153,6 +155,20 @@ export function KanaPage({ type }: { type: KanaType }) {
         ) : (
           <p className="text-sm text-muted-foreground">Loading handwriting data…</p>
         ))}
+
+      {kana && view === 'speak' && (
+        <SpeakPractice
+          items={kana.map<SpeakItem>((k) => ({
+            id: k.id,
+            prompt: k.kana,
+            sub: k.romaji,
+            forms: [k.kana, k.romaji],
+          }))}
+          type="kana"
+          mode="word"
+          onExit={() => setView('chart')}
+        />
+      )}
     </div>
   )
 }
