@@ -21,6 +21,7 @@
     "content:strokes": "node scripts/content/build-strokes.mjs",
     "content:handwriting": "node scripts/content/build-handwriting.mjs",
     "content:speech-model": "node scripts/content/fetch-speech-model.mjs",
+    "content:translate-model": "node scripts/content/fetch-translation-model.mjs",
     "content:manifest": "node scripts/content/build-manifest.mjs",
     "content:all": "npm run content:kana && npm run content:kanji && npm run content:vocab && npm run content:kanji-examples && npm run content:strokes -- all && npm run content:handwriting -- all && npm run content:manifest"
   },

@@ -23,6 +23,9 @@ const SettingsPage = lazy(() => import('@/features/settings').then((m) => ({ def
 const AboutPage = lazy(() => import('@/features/about').then((m) => ({ default: m.AboutPage })))
 const JlptHubPage = lazy(() => import('@/features/jlpt').then((m) => ({ default: m.JlptHubPage })))
 const JlptLevelPage = lazy(() => import('@/features/jlpt').then((m) => ({ default: m.JlptLevelPage })))
+const TranslatePage = lazy(() =>
+  import('@/features/translate').then((m) => ({ default: m.TranslatePage })),
+)
 // Hidden spike (not in nav): #/speak-spike
 const SpeakSpikePage = lazy(() =>
   import('@/features/speak/SpeakSpikePage').then((m) => ({ default: m.SpeakSpikePage })),
@@ -43,6 +46,7 @@ const IMPLEMENTED: Record<string, ReactNode> = {
   '/stats': <StatsPage />,
   '/settings': <SettingsPage />,
   '/about': <AboutPage />,
+  '/translate': <TranslatePage />,
   ...Object.fromEntries(
     JLPT_LEVELS.map((level) => [`/jlpt/${level.toLowerCase()}`, <JlptLevelPage level={level} />]),
   ),

@@ -46,8 +46,9 @@ export function AboutPage() {
           React, React Router, Tailwind CSS, Radix UI, lucide-react, Dexie, Zustand, Zod, ts-fsrs,
           hanzi-writer, and vite-plugin-pwa — all open source. Text-to-speech uses your browser's
           built-in voices. Optional pronunciation practice runs OpenAI Whisper (MIT) on-device via
-          transformers.js (Apache-2.0) — <strong>your microphone audio is transcribed in the browser
-          and never uploaded</strong>.
+          transformers.js (Apache-2.0), and on-device Japanese→English translation uses Opus-MT
+          (Helsinki-NLP, CC-BY 4.0) — <strong>your microphone audio and text are processed in the
+          browser and never uploaded</strong>.
         </CardContent>
       </Card>
     </div>

@@ -6,6 +6,7 @@ import {
   BookText,
   GraduationCap,
   Headphones,
+  Languages,
   LayoutDashboard,
   Library,
   MessagesSquare,
@@ -56,6 +57,7 @@ export const navGroups: NavGroup[] = [
       { to: '/reading', label: 'Reading', jp: '読解', icon: BookOpenText },
       { to: '/listening', label: 'Listening', jp: '聴解', icon: Headphones },
       { to: '/everyday', label: 'Everyday', jp: '日常', icon: MessagesSquare },
+      { to: '/translate', label: 'Translate', jp: '翻訳', icon: Languages },
     ],
   },
   {

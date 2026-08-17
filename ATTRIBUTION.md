@@ -56,6 +56,9 @@ Built with open-source software, including:
 - **@huggingface/transformers** (transformers.js) — Apache-2.0 — runs the speech model in-browser.
 - **OpenAI Whisper** (tiny/base) — MIT — the on-device speech-recognition model used for
   pronunciation practice. **All microphone audio is transcribed locally and never uploaded.**
+- **Opus-MT / MarianMT** (`Helsinki-NLP/opus-mt-ja-en`, via `Xenova/opus-mt-ja-en`) — **CC-BY 4.0** —
+  the on-device Japanese→English translation model. Self-hosted under `public/models/`. **All text
+  is translated locally and never uploaded.**
 
 ## Security note
 
