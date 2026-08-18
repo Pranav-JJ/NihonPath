@@ -67,7 +67,7 @@ function LessonPlayer({ lesson, onBack }: { lesson: ListeningLesson; onBack: () 
 export function ListeningPage() {
   const { data: lessons, loading } = useContent(() => loadListening(), [])
   const [selected, setSelected] = useState<ListeningLesson | null>(null)
-  const { canSpeak } = useTts()
+  const { supported, hasJapaneseVoice } = useTts()
 
   if (selected) return <LessonPlayer lesson={selected} onBack={() => setSelected(null)} />
 
@@ -84,12 +84,17 @@ export function ListeningPage() {
         </p>
       </header>
 
-      {!canSpeak && (
+      {!supported ? (
         <p className="rounded-md border border-amber-500/50 bg-amber-500/10 p-3 text-sm">
-          No Japanese text-to-speech voice is available on this device, so audio playback is
-          disabled. You can still read the dialogues.
+          This browser doesn&apos;t support text-to-speech, so audio playback is unavailable. You
+          can still read the dialogues.
         </p>
-      )}
+      ) : !hasJapaneseVoice ? (
+        <p className="rounded-md border border-amber-500/50 bg-amber-500/10 p-3 text-sm">
+          No Japanese voice was detected on this device — playback will try a default voice and may
+          sound off or silent.
+        </p>
+      ) : null}
 
       {loading && <p className="text-sm text-muted-foreground">Loading…</p>}
       {!loading && items.length === 0 && (

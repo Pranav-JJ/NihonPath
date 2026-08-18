@@ -1,4 +1,5 @@
 import type { LoadProgress } from '@/services/speech/types'
+import { configureTransformersEnv } from '@/services/ml/configure-env'
 
 /**
  * On-device Japanese→English translation via transformers.js (Opus-MT / MarianMT).
@@ -31,12 +32,7 @@ export class TranslationProvider {
   async load(onProgress?: (p: LoadProgress) => void): Promise<void> {
     if (this.translator) return
     const tf = await import('@huggingface/transformers')
-    const base = import.meta.env.BASE_URL
-    tf.env.allowLocalModels = true
-    tf.env.localModelPath = `${base}models/`
-    if (tf.env.backends?.onnx?.wasm) {
-      tf.env.backends.onnx.wasm.wasmPaths = `${base}ort/`
-    }
+    configureTransformersEnv(tf)
     // q8 on WASM: reliable + self-hostable (fp16 decoder exceeds GitHub's 100 MB limit).
     const translator = await tf.pipeline('translation', MODEL_ID, {
       dtype: 'q8',
@@ -50,7 +46,13 @@ export class TranslationProvider {
     if (!this.translator) throw new Error('Model not loaded')
     const trimmed = text.trim()
     if (!trimmed) return ''
-    const out = await this.translator(trimmed, { max_new_tokens: 200 })
+    // Beam search + repetition guard noticeably improve Opus-MT output quality.
+    const out = await this.translator(trimmed, {
+      max_new_tokens: 200,
+      num_beams: 5,
+      no_repeat_ngram_size: 3,
+      length_penalty: 1,
+    })
     return out[0]?.translation_text?.trim() ?? ''
   }
 }

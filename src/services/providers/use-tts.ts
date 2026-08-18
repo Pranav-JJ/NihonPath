@@ -4,10 +4,12 @@ import { useSettingsStore } from '@/stores/settings-store'
 
 export interface UseTtsResult {
   supported: boolean
-  /** Japanese voices; empty if none are installed on the device. */
+  /** Japanese voices; may be empty even when speech works (async/undetected). */
   voices: TtsVoice[]
-  /** True when TTS is usable AND enabled in settings AND a ja voice exists. */
+  /** True when TTS is usable and enabled — we DON'T require a detected ja voice. */
   canSpeak: boolean
+  /** Whether a Japanese voice was actually detected (for soft hints only). */
+  hasJapaneseVoice: boolean
   speaking: boolean
   speak: (text: string) => void
   cancel: () => void
@@ -29,7 +31,11 @@ export function useTts(): UseTtsResult {
     return tts.onVoicesChanged(() => setVoices(tts.getVoices()))
   }, [])
 
-  const canSpeak = supported && ttsSettings.enabled && voices.length > 0
+  // Don't gate on voices.length: many browsers report an empty/late voice list
+  // (or no ja-tagged voice) yet still speak fine with the default ja-JP voice.
+  // Gating on it left the button permanently disabled — the reported bug.
+  const canSpeak = supported && ttsSettings.enabled
+  const hasJapaneseVoice = voices.length > 0
 
   const speak = useCallback(
     (text: string) => {
@@ -51,5 +57,5 @@ export function useTts(): UseTtsResult {
     setSpeaking(false)
   }, [])
 
-  return { supported, voices, canSpeak, speaking, speak, cancel }
+  return { supported, voices, canSpeak, hasJapaneseVoice, speaking, speak, cancel }
 }

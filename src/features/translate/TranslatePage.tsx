@@ -1,6 +1,9 @@
 import { useRef, useState } from 'react'
-import { ArrowRight, Copy, ShieldCheck } from 'lucide-react'
+import { ArrowRight, Copy, Mic, ShieldCheck, Square } from 'lucide-react'
 import { getTranslator, TRANSLATION_MODEL_MB } from '@/services/translate/translation-provider'
+import { getSpeechProvider } from '@/services/speech/speech-model'
+import { MicRecorder } from '@/services/speech/recorder'
+import { useSettingsStore } from '@/stores/settings-store'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent } from '@/components/ui/card'
 import { SpeakButton } from '@/components/japanese/SpeakButton'
@@ -18,6 +21,10 @@ export function TranslatePage() {
   const [input, setInput] = useState('')
   const [busy, setBusy] = useState(false)
   const [history, setHistory] = useState<Entry[]>([])
+  const speech = useSettingsStore((s) => s.speech)
+  const [recording, setRecording] = useState(false)
+  const [asrMsg, setAsrMsg] = useState('')
+  const recRef = useRef<MicRecorder | null>(null)
 
   const enable = async () => {
     setLoading(true)
@@ -34,17 +41,48 @@ export function TranslatePage() {
     }
   }
 
-  const translate = async () => {
-    const ja = input.trim()
-    if (!ja || busy) return
+  const runTranslate = async (ja: string) => {
+    const t = ja.trim()
+    if (!t || busy) return
     setBusy(true)
     try {
-      const en = await providerRef.current.translate(ja)
-      setHistory((h) => [{ ja, en }, ...h].slice(0, 20))
+      const en = await providerRef.current.translate(t)
+      setHistory((h) => [{ ja: t, en }, ...h].slice(0, 20))
     } catch (e) {
-      setHistory((h) => [{ ja, en: `(error: ${e instanceof Error ? e.message : String(e)})` }, ...h])
+      setHistory((h) => [{ ja: t, en: `(error: ${e instanceof Error ? e.message : String(e)})` }, ...h])
     } finally {
       setBusy(false)
+    }
+  }
+
+  // Speak Japanese → on-device Whisper transcript → auto-translate.
+  const speakToTranslate = async () => {
+    if (recording) {
+      recRef.current?.stop()
+      return
+    }
+    const asr = getSpeechProvider(speech)
+    try {
+      if (!asr.isLoaded()) {
+        setAsrMsg('Loading speech model (one time)…')
+        await asr.load((p) =>
+          setAsrMsg(p.progress != null ? `${p.status} ${Math.round(p.progress)}%` : p.status),
+        )
+      }
+      const rec = new MicRecorder()
+      recRef.current = rec
+      setRecording(true)
+      setAsrMsg('Listening… speak Japanese, it auto-stops on silence.')
+      const audio = await rec.record({ maxMs: 15000 })
+      setRecording(false)
+      setAsrMsg('Transcribing on-device…')
+      const ja = await asr.transcribe(audio)
+      setInput(ja)
+      setAsrMsg('')
+      await runTranslate(ja)
+    } catch (e) {
+      setRecording(false)
+      setAsrMsg(`Speech error: ${e instanceof Error ? e.message : String(e)}`)
     }
   }
 
@@ -83,12 +121,20 @@ export function TranslatePage() {
               value={input}
               onChange={(e) => setInput(e.target.value)}
             />
-            <div className="flex items-center gap-2">
-              <Button onClick={translate} disabled={busy || !input.trim()}>
+            <div className="flex flex-wrap items-center gap-2">
+              <Button onClick={() => void runTranslate(input)} disabled={busy || !input.trim()}>
                 {busy ? 'Translating…' : 'Translate'} <ArrowRight />
               </Button>
-              <SpeakButton text={input} size="icon" variant="outline" />
+              <Button
+                variant={recording ? 'destructive' : 'outline'}
+                onClick={() => void speakToTranslate()}
+                disabled={busy && !recording}
+              >
+                {recording ? <Square /> : <Mic />} {recording ? 'Stop' : 'Speak'}
+              </Button>
+              <SpeakButton text={input} size="icon" variant="outline" label="Hear input" />
             </div>
+            {asrMsg && <p className="text-xs text-muted-foreground">{asrMsg}</p>}
           </div>
 
           <div className="flex flex-col gap-3">

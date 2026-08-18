@@ -1,4 +1,5 @@
 import type { LoadProgress, SpeechProvider } from './types'
+import { configureTransformersEnv } from '@/services/ml/configure-env'
 
 // transformers.js is loaded dynamically so it (and onnxruntime) never touch the
 // main bundle — only when the user opts into pronunciation practice.
@@ -46,12 +47,7 @@ export class WhisperProvider implements SpeechProvider {
     const tf = await import('@huggingface/transformers')
     // Load from our self-hosted files (offline, no third-party); remote stays a
     // fallback for any file/model we don't host (e.g. whisper-base).
-    const base = import.meta.env.BASE_URL
-    tf.env.allowLocalModels = true
-    tf.env.localModelPath = `${base}models/`
-    if (tf.env.backends?.onnx?.wasm) {
-      tf.env.backends.onnx.wasm.wasmPaths = `${base}ort/`
-    }
+    configureTransformersEnv(tf)
     const { pipeline } = tf
     const transcriber = await pipeline('automatic-speech-recognition', this.modelId, {
       dtype: this.dtype,

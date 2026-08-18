@@ -10,12 +10,19 @@ interface SpeakButtonProps extends Omit<ButtonProps, 'onClick' | 'children'> {
 }
 
 /**
- * Pronounces Japanese text via the TTS provider. Gracefully disables itself with
- * an explanatory tooltip when no Japanese voice is available (Web Speech voice
- * availability varies by OS/browser).
+ * Pronounces Japanese text via the TTS provider. Enabled whenever the browser
+ * supports speech and it's turned on in settings — even if no ja-tagged voice was
+ * detected (the browser can still use a default ja-JP voice). Only disabled when
+ * speech is genuinely unsupported or switched off.
  */
 export function SpeakButton({ text, label, className, size = 'icon', variant = 'ghost', ...rest }: SpeakButtonProps) {
-  const { canSpeak, speaking, speak } = useTts()
+  const { canSpeak, hasJapaneseVoice, speaking, speak } = useTts()
+
+  const title = !canSpeak
+    ? 'Text-to-speech is off or unsupported in this browser'
+    : hasJapaneseVoice
+      ? (label ?? 'Play pronunciation')
+      : 'Play (no Japanese voice detected — a default voice may be used)'
 
   return (
     <Button
@@ -25,7 +32,7 @@ export function SpeakButton({ text, label, className, size = 'icon', variant = '
       className={cn(className)}
       disabled={!canSpeak}
       aria-label={label ?? `Play pronunciation of ${text}`}
-      title={canSpeak ? (label ?? 'Play pronunciation') : 'No Japanese voice available on this device'}
+      title={title}
       onClick={() => speak(text)}
       {...rest}
     >
